@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:27:09.965079+00:00",
+  "title": "Check sandbox filesystem persistence",
+  "sandbox": "wsl-bwrap"
+}

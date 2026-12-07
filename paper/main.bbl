@@ -1,0 +1,253 @@
+\begin{thebibliography}{43}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{{#1}}
+\providecommand{\urlprefix}{URL }
+\providecommand{\doi}[1]{\url{https://doi.org/#1}}
+\providecommand{\eprint}[2][]{\url{#2}}
+ \bibcommenthead
+
+\bibitem[{Abbas et~al.(2026)Abbas, Bangash, Du, Murtaza, and
+  Easwaramoorthy}]{abbas2026calibration}
+Abbas SMA, Bangash YA, Du J, et~al (2026) Calibration-aware zero-shot
+  time-series anomaly detection with time-series foundation models. In: 2026
+  International Conference on Statistical Learning, Data Science \& Generative
+  AI (ICSL-DSGA), pp 1--9, \doi{10.1109/icsl-dsga70378.2026.11736385}
+
+\bibitem[{Angelopoulos and Bates(2023)}]{angelopoulos2023gentle}
+Angelopoulos AN, Bates S (2023) {Conformal Prediction: A Gentle Introduction}.
+  Foundations and Trends in Machine Learning 16(4):494--591.
+  \doi{10.1561/2200000101}
+
+\bibitem[{Ansari et~al.(2024)Ansari, Stella, Türkmen, Zhang, Mercado, Shen,
+  Shchur, Rangapuram, Arango, Kapoor, Zschiegner, Maddix, Wang, Mahoney,
+  Torkkola, Wilson, Bohlke-Schneider, and Wang}]{ansari2024chronos}
+Ansari AF, Stella L, Türkmen AC, et~al (2024) {Chronos: Learning the Language
+  of Time Series}. Transactions on Machine Learning Research
+  \doi{10.48550/arxiv.2403.07815}
+
+\bibitem[{Ansari et~al.(2025)Ansari, Shchur, Küken, Auer, Han, Mercado,
+  Rangapuram, Shen, Stella, Zhang, Goswami, Kapoor, Maddix, Guerron, Hu, Yin,
+  Erickson, Desai, Wang, Rangwala, Karypis, Wang, and
+  Bohlke-Schneider}]{ansari2025chronos2}
+Ansari AF, Shchur O, Küken J, et~al (2025) {Chronos-2: From Univariate to
+  Universal Forecasting}. arXiv preprint arXiv:251015821
+  \urlprefix\url{https://arxiv.org/abs/2510.15821}
+
+\bibitem[{Audibert et~al.(2020)Audibert, Michiardi, Guyard, Marti, and
+  Zuluaga}]{audibert2020usad}
+Audibert J, Michiardi P, Guyard F, et~al (2020) {USAD: UnSupervised Anomaly
+  Detection on Multivariate Time Series}. In: Proceedings of the 26th ACM
+  SIGKDD International Conference on Knowledge Discovery \& Data Mining, pp
+  3395--3404, \doi{10.1145/3394486.3403392}
+
+\bibitem[{Barber and Pananjady(2026)}]{barber2026predictive}
+Barber RF, Pananjady A (2026) Predictive inference for time series: Why is
+  split conformal effective despite temporal dependence? In: Proceedings of the
+  37th Conference on Algorithmic Learning Theory, pp 1--24,
+  {\href{https://arxiv.org/abs/2510.02471}{{arXiv:2510.02471}}}
+
+\bibitem[{Barber et~al.(2023)Barber, Candès, Ramdas, and
+  Tibshirani}]{barber2023conformal}
+Barber RF, Candès EJ, Ramdas A, et~al (2023) {Conformal prediction beyond
+  exchangeability}. The Annals of Statistics 51(2):816--845.
+  \doi{10.1214/23-aos2276}
+
+\bibitem[{Bates et~al.(2023)Bates, Candès, Lei, Romano, and
+  Sesia}]{bates2023testing}
+Bates S, Candès EJ, Lei L, et~al (2023) {Testing for outliers with conformal
+  p-values}. The Annals of Statistics 51(1):149--178. \doi{10.1214/22-aos2244}
+
+\bibitem[{Benjamini and Hochberg(1995)}]{benjamini1995controlling}
+Benjamini Y, Hochberg Y (1995) {Controlling the False Discovery Rate: A
+  Practical and Powerful Approach to Multiple Testing}. Journal of the Royal
+  Statistical Society Series B (Statistical Methodology) 57(1):289--300.
+  \doi{10.1111/j.2517-6161.1995.tb02031.x}
+
+\bibitem[{Contador and Wu(2025)}]{contador2025discrete}
+Contador G, Wu Z (2025) Optimal adjustment and combination of independent
+  discrete p-values. arXiv preprint arXiv:250802647
+  {\href{https://arxiv.org/abs/2508.02647}{{arXiv:2508.02647}}}
+
+\bibitem[{Das et~al.(2024)Das, Kong, Sen, and Zhou}]{das2024timesfm}
+Das A, Kong W, Sen RS, et~al (2024) {A decoder-only foundation model for
+  time-series forecasting}. In: Proceedings of the 41st International
+  Conference on Machine Learning (ICML), \doi{10.48550/arxiv.2310.10688}
+
+\bibitem[{Gibbs and Candès(2021)}]{gibbs2021adaptive}
+Gibbs I, Candès EJ (2021) {Adaptive Conformal Inference Under Distribution
+  Shift}. In: Advances in Neural Information Processing Systems,
+  \doi{10.48550/arxiv.2106.00170}
+
+\bibitem[{Gil et~al.(2026)Gil, O'Donncha, Gifford, Zhou, Patel, and
+  Vaculin}]{martinezgil2026adaptive}
+Gil NM, O'Donncha F, Gifford W, et~al (2026) Adaptive conformal anomaly
+  detection with time series foundation models for signal monitoring. In:
+  International Conference on Learning Representations (ICLR 2026),
+  {\href{https://arxiv.org/abs/2604.20122}{{arXiv:2604.20122}}}
+
+\bibitem[{Goswami et~al.(2024)Goswami, Szafer, Choudhry, Cai, Li, and
+  Dubrawski}]{goswami2024moment}
+Goswami M, Szafer K, Choudhry A, et~al (2024) {MOMENT: A Family of Open
+  Time-series Foundation Models}. In: Proceedings of the 41st International
+  Conference on Machine Learning (ICML), \doi{10.48550/arxiv.2402.03885}
+
+\bibitem[{Gui et~al.(2025)Gui, Mao, Wang, and Wang}]{gui2025heavytailed}
+Gui L, Mao T, Wang J, et~al (2025) Validity and power of heavy-tailed
+  combination tests under asymptotic dependence. arXiv preprint arXiv:250805818
+  {\href{https://arxiv.org/abs/2508.05818}{{arXiv:2508.05818}}}
+
+\bibitem[{Holm(1979)}]{holm1979simple}
+Holm S (1979) {A Simple Sequentially Rejective Multiple Test Procedure}.
+  Scandinavian Journal of Statistics 6:65--70
+
+\bibitem[{Jiang et~al.(2026)Jiang, Barber, Pananjady, and
+  Xie}]{jiang2026window}
+Jiang H, Barber RF, Pananjady A, et~al (2026) Leave a window out: Modifying the
+  jackknife for predictive inference in time series. arXiv preprint
+  arXiv:260530292 {\href{https://arxiv.org/abs/2605.30292}{{arXiv:2605.30292}}}
+
+\bibitem[{Kim et~al.(2022)Kim, Choi, Choi, Lee, and Yoon}]{kim2022towards}
+Kim S, Choi K, Choi HS, et~al (2022) {Towards a Rigorous Evaluation of
+  Time-Series Anomaly Detection}. In: Proceedings of the AAAI Conference on
+  Artificial Intelligence, pp 7194--7201, \doi{10.1609/aaai.v36i7.20680}
+
+\bibitem[{Liu et~al.(2025)Liu, Aksu, Liu, Liu, Yan, Pham, Savarese, Sahoo,
+  Xiong, and Li}]{liu2025moirai}
+Liu C, Aksu T, Liu J, et~al (2025) Moirai 2.0: When less is more for time
+  series forecasting. arXiv preprint arXiv:251111698
+  {\href{https://arxiv.org/abs/2511.11698}{{arXiv:2511.11698}}}
+
+\bibitem[{Liu and Paparrizos(2024)}]{liu2024tsbad}
+Liu Q, Paparrizos J (2024) {The Elephant in the Room: Towards A Reliable
+  Time-Series Anomaly Detection Benchmark}. In: Advances in Neural Information
+  Processing Systems (Datasets and Benchmarks Track), pp 108231--108261,
+  \doi{10.52202/079017-3437}
+
+\bibitem[{Liu and Xie(2020)}]{liu2020cauchy}
+Liu Y, Xie J (2020) {Cauchy Combination Test: A Powerful Test With Analytic
+  $p$-Value Calculation Under Arbitrary Dependency Structures}. Journal of the
+  American Statistical Association 115(529):393--402.
+  \doi{10.1080/01621459.2018.1554485}
+
+\bibitem[{Lyu(2026)}]{lyu2026adversarial}
+Lyu Z (2026) Did we actually fix it? an independent adversarial stress-test of
+  post-point-adjustment evaluation metrics for time-series anomaly detection.
+  arXiv preprint arXiv:260711969
+  {\href{https://arxiv.org/abs/2607.11969}{{arXiv:2607.11969}}}
+
+\bibitem[{Messoudi et~al.(2021)Messoudi, Destercke, and
+  Rousseau}]{messoudi2021copula}
+Messoudi S, Destercke S, Rousseau S (2021) {Copula-based conformal prediction
+  for multi-target regression}. Pattern Recognition 120:108101.
+  \doi{10.1016/j.patcog.2021.108101}
+
+\bibitem[{Nie et~al.(2023)Nie, Nguyen, Sinthong, and
+  Kalagnanam}]{nie2023patchtst}
+Nie Y, Nguyen NH, Sinthong P, et~al (2023) {A Time Series is Worth 64 Words:
+  Long-term Forecasting with Transformers}. In: International Conference on
+  Learning Representations (ICLR), \doi{10.48550/arxiv.2211.14730}
+
+\bibitem[{Ota(2026)}]{ota2026fixedlevel}
+Ota H (2026) Fixed-level calibration of the cauchy combination test. arXiv
+  preprint arXiv:260322668
+  {\href{https://arxiv.org/abs/2603.22668}{{arXiv:2603.22668}}}
+
+\bibitem[{Paparrizos et~al.(2022)Paparrizos, Boniol, Palpanas, Tsay, Elmore,
+  and Franklin}]{paparrizos2022vus}
+Paparrizos J, Boniol P, Palpanas T, et~al (2022) {Volume under the surface: a
+  new accuracy evaluation measure for time-series anomaly detection}.
+  Proceedings of the VLDB Endowment 15(11):2774--2787.
+  \doi{10.14778/3551793.3551830}
+
+\bibitem[{Pearson et~al.(2025)Pearson, Zanello, Russo, Bortolussi, and
+  Cairoli}]{pearson2025cocai}
+Pearson NA, Zanello F, Russo D, et~al (2025) {CoCAI: Copula-based Conformal
+  Anomaly Identification for Multivariate Time-Series}. Machine Learning and
+  Knowledge Discovery in Databases (ECML PKDD) / arXiv:250717796
+  \doi{10.1007/978-3-032-05435-7_17},
+  \urlprefix\url{https://arxiv.org/abs/2507.17796}
+
+\bibitem[{Podest et~al.(2026)Podest, Pichler, B{\'u}rger, Z{\'o}lyomi,
+  Voggenberger, Berghammer, Klotz, B{\'o}ck, Klambauer, and
+  Hochreiter}]{podest2026tirex}
+Podest P, Pichler M, B{\'u}rger E, et~al (2026) Tirex-2: Generalizing tirex to
+  multivariate data and streaming. In: 40th Conference on Neural Information
+  Processing Systems (NeurIPS 2026),
+  {\href{https://arxiv.org/abs/2607.01204}{{arXiv:2607.01204}}}
+
+\bibitem[{Qiu et~al.(2025)Qiu, Li, Qiu, Hu, Zhou, Wu, Li, Guo, Zhou, Sheng, Hu,
+  Jensen, and Yang}]{qiu2025tab}
+Qiu X, Li Z, Qiu W, et~al (2025) Tab: Unified benchmarking of time series
+  anomaly detection methods. Proceedings of the VLDB Endowment 18:2775--2789.
+  \doi{10.14778/3746405.3746407}
+
+\bibitem[{Romano et~al.(2019)Romano, Patterson, and Candès}]{romano2019cqr}
+Romano Y, Patterson E, Candès EJ (2019) {Conformalized Quantile Regression}.
+  In: Advances in Neural Information Processing Systems, pp 3538--3548,
+  \doi{10.48550/arxiv.1905.03222}
+
+\bibitem[{Simes(1986)}]{simes1986improved}
+Simes RJ (1986) {An Improved Bonferroni Procedure for Multiple Tests of
+  Significance}. Biometrika 73(3):751--754. \doi{10.1093/biomet/73.3.751}
+
+\bibitem[{Su et~al.(2019)Su, Zhao, Niu, Liu, Sun, and Pei}]{su2019omnianomaly}
+Su Y, Zhao Y, Niu C, et~al (2019) {Robust Anomaly Detection for Multivariate
+  Time Series through Stochastic Recurrent Neural Network}. In: Proceedings of
+  the 25th ACM SIGKDD International Conference on Knowledge Discovery \& Data
+  Mining, pp 2828--2837, \doi{10.1145/3292500.3330672}
+
+\bibitem[{Sun and Yu(2024)}]{sun2024copula}
+Sun S, Yu R (2024) {Copula Conformal Prediction for Multi-step Time Series
+  Forecasting}. In: International Conference on Learning Representations
+  (ICLR), \doi{10.48550/arxiv.2212.03281}
+
+\bibitem[{Tuli et~al.(2022)Tuli, Casale, and Jennings}]{tuli2022tranad}
+Tuli S, Casale G, Jennings NR (2022) {TranAD: deep transformer networks for
+  anomaly detection in multivariate time series data}. Proceedings of the VLDB
+  Endowment 15(6):1201--1214. \doi{10.14778/3514061.3514067}
+
+\bibitem[{Vovk and Wang(2020)}]{vovk2020combining}
+Vovk V, Wang R (2020) {Combining p-values via averaging}. Biometrika
+  107(4):791--808. \doi{10.1093/biomet/asaa027}
+
+\bibitem[{Vovk et~al.(2005)Vovk, Gammerman, and Shafer}]{vovk2005algorithmic}
+Vovk V, Gammerman A, Shafer G (2005) {Algorithmic Learning in a Random World}.
+  Springer, New York, \doi{10.1007/b106715}
+
+\bibitem[{Wilson(2019)}]{wilson2019harmonic}
+Wilson DJ (2019) {The harmonic mean $p$-value for combining dependent tests}.
+  Proceedings of the National Academy of Sciences 116(4):1195--1200.
+  \doi{10.1073/pnas.1814092116}
+
+\bibitem[{Woo et~al.(2024)Woo, Liu, Kumar, Xiong, Savarese, and
+  Sahoo}]{woo2024moirai}
+Woo G, Liu C, Kumar A, et~al (2024) {Unified Training of Universal Time Series
+  Forecasting Transformers}. In: Proceedings of the 41st International
+  Conference on Machine Learning (ICML), \doi{10.48550/arxiv.2402.02592}
+
+\bibitem[{Wu and Keogh(2023)}]{wu2023current}
+Wu R, Keogh E (2023) {Current Time Series Anomaly Detection Benchmarks are
+  Flawed and are Creating the Illusion of Progress}. IEEE Transactions on
+  Knowledge and Data Engineering \doi{10.1109/tkde.2021.3112126}
+
+\bibitem[{Xu and Xie(2021)}]{xu2021enbpi}
+Xu C, Xie Y (2021) {Conformal prediction interval for dynamic time-series}. In:
+  Proceedings of the 38th International Conference on Machine Learning (ICML)
+
+\bibitem[{Xu et~al.(2022)Xu, Wu, Wang, and Long}]{xu2022anomaly}
+Xu J, Wu H, Wang J, et~al (2022) {Anomaly Transformer: Time Series Anomaly
+  Detection with Association Discrepancy}. In: International Conference on
+  Learning Representations (ICLR), \doi{10.48550/arxiv.2110.02642}
+
+\bibitem[{Zaffran et~al.(2022)Zaffran, Dieuleveut, Féron, Goude, and
+  Josse}]{zaffran2022adaptive}
+Zaffran M, Dieuleveut A, Féron O, et~al (2022) {Adaptive Conformal Predictions
+  for Time Series}. In: Proceedings of the 39th International Conference on
+  Machine Learning (ICML), \doi{10.48550/arxiv.2202.07282}
+
+\bibitem[{Šidák(1967)}]{sidak1967rectangular}
+Šidák Z (1967) {Rectangular Confidence Regions for the Means of Multivariate
+  Normal Distributions}. Journal of the American Statistical Association
+  62(318):626--633. \doi{10.1080/01621459.1967.10482935}
+
+\end{thebibliography}

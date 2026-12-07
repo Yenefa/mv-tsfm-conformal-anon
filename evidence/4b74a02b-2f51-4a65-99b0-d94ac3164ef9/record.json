@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:27:07.490549+00:00",
+  "title": "Smoke-test harness: null FAR",
+  "sandbox": "wsl-bwrap"
+}

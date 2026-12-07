@@ -1,0 +1,133 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 43,
+    "page": 1,
+    "per_page": 2,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark) in the title, most cited first",
+      "x_new_oql": "get works with (The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark&sort=cited_by_count:desc&per_page=2&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4415795917",
+      "doi": "https://doi.org/10.52202/079017-3437",
+      "display_name": "The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark",
+      "publication_year": 2024,
+      "cited_by_count": 265,
+      "primary_location": {
+        "id": "doi:10.52202/079017-3437",
+        "doi": "https://doi.org/10.52202/079017-3437",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.52202/079017-3437",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4363606243",
+          "display_name": "neural information processing systems",
+          "issn_l": "1049-5258",
+          "issn": [
+            "1049-5258"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "norway-2"
+          ],
+          "host_organization": "https://openalex.org/P4404678063",
+          "host_organization_name": "Neural Information Processing Systems Foundation",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404678063"
+          ],
+          "host_organization_lineage_names": [
+            "Neural Information Processing Systems Foundation"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Advances in Neural Information Processing Systems 37",
+        "raw_type": "proceedings-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5076564860",
+            "display_name": "Qinghua Liu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2914-3075",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2914-3075"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Qinghua Liu",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5091139670",
+            "display_name": "John Paparrizos",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7592-748X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7592-748X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "John Paparrizos",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "108231",
+        "last_page": "108261"
+      }
+    }
+  ],
+  "group_by": []
+}

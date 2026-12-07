@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 18,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (TranAD: Deep Transformer Networks for Anomaly Detection in Multivariate Time Series Data) in the title, most cited first",
+      "x_new_oql": "get works with (TranAD: Deep Transformer Networks for Anomaly Detection in Multivariate Time Series Data) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "TranAD: Deep Transformer Networks for Anomaly Detection in Multivariate Time Series Data",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:TranAD: Deep Transformer Networks for Anomaly Detection in Multivariate Time Series Data&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4283318673",
+      "doi": "https://doi.org/10.14778/3514061.3514067",
+      "display_name": "TranAD: deep transformer networks for anomaly detection in multivariate time series data",
+      "publication_year": 2022,
+      "cited_by_count": 1853,
+      "primary_location": {
+        "id": "doi:10.14778/3514061.3514067",
+        "doi": "https://doi.org/10.14778/3514061.3514067",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.14778/3514061.3514067",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210226185",
+          "display_name": "Proceedings of the VLDB Endowment",
+          "issn_l": "2150-8097",
+          "issn": [
+            "2150-8097"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "norway-2",
+            "poland-20",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the VLDB Endowment",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5024179661",
+            "display_name": "Shreshth Tuli",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2960-1128",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2960-1128"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I47508984",
+              "display_name": "Imperial College London",
+              "ror": "https://ror.org/041kmwe10",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shreshth Tuli",
+          "raw_affiliation_strings": [
+            "Imperial College London, London, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Imperial College London, London, UK",
+              "institution_ids": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5045967404",
+            "display_name": "Giuliano Casale",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4548-7951",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4548-7951"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I47508984",
+              "display_name": "Imperial College London",
+              "ror": "https://ror.org/041kmwe10",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Giuliano Casale",
+          "raw_affiliation_strings": [
+            "Imperial College London, London, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Imperial College London, London, UK",
+              "institution_ids": [
+                "https://openalex.org/I47508984"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5036583884",
+            "display_name": "Nicholas R. Jennings",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0166-248X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0166-248X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I143804889",
+              "display_name": "Loughborough University",
+              "ror": "https://ror.org/04vg4w365",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I143804889"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nicholas R. Jennings",
+          "raw_affiliation_strings": [
+            "Loughborough University, London, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Loughborough University, London, UK",
+              "institution_ids": [
+                "https://openalex.org/I143804889"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "15",
+        "issue": "6",
+        "first_page": "1201",
+        "last_page": "1214"
+      }
+    }
+  ],
+  "group_by": []
+}

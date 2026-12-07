@@ -1,0 +1,255 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 2,
+    "db_response_time_ms": 17,
+    "page": 1,
+    "per_page": 2,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Conformal Prediction: A Gentle Introduction) in the title, most cited first",
+      "x_new_oql": "get works with (Conformal Prediction: A Gentle Introduction) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Conformal Prediction: A Gentle Introduction",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Conformal Prediction: A Gentle Introduction&sort=cited_by_count:desc&per_page=2&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4361012985",
+      "doi": "https://doi.org/10.1561/2200000101",
+      "display_name": "Conformal Prediction: A Gentle Introduction",
+      "publication_year": 2023,
+      "cited_by_count": 3953,
+      "primary_location": {
+        "id": "doi:10.1561/2200000101",
+        "doi": "https://doi.org/10.1561/2200000101",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1561/2200000101",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210188176",
+          "display_name": "Foundations and Trends\u00ae in Machine Learning",
+          "issn_l": "1935-8237",
+          "issn": [
+            "1935-8237",
+            "1935-8245"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "poland-140",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310318575",
+          "host_organization_name": "Now Publishers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310318575",
+            "https://openalex.org/P4310319811"
+          ],
+          "host_organization_lineage_names": [
+            "Now Publishers",
+            "Emerald Publishing Limited"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Foundations and Trends\u00ae in Machine Learning",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5019661690",
+            "display_name": "Anastasios N. Angelopoulos",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9787-0579",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9787-0579"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anastasios N. Angelopoulos",
+          "raw_affiliation_strings": [
+            "University of California, Berkeley, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California, Berkeley, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5045046961",
+            "display_name": "Stephen Bates",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3273-8179",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3273-8179"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stephen Bates",
+          "raw_affiliation_strings": [
+            "University of California, Berkeley, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California, Berkeley, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "16",
+        "issue": "4",
+        "first_page": "494",
+        "last_page": "591"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4361793541",
+      "doi": "https://doi.org/10.1561/9781638281597",
+      "display_name": "Conformal Prediction: A Gentle Introduction",
+      "publication_year": 2023,
+      "cited_by_count": 98,
+      "primary_location": {
+        "id": "doi:10.1561/9781638281597",
+        "doi": "https://doi.org/10.1561/9781638281597",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1561/9781638281597",
+        "pdf_url": null,
+        "source": null,
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "monograph"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5019661690",
+            "display_name": "Anastasios N. Angelopoulos",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9787-0579",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9787-0579"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anastasios N. Angelopoulos",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5045046961",
+            "display_name": "Stephen Bates",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3273-8179",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3273-8179"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stephen Bates",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    }
+  ],
+  "group_by": []
+}

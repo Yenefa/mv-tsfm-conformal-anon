@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:26:49.456765+00:00",
+  "title": "Write shared simulation harness to /tmp/harness.py",
+  "sandbox": "wsl-bwrap"
+}

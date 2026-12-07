@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/program.py", line 1, in <module>
+    exec(open('harness.py').read())
+         ^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'harness.py'

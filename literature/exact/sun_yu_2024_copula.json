@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 38,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Copula Conformal Prediction for Multi-step Time Series Forecasting) in the title, most cited first",
+      "x_new_oql": "get works with (Copula Conformal Prediction for Multi-step Time Series Forecasting) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Copula Conformal Prediction for Multi-step Time Series Forecasting",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Copula Conformal Prediction for Multi-step Time Series Forecasting&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4310921657",
+      "doi": "https://doi.org/10.48550/arxiv.2212.03281",
+      "display_name": "Copula Conformal Prediction for Multi-step Time Series Forecasting",
+      "publication_year": 2024,
+      "cited_by_count": 61,
+      "primary_location": {
+        "id": "pmh:oai:proceedings.iclr.cc:2024/8707924df5e207fa496f729f49069446",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/8707924df5e207fa496f729f49069446-Abstract-Conference.html",
+        "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/8707924df5e207fa496f729f49069446-Paper-Conference.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306419637",
+          "display_name": "International Conference on Learning Representations",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Conference on Learning Representations 2024",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5035707001",
+            "display_name": "Sophia Sun",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36258959",
+              "display_name": "University of California San Diego",
+              "ror": "https://ror.org/0168r3w48",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sun, Sophia",
+          "raw_affiliation_strings": [
+            "University of California , San Diego"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California , San Diego",
+              "institution_ids": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5057778679",
+            "display_name": "Rose Yu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8491-7937",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8491-7937"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36258959",
+              "display_name": "University of California San Diego",
+              "ror": "https://ror.org/0168r3w48",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yu, Rose",
+          "raw_affiliation_strings": [
+            "University of California , San Diego"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California , San Diego",
+              "institution_ids": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    }
+  ],
+  "group_by": []
+}

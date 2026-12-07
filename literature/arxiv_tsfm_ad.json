@@ -1,0 +1,175 @@
+{
+  "status": "success",
+  "results_count": 10,
+  "papers": [
+    {
+      "id": "2611.35009v1",
+      "title": "Recalibration with Reasoning Priors is all you need for reliable Time-Series Anomaly Detection",
+      "pdf_url": "https://arxiv.org/pdf/2611.35009v1",
+      "summary": "Time-series anomaly detection is increasingly evaluated under event- and range-aware protocols, yet most detectors---from classical statistical methods to deep models and recent time-series foundation models (TSFMs)---still share a common failure mode: their anomaly scores are often miscalibrated, sensitive to shifts (e.g., missingness, regime changes), and provide little actionable explanation. As a result, detected peaks may not align with true onsets, long events fragment into spikes, and operators lack root-cause cues.   We introduce \\textbf{Reasoning-Augmented Anomaly Scoring} (\\textsc{RAAS}), a lightweight plug-in layer that \\emph{calibrates} the output of any base detector via structured reasoning. \\textsc{RAAS} extracts compact evidence signals (change-points, derivative spikes, variance/slope jumps, spectral drift), generates a small set of mechanistic hypotheses (shift, spike, variance burst, trend change, seasonal drift, missingness burst), and uses a compact LLM-based reranker to score hypothesis--evidence consistency. The top hypotheses induce an interpretable reasoning score curve which is fused with the base score, yielding event-consistent alarms and explicit explanations (type, onset, root variables, evidence IDs).   On \\textsc{TSB-AD} in both multivariate and univariate settings, \\textsc{RAAS} improves VUS-PR across diverse detector families, including zero-shot TSFMs, with an average gain of \\textbf{+31.9\\%} in multivariate VUS-PR (0.177$\\rightarrow$0.234) while adding minimal overhead. These results indicate that \\textbf{structured reasoning is a missing layer between raw anomaly scores and robust, explainable anomaly decisions.",
+      "published": "2026-11-20T08:59:27Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Ashish Mishra",
+        "Tarun Kumar",
+        "Satish Kumar Mopur",
+        "Suparna Bhattacharya",
+        "Martin Foltin"
+      ]
+    },
+    {
+      "id": "2611.21562v1",
+      "title": "Severe but Harmless: Stress-Testing Shift Severity for Frozen Time-Series Forecasters",
+      "pdf_url": "https://arxiv.org/pdf/2611.21562v1",
+      "summary": "Zero-shot time-series foundation models (TSFMs) have become attractive alternatives to task-specific models because they handle diverse downstream tasks, including anomaly detection and forecasting, without per-series training. However, time-series data undergo distribution shifts, and the dissimilarity between two regimes is commonly scored with statistical measures such as Wasserstein-1, where a higher score is read as a more severe shift. In systematic experiments using three established severity measures on nine regime shifts from three standard traffic datasets, we show that these measures do not reliably predict degradation for instance-normalized TSFMs. The regimes rated most severe are not the regimes that degrade the models most, and degradation reaches 29% in the lowest-scoring regime. In most cases, the audit shows no positive relationship between measured severity and model degradation. We provide an equivariance-based stress-testing analysis that explains why severity readings can become decoupled from model degradation.",
+      "published": "2026-11-16T18:40:35Z",
+      "comment": "10 pages, 6 figures, 5 tables. Accepted at IEEE BigData 2026",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Korede R. Bishi",
+        "Dominic Okonkwo",
+        "Adetayo Okunoye"
+      ]
+    },
+    {
+      "id": "2611.14491v1",
+      "title": "TimeSeek: Multi-Task and Multi-Domain Pretraining for Generalized Time Series Analytics",
+      "pdf_url": "https://arxiv.org/pdf/2611.14491v1",
+      "summary": "Time series analytics has been widely applied across various domains. While existing time series foundation models (TSFMs) have demonstrated promising results, they still face two major challenges: 1) Most TSFMs mainly rely on stacking Transformer layers to increase parameter size, lacking the ability to adaptively model complex time series patterns from multi-domain data. 2) Current TSFMs are primarily pre-trained for specific tasks, e.g., forecasting or anomaly detection, and a few models support multiple tasks, but they fail to fully leverage task specificity and commonality, resulting in suboptimal performance. To address these challenges, we propose TimeSeek, a novel generalized time series analytics model that adaptively models time series patterns from multi-domain data and unifies multiple tasks in pre-training. Conceptually, TimeSeek is guided by selective information sharing under domain and task heterogeneity. From the perspective of multi-domain data, we propose a Multi-Domain Feature Extractor that adaptively captures temporal dependencies and channel correlations based on domain-specific characteristics, including progressive multi-scale modeling and adaptive slot channel modeling. From the perspective of the diversity of tasks, we propose multi-task collaborative training, which leverages task specificity and task commonality through task customization and cross-task training, effectively unifying multiple tasks in pre-training and better adapting to diverse downstream scenarios. After pre-training on large-scale time series data, TimeSeek achieves state-of-the-art performance in forecasting, anomaly detection, and classification tasks across both few-shot learning and zero-shot situations, together with favorable inference efficiency.",
+      "published": "2026-11-10T18:49:26Z",
+      "comment": "Accepted by IEEE Transactions on Pattern Analysis and MachineIntelligence",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Peng Chen",
+        "Yihang Wang",
+        "Zhongwen Rao",
+        "Yang Shu",
+        "Yuying Qiu",
+        "Yuxuan Chen",
+        "Lujia Pan",
+        "Bin Yang",
+        "Chenjuan Guo"
+      ]
+    },
+    {
+      "id": "2610.29063v1",
+      "title": "Distilling Multi-Teacher Scoring Principles for Unsupervised Time Series Anomaly Detection",
+      "pdf_url": "https://arxiv.org/pdf/2610.29063v1",
+      "summary": "Time series anomalies take diverse forms, and individual detectors encode different anomaly scoring principles that rarely cover all anomaly types. Recent unsupervised time-series anomaly detectors provide complementary scoring signals, yet deploying them as an ensemble preserves the inference and maintenance cost of every individual detector. We study whether heterogeneous teacher detectors can be distilled into a single lightweight detector in the unsupervised setting, where no anomaly labels are available to define a shared target. AnoMix addresses this by extracting weak pairwise supervision from the training-set anomaly scores of frozen teachers. It normalizes each teacher score sequence independently and trains the student with CoRank, a multi-teacher ranking-distillation objective that converts teacher score gaps into pairwise supervision through teacher consensus. Across seven benchmark datasets, AnoMix successfully integrates complementary teacher scoring principles into a single deployable model, improving over individual detectors and static score ensembles while using a compact student with under 80k parameters on the benchmark settings. A zero-shot variant further shows that the distilled ranking signal transfers to unseen datasets and can outperform large pretrained time-series foundation models for anomaly detection.",
+      "published": "2026-10-21T01:42:19Z",
+      "comment": "Accepted by NeurIPS 2026",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Dongchan Cho",
+        "Jiho Han",
+        "Juwon Hwang",
+        "Changhee Min",
+        "Minsang Kim",
+        "Namsoon Jung"
+      ]
+    },
+    {
+      "id": "2610.06453v1",
+      "title": "Normality Constraint Learning: Adapting Foundation Models for Time Series Anomaly Detection",
+      "pdf_url": "https://arxiv.org/pdf/2610.06453v1",
+      "summary": "Time Series Foundation Models (TSFMs) achieve strong generalization by learning to reconstruct or forecast broad temporal patterns from large-scale time series during pre-training. Yet this strength can become a weakness for anomaly detection: TSFMs may model rare anomalous patterns as effectively as normal ones, allowing anomalies to be accurately reconstructed or forecasted and thus diminishing their reconstruction/forecasting error-based anomaly scores. This paper proposes $\\underline{\\textbf{N}}$$\\textbf{ormality}$ $\\underline{\\textbf{C}}$$\\textbf{onstraint}$ $\\underline{\\textbf{L}}$$\\textbf{earning}$ ($\\textbf{NCL}$), a lightweight plug-and-play framework that adapts pre-trained TSFMs for accurate anomaly detection without modifying their pre-trained parameters. Our key insight is to constrain the broad pattern space of TSFMs to the normal structure of a target time series, preventing their broad modeling capability from obscuring abnormal deviations. Specifically, NCL constructs a compact normality subspace from a few normal patch features and adaptively steers each patch feature toward normality within this subspace, guided by contrastive constraints that form compact and discriminative normality manifolds. The calibrated features are aggregated to reinforce normal components and fused with the original TSFM output, amplifying the discrepancy between normal and abnormal observations for the reconstruction/forecasting error-based anomaly scoring. Extensive experiments across diverse TSFM families and benchmarks show that NCL consistently improves anomaly detection performance, providing a generalizable framework for adapting TSFMs to anomaly detection.",
+      "published": "2026-10-05T14:55:46Z",
+      "comment": "43 pages, 15 figures",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Xiaohui Zhou",
+        "Yijie Wang",
+        "Hongzuo Xu",
+        "Weixuan Liang",
+        "Guansong Pang"
+      ]
+    },
+    {
+      "id": "2610.06180v1",
+      "title": "Anlu: Enabling In-Context Time Series Anomaly Detection in Foundation Models via Counterfactual Supervision",
+      "pdf_url": "https://arxiv.org/pdf/2610.06180v1",
+      "summary": "Whether a time-series pattern is anomalous often depends on the operating regime of the monitored process. A missing event can signal a fault in one regime and be routine in another, and the query alone may not reveal which regime applies. We study in-context learning (ICL) for time series anomaly detection (TSAD) through reference-conditioned detection, where a reference record provides evidence about expected behavior and model parameters remain fixed at inference. Supplying the reference is not enough: when training anomalies are recognizable from the query alone, the detector can fit its targets while ignoring the reference. We therefore introduce counterfactual supervision, which pairs one query with two references that support different normal rules and labels the query under each. At positions where the two labels disagree, no detector that ignores the reference can fit both targets. Anlu learns from this supervision by adding a reference memory and zero-initialized gated adapters to a frozen time-series foundation model (TSFM) pretrained for anomaly detection. On the 350 TSB-AD-U evaluation sequences, Anlu raises the mean VUS-PR of the frozen TSFM from 0.542 to 0.607. Replacing the reference with zeros lowers Anlu's score to 0.499.",
+      "published": "2026-10-05T12:00:49Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Tian Lan",
+        "Yifei Gao",
+        "Yimeng Lu",
+        "Xuming An",
+        "Meng Wang",
+        "Yue Pan",
+        "Wenjun He",
+        "Chen Zhang"
+      ]
+    },
+    {
+      "id": "2610.00978v1",
+      "title": "Generalist Representation, Specialist Detection: TS-Router for Time-Series Anomaly Detection",
+      "pdf_url": "https://arxiv.org/pdf/2610.00978v1",
+      "summary": "Time-series anomaly detection (TSAD) is difficult to generalize across datasets because heterogeneous temporal dynamics imply different notions of normality and favor different detection criteria. While time-series foundation models provide transferable representations, coupling them with a fixed anomaly-scoring mechanism can overlook this variation. This motivates a different perspective on foundation-model-based TSAD: using foundation models to coordinate specialized anomaly criteria rather than directly imposing a universal one. Based on this view, we propose \\textbf{TS-Router}, a generalist-representation, specialist-detection framework that estimates the relative competence of heterogeneous anomaly detectors from pretrained temporal representations and selects suitable specialists for each target series. To avoid relying on specialist-performance labels from real tasks, we derive soft competence supervision from specialists' relative performance on labeled simulated tasks. At deployment, routing requires no target anomaly labels, and only the selected specialists are fitted unsupervisedly on the target series. We bound Top-\\(k\\) set-competence regret under representation coverage and conditional competence stability. Across 16 real-world benchmarks and four complementary evaluation metrics, TS-Router achieves the best overall average rank. Controlled ablations with multiple frozen TSFM encoders further support the use of pretrained representations for competence estimation and adaptive specialist selection. The code is available at https://anonymous.4open.science/r/TS-Router-D8FF.",
+      "published": "2026-10-01T03:15:18Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Tian Lan",
+        "Yifei Gao",
+        "Yimeng Lu",
+        "Xuming An",
+        "Meng Wang",
+        "Yue Pan",
+        "Wenjun He",
+        "Chenghao Liu",
+        "Chen Zhang"
+      ]
+    },
+    {
+      "id": "2609.13956v3",
+      "title": "Tabby: An Open Pretraining Recipe for Time Series Foundation Models",
+      "pdf_url": "https://arxiv.org/pdf/2609.13956v3",
+      "summary": "In this report, we release Tabby, a long context probabilistic time series foundation model, together with a complete and open recipe of how it was built. Tabby adopts an encoder-only patch Transformer architecture and concentrates the contributions on the data and the training procedure. The pretraining corpus combines an extended real-world collection, GIFT-Eval-Pretrain+ and BLAST, with synthetic data from KernelSynth and CauKerV2, an online generator that composes temporal dynamics through randomly sampled structural causal models. Training couples a progressive convergence schedule, which yields reusable intermediate checkpoints, with a deep quantile supervision objective for intermediate layers. The resulting 145M parameter backbone supports contexts of up to 8,192 observations and serves forecasting, classification, and anomaly detection, while a prompt-tuning module further improves in-distribution forecasting performance with the pretrained weights frozen. Tabby achieves competitive zero-shot forecasting performance on GIFT-Eval and the out-of-distribution TIME benchmark, while the same pretrained backbone also supports classification on the UCR Archive and zero-shot anomaly detection on TSB-AD-U. We release training pipeline and model as open source at huawei-noah/trustworthyAI.",
+      "published": "2026-09-12T13:58:39Z",
+      "comment": "43 pages, 3 figures, 32 tables. Technical report",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Shifeng Xie",
+        "Bahaeddine Abdessalem",
+        "Zehao Xiao",
+        "Youssef Attia El Hili",
+        "Ambroise Odonnat",
+        "Zhiwei Dong",
+        "Lei Zan",
+        "Themis Palpanas",
+        "Jianfeng Zhang",
+        "Lujia Pan",
+        "Keli Zhang",
+        "Malik Tiomoko"
+      ]
+    },
+    {
+      "id": "2606.27672v1",
+      "title": "Are Time-Series Foundation Models Ready for E-Nose Data? An Empirical Assessment of Their Embeddings",
+      "pdf_url": "https://arxiv.org/pdf/2606.27672v1",
+      "summary": "Inspired by advances in natural language processing and computer vision, \"time-series foundation models\" (TSFMs) have recently been introduced with the promise of strong generalization across diverse time-series tasks, including forecasting, classification, and anomaly detection, as well as across domains such as healthcare, climate science, and manufacturing. However, their utility for gas-sensing data remains largely unexplored. To address this gap, this paper systematically evaluates recent TSFMs on electronic nose (E-Nose) data. In particular, we investigate whether embeddings produced by representative TSFMs, including Chronos-2 and MOMENT, provide effective representations for gas identification and concentration prediction. Specifically, we show that fine-tuning is necessary to achieve satisfactory performance on E-Nose data, and fusing TSFM embeddings with representations learned by specialized predictive models can further improve the performance, suggesting both the potential and limitations of current TSFMs for gas-sensing applications.",
+      "published": "2026-06-26T03:07:44Z",
+      "comment": "Submitted to IEEE SENSORS 2026",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Taeyeong Choi",
+        "Mohammed Kamruzzaman"
+      ]
+    },
+    {
+      "id": "2606.11553v1",
+      "title": "APEX: A Network-Native Time-Series Foundation Model for Forecasting and Anomaly Detection for Wireless Edge Operations",
+      "pdf_url": "https://arxiv.org/pdf/2606.11553v1",
+      "summary": "Generic time-series foundation models transfer poorly to wireless network telemetry whose signals are bursty, zero-inflated, and coupled across protocol layers. We present APEX, a network-native, decoder-only transformer for forecasting enterprise AP telemetry, and evaluate it on DHCP degradation as a representative network task. APEX is pre-trained on 10-channel multivariate telemetry from ~4,500 production wireless networks (~100K AP time series, 34 metrics per AP), and is available as APEX-Large (269M, cloud) and APEX-Edge (10.5M, edge). On a 192-step (4-day) DHCP degradation benchmark, APEX-Large reduces MAE by 18% over the strongest foundation-model baseline (Toto) and 38% over SARIMA, with anomaly-detection F1 = 0.93, while APEX-Edge enables sub-second, privacy-preserving inference on AP-class edge hardware. These results suggest network-native pre-training is a practical foundation for proactive wireless operations.",
+      "published": "2026-06-10T01:23:24Z",
+      "comment": "5 pages, 1 figure, 4 tables. Discusses a network-native time-series foundation model for wireless edge operations",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Swadhin Pradhan",
+        "Niloo Bahadori",
+        "Peiman Amini"
+      ]
+    }
+  ]
+}

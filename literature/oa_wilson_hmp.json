@@ -1,0 +1,797 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 80668,
+    "db_response_time_ms": 158,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (harmonic mean p-value Wilson) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (harmonic mean p-value Wilson) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "harmonic mean p-value Wilson",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:harmonic mean p-value Wilson&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2150697053",
+      "doi": "https://doi.org/10.1007/s00214-007-0310-x",
+      "display_name": "The M06 suite of density functionals for main group thermochemistry, thermochemical kinetics, noncovalent interactions, excited states, and transition elements: two new functionals and systematic testing of four M06-class functionals and 12 other functionals",
+      "publication_year": 2007,
+      "cited_by_count": 32563,
+      "primary_location": {
+        "id": "doi:10.1007/s00214-007-0310-x",
+        "doi": "https://doi.org/10.1007/s00214-007-0310-x",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1007/s00214-007-0310-x",
+        "pdf_url": "https://link.springer.com/content/pdf/10.1007/s00214-007-0310-x.pdf",
+        "source": {
+          "id": "https://openalex.org/S81945236",
+          "display_name": "Theoretical Chemistry Accounts",
+          "issn_l": "1432-2234",
+          "issn": [
+            "1432-2234",
+            "1432-881X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "jufo-1",
+            "norway-1",
+            "poland-70",
+            "russia-white-list-3",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc",
+        "license_id": "https://openalex.org/licenses/cc-by-nc",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Theoretical Chemistry Accounts",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5050699488",
+            "display_name": "Yan Zhao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1234-4455",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1234-4455",
+              "https://orcid.org/0000-0002-3934-2871",
+              "https://orcid.org/0009-0007-5274-5679"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I130238516",
+              "display_name": "University of Minnesota",
+              "ror": "https://ror.org/017zqws13",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I130238516"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yan Zhao",
+          "raw_affiliation_strings": [
+            "Department of Chemistry and Supercomputing Institute, University of Minnesota, 207 Pleasant Street S.E., Minneapolis, MN, 55455-0431, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Chemistry and Supercomputing Institute, University of Minnesota, 207 Pleasant Street S.E., Minneapolis, MN, 55455-0431, USA",
+              "institution_ids": [
+                "https://openalex.org/I130238516"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5061717048",
+            "display_name": "Donald G. Truhlar",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7742-7294",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7742-7294"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I130238516",
+              "display_name": "University of Minnesota",
+              "ror": "https://ror.org/017zqws13",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I130238516"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Donald G. Truhlar",
+          "raw_affiliation_strings": [
+            "Department of Chemistry and Supercomputing Institute, University of Minnesota, 207 Pleasant Street S.E., Minneapolis, MN, 55455-0431, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Chemistry and Supercomputing Institute, University of Minnesota, 207 Pleasant Street S.E., Minneapolis, MN, 55455-0431, USA",
+              "institution_ids": [
+                "https://openalex.org/I130238516"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2057477511",
+      "doi": "https://doi.org/10.1063/1.2408420",
+      "display_name": "Canonical sampling through velocity rescaling",
+      "publication_year": 2007,
+      "cited_by_count": 19815,
+      "primary_location": {
+        "id": "doi:10.1063/1.2408420",
+        "doi": "https://doi.org/10.1063/1.2408420",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1063/1.2408420",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S77047749",
+          "display_name": "The Journal of Chemical Physics",
+          "issn_l": "0021-9606",
+          "issn": [
+            "0021-9606",
+            "1089-7690",
+            "1520-9032"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320257",
+          "host_organization_name": "American Institute of Physics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320257"
+          ],
+          "host_organization_lineage_names": [
+            "American Institute of Physics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Journal of Chemical Physics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5005340330",
+            "display_name": "Giovanni Bussi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9216-5782",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9216-5782"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35440088",
+              "display_name": "ETH Zurich",
+              "ror": "https://ror.org/05a28rw58",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2799323385",
+                "https://openalex.org/I35440088"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I57201433",
+              "display_name": "Universit\u00e0 della Svizzera italiana",
+              "ror": "https://ror.org/03c4atk17",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57201433"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Giovanni Bussi",
+          "raw_affiliation_strings": [
+            "ETH Z\u00fcrich Computational Science, Department of Chemistry and Applied Biosciences, , USI Campus, Via Giuseppe Buffi 13, CH-6900 Lugano, Switzerland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "ETH Z\u00fcrich Computational Science, Department of Chemistry and Applied Biosciences, , USI Campus, Via Giuseppe Buffi 13, CH-6900 Lugano, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I35440088",
+                "https://openalex.org/I57201433"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5014039622",
+            "display_name": "Davide Donadio",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2150-4182",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2150-4182"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35440088",
+              "display_name": "ETH Zurich",
+              "ror": "https://ror.org/05a28rw58",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2799323385",
+                "https://openalex.org/I35440088"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I57201433",
+              "display_name": "Universit\u00e0 della Svizzera italiana",
+              "ror": "https://ror.org/03c4atk17",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57201433"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Davide Donadio",
+          "raw_affiliation_strings": [
+            "ETH Z\u00fcrich Computational Science, Department of Chemistry and Applied Biosciences, , USI Campus, Via Giuseppe Buffi 13, CH-6900 Lugano, Switzerland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "ETH Z\u00fcrich Computational Science, Department of Chemistry and Applied Biosciences, , USI Campus, Via Giuseppe Buffi 13, CH-6900 Lugano, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I35440088",
+                "https://openalex.org/I57201433"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5023487560",
+            "display_name": "Michele Parrinello",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6550-3272",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6550-3272"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I35440088",
+              "display_name": "ETH Zurich",
+              "ror": "https://ror.org/05a28rw58",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I2799323385",
+                "https://openalex.org/I35440088"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I57201433",
+              "display_name": "Universit\u00e0 della Svizzera italiana",
+              "ror": "https://ror.org/03c4atk17",
+              "country_code": "CH",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57201433"
+              ]
+            }
+          ],
+          "countries": [
+            "CH"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michele Parrinello",
+          "raw_affiliation_strings": [
+            "ETH Z\u00fcrich Computational Science, Department of Chemistry and Applied Biosciences, , USI Campus, Via Giuseppe Buffi 13, CH-6900 Lugano, Switzerland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "ETH Z\u00fcrich Computational Science, Department of Chemistry and Applied Biosciences, , USI Campus, Via Giuseppe Buffi 13, CH-6900 Lugano, Switzerland",
+              "institution_ids": [
+                "https://openalex.org/I35440088",
+                "https://openalex.org/I57201433"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2110835349",
+      "doi": "https://doi.org/10.1186/1471-2148-7-214",
+      "display_name": "BEAST: Bayesian evolutionary analysis by sampling trees",
+      "publication_year": 2007,
+      "cited_by_count": 14254,
+      "primary_location": {
+        "id": "doi:10.1186/1471-2148-7-214",
+        "doi": "https://doi.org/10.1186/1471-2148-7-214",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1186/1471-2148-7-214",
+        "pdf_url": "https://bmcecolevol.biomedcentral.com/counter/pdf/10.1186/1471-2148-7-214",
+        "source": {
+          "id": "https://openalex.org/S64097828",
+          "display_name": "BMC Evolutionary Biology",
+          "issn_l": "1471-2148",
+          "issn": [
+            "1471-2148"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "ki-jl-2",
+            "poland-100",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319900",
+          "host_organization_name": "Springer Science+Business Media",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319900",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Science+Business Media",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "BMC Evolutionary Biology",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5079724732",
+            "display_name": "Alexei J. Drummond",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4454-2576",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4454-2576"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I154130895",
+              "display_name": "University of Auckland",
+              "ror": "https://ror.org/03b94tp07",
+              "country_code": "NZ",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I154130895"
+              ]
+            }
+          ],
+          "countries": [
+            "NZ"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Alexei J Drummond",
+          "raw_affiliation_strings": [
+            "Bioinformatics Institute, University of Auckland, Auckland, New Zealand. alexei@cs.auckland.ac.nz",
+            "Bioinformatics Institute, University of Auckland, Auckland, New Zealand"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Bioinformatics Institute, University of Auckland, Auckland, New Zealand. alexei@cs.auckland.ac.nz",
+              "institution_ids": [
+                "https://openalex.org/I154130895"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Bioinformatics Institute, University of Auckland, Auckland, New Zealand",
+              "institution_ids": [
+                "https://openalex.org/I154130895"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5083534383",
+            "display_name": "Andrew Rambaut",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4337-3707",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4337-3707"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I98677209",
+              "display_name": "University of Edinburgh",
+              "ror": "https://ror.org/01nrxwf90",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Andrew Rambaut",
+          "raw_affiliation_strings": [
+            "Institute of Evolutionary Biology, University of Edinburgh, Edinburgh, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of Evolutionary Biology, University of Edinburgh, Edinburgh, UK",
+              "institution_ids": [
+                "https://openalex.org/I98677209"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W832976576",
+      "doi": "https://doi.org/10.1016/j.scriptamat.2015.07.021",
+      "display_name": "First principles phonon calculations in materials science",
+      "publication_year": 2015,
+      "cited_by_count": 12556,
+      "primary_location": {
+        "id": "doi:10.1016/j.scriptamat.2015.07.021",
+        "doi": "https://doi.org/10.1016/j.scriptamat.2015.07.021",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.scriptamat.2015.07.021",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1359646215003127/pdf",
+        "source": {
+          "id": "https://openalex.org/S105962883",
+          "display_name": "Scripta Materialia",
+          "issn_l": "1359-6462",
+          "issn": [
+            "1359-6462",
+            "1872-8456"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Scripta Materialia",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5057622973",
+            "display_name": "Atsushi Togo",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8393-9766",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8393-9766"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I22299242",
+              "display_name": "Kyoto University",
+              "ror": "https://ror.org/02kpeqv85",
+              "country_code": "JP",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I22299242"
+              ]
+            }
+          ],
+          "countries": [
+            "JP"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Atsushi Togo",
+          "raw_affiliation_strings": [
+            "Center for Elements Strategy Initiative for Structure Materials (ESISM), Kyoto University, Sakyo, Kyoto 606-8501, Japan",
+            "Department of Materials Science and Engineering, Kyoto University, Sakyo, Kyoto 606-8501, Japan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Elements Strategy Initiative for Structure Materials (ESISM), Kyoto University, Sakyo, Kyoto 606-8501, Japan",
+              "institution_ids": [
+                "https://openalex.org/I22299242"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Materials Science and Engineering, Kyoto University, Sakyo, Kyoto 606-8501, Japan",
+              "institution_ids": [
+                "https://openalex.org/I22299242"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5042843695",
+            "display_name": "Isao Tanaka",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4616-118X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4616-118X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I22299242",
+              "display_name": "Kyoto University",
+              "ror": "https://ror.org/02kpeqv85",
+              "country_code": "JP",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I22299242"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210158365",
+              "display_name": "Japan Fine Ceramics Center",
+              "ror": "https://ror.org/059f0qa90",
+              "country_code": "JP",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210158365"
+              ]
+            }
+          ],
+          "countries": [
+            "JP"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Isao Tanaka",
+          "raw_affiliation_strings": [
+            "Center for Elements Strategy Initiative for Structure Materials (ESISM), Kyoto University, Sakyo, Kyoto 606-8501, Japan",
+            "Department of Materials Science and Engineering, Kyoto University, Sakyo, Kyoto 606-8501, Japan",
+            "Nanostructures Research Laboratory, Japan Fine Ceramics Center, Atsuta, Nagoya 456-8587, Japan"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Elements Strategy Initiative for Structure Materials (ESISM), Kyoto University, Sakyo, Kyoto 606-8501, Japan",
+              "institution_ids": [
+                "https://openalex.org/I22299242"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Materials Science and Engineering, Kyoto University, Sakyo, Kyoto 606-8501, Japan",
+              "institution_ids": [
+                "https://openalex.org/I22299242"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Nanostructures Research Laboratory, Japan Fine Ceramics Center, Atsuta, Nagoya 456-8587, Japan",
+              "institution_ids": [
+                "https://openalex.org/I4210158365"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2314104404",
+      "doi": "https://doi.org/10.1021/ja02268a002",
+      "display_name": "THE CONSTITUTION AND FUNDAMENTAL PROPERTIES OF SOLIDS AND LIQUIDS. PART I. SOLIDS.",
+      "publication_year": 1916,
+      "cited_by_count": 11230,
+      "primary_location": {
+        "id": "doi:10.1021/ja02268a002",
+        "doi": "https://doi.org/10.1021/ja02268a002",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1021/ja02268a002",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S111155417",
+          "display_name": "Journal of the American Chemical Society",
+          "issn_l": "0002-7863",
+          "issn": [
+            "0002-7863",
+            "1520-5126",
+            "1943-2984"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "ki-jl-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320006",
+          "host_organization_name": "American Chemical Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320006"
+          ],
+          "host_organization_lineage_names": [
+            "American Chemical Society"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the American Chemical Society",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5112358123",
+            "display_name": "Irving Langmuir",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Irving Langmuir",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

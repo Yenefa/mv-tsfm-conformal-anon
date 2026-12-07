@@ -1,0 +1,6 @@
+exec(open('/tmp/harness.py').read())
+w=World(seed=1)
+print('sanity: step len', len(w.step()))
+out=run(World(seed=1), {}, T=1500)
+print('null FAR (rho=0.7, no anomalies):')
+for k,v in sorted(out['far'].items(), key=lambda kv:-kv[1]): print(f'  {k:12s} {v:.4f}')

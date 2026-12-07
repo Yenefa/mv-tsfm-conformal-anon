@@ -1,0 +1,74 @@
+--- angelopoulos_2023.json ---
+  2023 | cites=3953 | Conformal Prediction: A Gentle Introduction | Anastasios N. Angelopoulos, Stephen Bates | Foundations and Trends® in Machine Learning | vol=16 iss=4 pp=494-591 | https://doi.org/10.1561/2200000101 | https://openalex.org/W4361012985
+  2023 | cites=98 | Conformal Prediction: A Gentle Introduction | Anastasios N. Angelopoulos, Stephen Bates |  | vol=None iss=None pp= | https://doi.org/10.1561/9781638281597 | https://openalex.org/W4361793541
+--- ansari_2024_chronos.json ---
+  2024 | cites=2136 | Chronos: Learning the Language of Time Series | Abdul Fatir Ansari, Lorenzo Stella, Ali Caner Türkmen, Xiyuan Zhang | Transactions on machine learning research | vol=None iss=None pp= | https://doi.org/10.48550/arxiv.2403.07815 | https://openalex.org/W4392781393
+--- audibert_2020_usad.json ---
+  2020 | cites=1956 | USAD: UnSupervised Anomaly Detection on Multivariate Time Series | Julien Audibert, Pietro Michiardi, Frédéric Guyard, Sébastien Marti | ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | vol=None iss=None pp=3395-3404 | https://doi.org/10.1145/3394486.3403392 | https://openalex.org/W3081497074
+--- barber_2023.json ---
+  2023 | cites=1194 | Conformal prediction beyond exchangeability | Rina Foygel Barber, Emmanuel J. Candès, Aaditya Ramdas, Ryan J. Tibshirani | The Annals of Statistics | vol=51 iss=2 pp=816-845 | https://doi.org/10.1214/23-aos2276 | https://openalex.org/W4380490520
+--- bates_2023.json ---
+  2023 | cites=362 | Testing for outliers with conformal p-values | Stephen Bates, Emmanuel J. Candès, Lihua Lei, Yaniv Romano | The Annals of Statistics | vol=51 iss=1 pp=149-178 | https://doi.org/10.1214/22-aos2244 | https://openalex.org/W3156397721
+  2024 | cites=69 | Integrative conformal p-values for out-of-distribution testing with labelled outliers | Ziyi Liang, Matteo Sesia, Wenguang Sun | Journal of the Royal Statistical Society Series B (Statistical Methodology) | vol=86 iss=3 pp=671-693 | https://doi.org/10.1093/jrsssb/qkad138 | https://openalex.org/W4390690828
+--- bh_1995.json ---
+  1995 | cites=126055 | Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing | Yoav Benjamini, Yosef Hochberg | Journal of the Royal Statistical Society Series B (Statistical Methodology) | vol=57 iss=1 pp=289-300 | https://doi.org/10.1111/j.2517-6161.1995.tb02031.x | https://openalex.org/W2110065044
+--- das_2024_timesfm.json ---
+  2024 | cites=1291 | A decoder-only foundation model for time-series forecasting | Abhimanyu Das, Weihao Kong, Rajat Subhra Sen, Yichen Zhou | International Conference on Machine Learning | vol=None iss=None pp= | https://doi.org/10.48550/arxiv.2310.10688 | https://openalex.org/W4387796530
+  2025 | cites=4 | TimesFM: Time Series Forecasting Using Decoder-Only Foundation Model | Banglore Vijay Kumar Vishwas, Sri Ram Macharla | Apress eBooks | vol=None iss=None pp=195-210 | https://doi.org/10.1007/979-8-8688-1276-7_8 | https://openalex.org/W4408790409
+--- gibbs_candes_2021.json ---
+  2021 | cites=972 | Adaptive Conformal Inference Under Distribution Shift | Isaac Gibbs, Emmanuel J. Candès | neural information processing systems | vol=34 iss=None pp= | https://doi.org/10.48550/arxiv.2106.00170 | https://openalex.org/W3172668605
+  2026 | cites=0 | Score-Based Diffusion Priors for Adaptive Conformal Inference under Distribution Shift | Xiangyu Jiang | Uncertainty in Artificial Intelligence | vol=None iss=None pp= | None | https://openalex.org/W7238646556
+--- goswami_2024_moment.json ---
+  2024 | cites=1004 | MOMENT: A Family of Open Time-series Foundation Models | Mononito Goswami, Konrad Szafer, Arjun Choudhry, Yi-Fu Cai | International Conference on Machine Learning | vol=None iss=None pp= | https://doi.org/10.48550/arxiv.2402.03885 | https://openalex.org/W4391631862
+--- holm_1979.json ---
+  1979 | cites=33234 | A Simple Sequentially Rejective Multiple Test Procedure | Sture Holm | Scandinavian Journal of Statistics | vol=6 iss=None pp=65-70 | None | https://openalex.org/W2121044470
+--- kim_2022_pa.json ---
+  2022 | cites=448 | Towards a Rigorous Evaluation of Time-Series Anomaly Detection | Siwon Kim, Kukjin Choi, Hyun-Soo Choi, Byunghan Lee | Proceedings of the AAAI Conference on Artificial Intelligence | vol=36 iss=7 pp=7194-7201 | https://doi.org/10.1609/aaai.v36i7.20680 | https://openalex.org/W3199473923
+--- lavin_2015_nab.json ---
+  2015 | cites=720 | Evaluating Real-Time Anomaly Detection Algorithms -- The Numenta Anomaly Benchmark | Alexander Lavin, Subutai Ahmad | International Conference on Machine Learning and Applications | vol=None iss=None pp=38-44 | https://doi.org/10.1109/icmla.2015.141 | https://openalex.org/W2191950414
+--- liu_2024_tsbad.json ---
+  2024 | cites=265 | The Elephant in the Room: Towards A Reliable Time-Series Anomaly Detection Benchmark | Qinghua Liu, John Paparrizos | neural information processing systems | vol=None iss=None pp=108231-108261 | https://doi.org/10.52202/079017-3437 | https://openalex.org/W4415795917
+--- liu_xie_2020.json ---
+  2019 | cites=675 | Cauchy Combination Test: A Powerful Test With Analytic p -Value Calculation Under Arbitrary Dependency Structures | Yaowu Liu, Jun Hua Xie | Journal of the American Statistical Association | vol=115 iss=529 pp=393-402 | https://doi.org/10.1080/01621459.2018.1554485 | https://openalex.org/W2889418962
+  2022 | cites=51 | The Cauchy Combination Test under Arbitrary Dependence Structures | Mingya Long, Zhengbang Li, Wei Zhang, Qizhai Li | The American Statistician | vol=77 iss=2 pp=134-142 | https://doi.org/10.1080/00031305.2022.2116109 | https://openalex.org/W4292838354
+--- messoudi_2021_copula.json ---
+  2021 | cites=115 | Copula-based conformal prediction for multi-target regression | Soundouss Messoudi, Sébastien Destercke, Sylvain Rousseau | Pattern Recognition | vol=120 iss=None pp=108101-108101 | https://doi.org/10.1016/j.patcog.2021.108101 | https://openalex.org/W3125249710
+--- nie_2023_patchtst.json ---
+  2023 | cites=7088 | A Time Series is Worth 64 Words: Long-term Forecasting with Transformers | Yuqi Nie, Nam H. Nguyen, Phanwadee Sinthong, Jayant Kalagnanam | International Conference on Learning Representations | vol=None iss=None pp= | https://doi.org/10.48550/arxiv.2211.14730 | https://openalex.org/W4310416691
+--- paparrizos_2022_vus.json ---
+  2022 | cites=337 | Volume under the surface: a new accuracy evaluation measure for time-series anomaly detection | John Paparrizos, Paul Boniol, Themis Palpanas, Ruey S. Tsay | Proceedings of the VLDB Endowment | vol=15 iss=11 pp=2774-2787 | https://doi.org/10.14778/3551793.3551830 | https://openalex.org/W4312750676
+--- romano_2019_cqr.json ---
+  2019 | cites=961 | Conformalized Quantile Regression | Yaniv Romano, Evan Patterson, Emmanuel J. Candès | neural information processing systems | vol=32 iss=None pp=3538-3548 | https://doi.org/10.48550/arxiv.1905.03222 | https://openalex.org/W2946063682
+  2022 | cites=149 | Ensemble Conformalized Quantile Regression for Probabilistic Time Series Forecasting | Vilde Jensen, Filippo Maria Bianchi, Stian Normann Anfinsen | IEEE Transactions on Neural Networks and Learning Systems | vol=35 iss=7 pp=9014-9025 | https://doi.org/10.1109/tnnls.2022.3217694 | https://openalex.org/W4308369811
+--- sidak_1967.json ---
+  1967 | cites=3209 | Rectangular Confidence Regions for the Means of Multivariate Normal Distributions | Zbyněk Šidák | Journal of the American Statistical Association | vol=62 iss=318 pp=626-633 | https://doi.org/10.1080/01621459.1967.10482935 | https://openalex.org/W2037586880
+--- simes_1986.json ---
+  1986 | cites=2716 | An Improved Bonferroni Procedure for Multiple Tests of Significance | Robert John Simes | Biometrika | vol=73 iss=3 pp=751-754 | https://doi.org/10.1093/biomet/73.3.751 | https://openalex.org/W2099107563
+--- su_2019_smd.json ---
+  2019 | cites=2707 | Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network | Ya Su, Youjian Zhao, Chenhao Niu, Rong Liu | ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD) | vol=None iss=None pp=2828-2837 | https://doi.org/10.1145/3292500.3330672 | https://openalex.org/W2950361482
+--- sun_yu_2024_copula.json ---
+  2024 | cites=61 | Copula Conformal Prediction for Multi-step Time Series Forecasting | Sophia Sun, Rose Yu | International Conference on Learning Representations | vol=None iss=None pp= | https://doi.org/10.48550/arxiv.2212.03281 | https://openalex.org/W4310921657
+--- tuli_2022_tranad.json ---
+  2022 | cites=1853 | TranAD: deep transformer networks for anomaly detection in multivariate time series data | Shreshth Tuli, Giuliano Casale, Nicholas R. Jennings | Proceedings of the VLDB Endowment | vol=15 iss=6 pp=1201-1214 | https://doi.org/10.14778/3514061.3514067 | https://openalex.org/W4283318673
+--- vovk_2005_book.json ---
+  2005 | cites=4275 | Algorithmic Learning in a Random World | Vladimir Vovk, Alex Gammerman, Glenn Shafer | Springer eBooks | vol=None iss=None pp= | https://doi.org/10.1007/b106715 | https://openalex.org/W1553101044
+  2022 | cites=394 | Algorithmic Learning in a Random World | Vladimir Vovk, Alex Gammerman, Glenn R. Shafer | Springer eBooks | vol=None iss=None pp= | https://doi.org/10.1007/978-3-031-06649-8 | https://openalex.org/W4312294904
+--- vovk_wang_2020.json ---
+  2020 | cites=271 | Combining p-values via averaging | Vladimir Vovk, Ruodu Wang | Biometrika | vol=107 iss=4 pp=791-808 | https://doi.org/10.1093/biomet/asaa027 | https://openalex.org/W3035249419
+  2018 | cites=9 | Combining P-Values Via Averaging | Vladimir Vovk, Ruodu Wang | SSRN Electronic Journal | vol=None iss=None pp= | https://doi.org/10.2139/ssrn.3166304 | https://openalex.org/W3122202300
+--- wilson_2019.json ---
+  2019 | cites=559 | The harmonic mean p -value for combining dependent tests | Daniel J. Wilson | Proceedings of the National Academy of Sciences | vol=116 iss=4 pp=1195-1200 | https://doi.org/10.1073/pnas.1814092116 | https://openalex.org/W2907099021
+  2019 | cites=6 | Correction for Wilson, The harmonic mean p -value for combining dependent tests |  | Proceedings of the National Academy of Sciences | vol=116 iss=43 pp=21948-21948 | https://doi.org/10.1073/pnas.1914128116 | https://openalex.org/W4237331780
+--- woo_2024_moirai.json ---
+  2024 | cites=1171 | Unified Training of Universal Time Series Forecasting Transformers | Gerald Woo, Chenghao Liu, Kumar, Akshat, Caiming Xiong | International Conference on Machine Learning | vol=None iss=None pp= | https://doi.org/10.48550/arxiv.2402.02592 | https://openalex.org/W4391591184
+--- wu_keogh_2023.json ---
+  2021 | cites=516 | Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress | Renjie Wu, Eamonn Keogh | IEEE Transactions on Knowledge and Data Engineering | vol=None iss=None pp=1-1 | https://doi.org/10.1109/tkde.2021.3112126 | https://openalex.org/W3091751937
+  2022 | cites=53 | Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress (Extended Abstract) | Renjie Wu, Eamonn Keogh | IEEE International Conference on Data Engineering (ICDE) | vol=None iss=None pp=1479-1480 | https://doi.org/10.1109/icde53745.2022.00116 | https://openalex.org/W4289534063
+--- xu_2022_anomaly_transformer.json ---
+  2022 | cites=1618 | Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy | Jiehui Xu, Haixu Wu, Jianmin Wang, Mingsheng Long | International Conference on Learning Representations | vol=None iss=None pp= | https://doi.org/10.48550/arxiv.2110.02642 | https://openalex.org/W3204263062
+  2023 | cites=36 | A time series anomaly detection method based on series-parallel transformers with spatial and temporal association discrepancies | Shiyuan Fu, Xin Gao, Feng Zhai, Baofeng Li | Information Sciences | vol=657 iss=None pp=119978-119978 | https://doi.org/10.1016/j.ins.2023.119978 | https://openalex.org/W4389331178
+--- xu_xie_2021_enbpi.json ---
+  2021 | cites=103 | Conformal prediction interval for dynamic time-series | Chen Xu, Yao Xie | International Conference on Machine Learning | vol=None iss=None pp= | None | https://openalex.org/W7238557439
+--- zaffran_2022.json ---
+  2022 | cites=404 | Adaptive Conformal Predictions for Time Series | Margaux Zaffran, Aymeric Dieuleveut, Olivier Féron, Yannig Goude | International Conference on Machine Learning | vol=162 iss=None pp= | https://doi.org/10.48550/arxiv.2202.07282 | https://openalex.org/W4225602389
+  2026 | cites=3 | Out-of-Distribution-Aware Time Series Conformal Prediction with Adaptive Retraining for Solar Power Forecasting | Uroš Ilić, Ognjen Kundačina, Andrija Petrušić, Miona Andrejević Stošović | Energies | vol=19 iss=14 pp=3446-None | https://doi.org/10.3390/en19143446 | https://openalex.org/W7170051903

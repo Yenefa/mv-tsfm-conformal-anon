@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:30:18.449782+00:00",
+  "title": "EXP2: recall-by-position inside prolonged anomaly bursts (self-blinding horizon)",
+  "sandbox": "wsl-bwrap"
+}

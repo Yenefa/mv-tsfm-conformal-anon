@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:31:28.371645+00:00",
+  "title": "T5a: exact-sampler saturation/FAR/FAR-alpha identity, dependence-reduced barrier, CCT ramp",
+  "sandbox": "wsl-bwrap"
+}

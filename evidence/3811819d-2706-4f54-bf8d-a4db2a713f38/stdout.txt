@@ -1,0 +1,60 @@
+numpy NOT available: Error importing numpy: you should not try to import numpy from
+        its source directory; please exit the numpy source tree, and relaunch
+        your python interpreter from there.
+D=38 alpha=0.05 per-channel threshold alpha/D = 0.0013157895
+D/alpha = 760.0   (claim: det collapse for N < D/alpha - 1 = 759.0)
+
+=== Monte Carlo R=200000, k=1 infinite-SNR anomaly on channel 0 ===
+    N  det_null  det_anom |  rnd_null  rnd_anom rnd_anom-th | th:min(1,a(N+1)/D) det_th_anom
+   50    0.0000    0.1125 |    0.0000    0.1116      0.1116 |             0.0671    0.000000
+  100    0.0000    0.1737 |    0.0000    0.1751      0.1751 |             0.1329    0.000000
+  200    0.0000    0.3021 |    0.0000    0.3000      0.3000 |             0.2645    0.000000
+  400    0.0000    0.5468 |    0.0000    0.5496      0.5496 |             0.5276    0.000000
+  800    1.0000    1.0000 |    1.0000    1.0000      0.0000 |             1.0000    1.000000
+
+=== exact theory + MC check of null rates ===
+N=  50: det null=0.000000 anom=0.000000 | rnd null=0.048802 anom=0.111463 (attributable=0.067105, excess over null=+0.062661)
+N= 100: det null=0.000000 anom=0.000000 | rnd null=0.048802 anom=0.174124 (attributable=0.132895, excess over null=+0.125323)
+N= 200: det null=0.000000 anom=0.000000 | rnd null=0.048802 anom=0.299447 (attributable=0.264474, excess over null=+0.250645)
+N= 400: det null=0.000000 anom=0.000000 | rnd null=0.048802 anom=0.550092 (attributable=0.527632, excess over null=+0.501290)
+N= 800: det null=1.000000 anom=1.000000 | rnd null=0.048802 anom=1.000000 (attributable=1.000000, excess over null=+0.951198)
+
+=== knife-edge scan: transition of det power 0 -> 1 and rnd power -> 1 ===
+    N    1/(N+1)    alpha/D  det_anom  rnd_anom
+  735   0.001359   0.001316    0.0000    0.9699
+  738   0.001353   0.001316    0.0000    0.9737
+  739   0.001351   0.001316    0.0000    0.9749
+  740   0.001350   0.001316    0.0000    0.9762
+  745   0.001340   0.001316    0.0000    0.9825
+  750   0.001332   0.001316    0.0000    0.9887
+  755   0.001323   0.001316    0.0000    0.9950
+  757   0.001319   0.001316    0.0000    0.9975
+  758   0.001318   0.001316    0.0000    0.9987
+  759   0.001316   0.001316    1.0000    1.0000
+  760   0.001314   0.001316    1.0000    1.0000
+  761   0.001312   0.001316    1.0000    1.0000
+  765   0.001305   0.001316    1.0000    1.0000
+  770   0.001297   0.001316    1.0000    1.0000
+
+=== N required for rnd power = 1.0 (and det power = 1.0) ===
+  N=755: rnd power = 0.994987, det power = 0.0
+  N=756: rnd power = 0.996240, det power = 0.0
+  N=757: rnd power = 0.997494, det power = 0.0
+  N=758: rnd power = 0.998747, det power = 0.0
+  N=759: rnd power = 1.000000, det power = 1.0
+  N=760: rnd power = 1.000000, det power = 1.0
+  N=761: rnd power = 1.000000, det power = 1.0
+
+=== sensitivity: number of anomalous channels needed at N=100/200 with det Bonferroni ===
+  N=100 m_anom= 1: det alarm=0.000000  rnd alarm=0.174124
+  N=100 m_anom= 2: det alarm=0.000000  rnd alarm=0.282935
+  N=100 m_anom= 5: det alarm=0.000000  rnd alarm=0.530658
+  N=100 m_anom=10: det alarm=0.000000  rnd alarm=0.768417
+  N=100 m_anom=20: det alarm=0.000000  rnd alarm=0.943618
+  N=100 m_anom=38: det alarm=0.000000  rnd alarm=0.995567
+  N=200 m_anom= 1: det alarm=0.000000  rnd alarm=0.299447
+  N=200 m_anom= 2: det alarm=0.000000  rnd alarm=0.484046
+  N=200 m_anom= 5: det alarm=0.000000  rnd alarm=0.793880
+  N=200 m_anom=10: det alarm=0.000000  rnd alarm=0.955335
+  N=200 m_anom=20: det alarm=0.000000  rnd alarm=0.997903
+  N=200 m_anom=38: det alarm=0.000000  rnd alarm=0.999991

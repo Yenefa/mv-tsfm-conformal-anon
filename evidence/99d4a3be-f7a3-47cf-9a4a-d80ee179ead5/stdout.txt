@@ -1,0 +1,26 @@
+=== CLEAN TABLE (fixed labels/return order) ===
+R=100000 per cell.  det = deterministic Bonferroni, rnd = randomized Bonferroni
+    N |  det FAR  det pow |  rnd FAR  rnd pow rnd attrib   excess | th det pow th rnd pow
+   50 |   0.0000   0.0487 |   0.0000   0.1138     0.0671  +0.1138 |     0.0000     0.1115
+  100 |   0.0000   0.0489 |   0.0000   0.1734     0.1329  +0.1734 |     0.0000     0.1741
+  200 |   0.0000   0.0484 |   0.0000   0.2974     0.2645  +0.2974 |     0.0000     0.2994
+  400 |   0.0000   0.0492 |   0.0000   0.5485     0.5276  +0.5485 |     0.0000     0.5501
+  800 |   0.0467   0.0484 |   1.0000   1.0000     1.0000  +0.0000 |     1.0000     1.0000
+
+=== exact theory: null FAR and k=1 power ===
+N=  50: detFAR=0.00000 detPow=0.00000 | rndFAR=0.04880 rndPow=0.11146 [attrib=0.06711]
+N= 100: detFAR=0.00000 detPow=0.00000 | rndFAR=0.04880 rndPow=0.17412 [attrib=0.13289]
+N= 200: detFAR=0.00000 detPow=0.00000 | rndFAR=0.04880 rndPow=0.29945 [attrib=0.26447]
+N= 400: detFAR=0.00000 detPow=0.00000 | rndFAR=0.04880 rndPow=0.55009 [attrib=0.52763]
+N= 800: detFAR=0.04636 detPow=1.00000 | rndFAR=0.04880 rndPow=1.00000 [attrib=1.00000]
+N= 900: detFAR=0.04132 detPow=1.00000 | rndFAR=0.04880 rndPow=1.00000 [attrib=1.00000]
+
+=== KNIFE-EDGE: exact N at which each method first detects (k=1, inf-SNR) ===
+  det Bonferroni power jumps 0 -> 1 at N = 759   (D/alpha - 1 = 759.0)
+  rnd Bonferroni reaches power = 1 at N = 759  (same N: attributable cap hits 1)
+  rnd Bonferroni first yields ANY excess over FAR at N = 1
+  -> deterministic is a STEP function, randomized is a RAMP of slope alpha/D=0.00131579/window step
+
+=== decomposition check at N=50: rnd pow = attrib + FAR - overlap ? ===
+  N=50: attrib=0.067105 + FAR=0.048802 - overlap=0.003275 = 0.112632 (= 0.111463)
+  N=100: attrib=0.132895 + FAR=0.048802 - overlap=0.006486 = 0.175211 (= 0.174124)

@@ -1,0 +1,341 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 20,
+    "page": 1,
+    "per_page": 2,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (MOMENT: A Family of Open Time-series Foundation Models) in the title, most cited first",
+      "x_new_oql": "get works with (MOMENT: A Family of Open Time-series Foundation Models) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "MOMENT: A Family of Open Time-series Foundation Models",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:MOMENT: A Family of Open Time-series Foundation Models&sort=cited_by_count:desc&per_page=2&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4391631862",
+      "doi": "https://doi.org/10.48550/arxiv.2402.03885",
+      "display_name": "MOMENT: A Family of Open Time-series Foundation Models",
+      "publication_year": 2024,
+      "cited_by_count": 1004,
+      "primary_location": {
+        "id": "pmh:oai:proceedings.mlr.press:v235/goswami24a",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://proceedings.mlr.press/v235/goswami24a.html",
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/goswami24a/goswami24a.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306419644",
+          "display_name": "International Conference on Machine Learning",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the 41st International Conference on Machine Learning",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5032798300",
+            "display_name": "Mononito Goswami",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4117-5558",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4117-5558"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Goswami, Mononito",
+          "raw_affiliation_strings": [
+            "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5093887462",
+            "display_name": "Konrad Szafer",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0005-6900-0484",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-6900-0484"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Szafer, Konrad",
+          "raw_affiliation_strings": [
+            "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5071233426",
+            "display_name": "Arjun Choudhry",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3416-6020",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3416-6020",
+              "https://orcid.org/0000-0002-1718-3718"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Choudhry, Arjun",
+          "raw_affiliation_strings": [
+            "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5079963457",
+            "display_name": "Yi-Fu Cai",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0706-8465",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0706-8465"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Cai, Yifu",
+          "raw_affiliation_strings": [
+            "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100734294",
+            "display_name": "Shuo Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2395-6537",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2395-6537"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I79576946",
+              "display_name": "University of Pennsylvania",
+              "ror": "https://ror.org/00b30xv10",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I79576946"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Li, Shuo",
+          "raw_affiliation_strings": [
+            "University of Pennsylva- nia , Philadelphia , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Pennsylva- nia , Philadelphia , USA",
+              "institution_ids": [
+                "https://openalex.org/I79576946"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5037154494",
+            "display_name": "Artur W. Dubrawski",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2372-0831",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2372-0831"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Dubrawski, Artur",
+          "raw_affiliation_strings": [
+            "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Auton Lab , Robotics Institute , Carnegie Mellon University , Pittsburgh , USA",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    }
+  ],
+  "group_by": []
+}

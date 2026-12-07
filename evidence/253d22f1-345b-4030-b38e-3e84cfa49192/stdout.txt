@@ -1,0 +1,13 @@
+### EXP3: ZERO-IQR CONSTANT CHANNELS + benign single-sample glitches
+### anomaly-free world; glitch prob p per constant channel per step, glitch mag g
+### Nch=64, Nsys=256, alpha=0.05, D=38 (10 constant). All FARs should be ~0.05.
+
+ glitch p/ch/step     g |      rex_eps     rex_pool  rex_poolmed      rex_cap   rex_winsor     rex_long      maxrank
+            0.000   0.5 |       0.0466       0.0469       0.0466       0.0466       0.0466       0.0474       0.0000
+            0.001   0.5 |       0.0472       0.0482       0.0472       0.0472       0.0472       0.0466       0.0000
+            0.005   0.5 |       0.0411       0.0445       0.0415       0.0415       0.0471       0.0409       0.0000
+            0.020   0.5 |       0.0071       0.0298       0.0071       0.0071       0.0428       0.0071       0.0000
+            0.080   0.5 |       0.0274       0.0285       0.0295       0.0295       0.0462       0.0295       0.0000
+
+thresholds (p=0.005, g=0.5): {'rex_eps': 50000004.174, 'rex_pool': 6.546, 'rex_poolmed': 7.174, 'rex_cap': 7.174, 'rex_winsor': 6.486, 'rex_long': 7.174, 'maxrank': 4.174}
+thresholds (p=0.08,  g=0.5): {'rex_eps': 50000003.076, 'rex_pool': 6.076, 'rex_poolmed': 6.13, 'rex_cap': 6.13, 'rex_winsor': 5.974, 'rex_long': 6.076, 'maxrank': 4.174}

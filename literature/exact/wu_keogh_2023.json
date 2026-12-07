@@ -1,0 +1,330 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 2,
+    "db_response_time_ms": 24,
+    "page": 1,
+    "per_page": 2,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Current Time Series Anomaly Detection Benchmarks are Flawed \"and\" are Creating the Illusion of Progress) in the title, most cited first",
+      "x_new_oql": "get works with (Current Time Series Anomaly Detection Benchmarks are Flawed \"and\" are Creating the Illusion of Progress) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress&sort=cited_by_count:desc&per_page=2&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3091751937",
+      "doi": "https://doi.org/10.1109/tkde.2021.3112126",
+      "display_name": "Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress",
+      "publication_year": 2021,
+      "cited_by_count": 516,
+      "primary_location": {
+        "id": "doi:10.1109/tkde.2021.3112126",
+        "doi": "https://doi.org/10.1109/tkde.2021.3112126",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/tkde.2021.3112126",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S30698027",
+          "display_name": "IEEE Transactions on Knowledge and Data Engineering",
+          "issn_l": "1041-4347",
+          "issn": [
+            "1041-4347",
+            "1558-2191",
+            "2326-3865"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "fnege-3",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320439",
+          "host_organization_name": "IEEE Computer Society",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320439",
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "IEEE Computer Society",
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Transactions on Knowledge and Data Engineering",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5038042250",
+            "display_name": "Renjie Wu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9326-7772",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9326-7772"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103635307",
+              "display_name": "University of California, Riverside",
+              "ror": "https://ror.org/03nawhv43",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Renjie Wu",
+          "raw_affiliation_strings": [
+            "Computer Science and Engineering, University of California Riverside, 8790 Riverside, California, United States, 92521-0429 (e-mail: rwu034@ucr.edu)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Computer Science and Engineering, University of California Riverside, 8790 Riverside, California, United States, 92521-0429 (e-mail: rwu034@ucr.edu)",
+              "institution_ids": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5078245746",
+            "display_name": "Eamonn Keogh",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4188-3968",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4188-3968"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103635307",
+              "display_name": "University of California, Riverside",
+              "ror": "https://ror.org/03nawhv43",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Eamonn Keogh",
+          "raw_affiliation_strings": [
+            "comp sci, UCR, Riverside, California, United States, 92521 (e-mail: eamonn@cs.ucr.edu)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "comp sci, UCR, Riverside, California, United States, 92521 (e-mail: eamonn@cs.ucr.edu)",
+              "institution_ids": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "1"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4289534063",
+      "doi": "https://doi.org/10.1109/icde53745.2022.00116",
+      "display_name": "Current Time Series Anomaly Detection Benchmarks are Flawed and are Creating the Illusion of Progress (Extended Abstract)",
+      "publication_year": 2022,
+      "cited_by_count": 53,
+      "primary_location": {
+        "id": "doi:10.1109/icde53745.2022.00116",
+        "doi": "https://doi.org/10.1109/icde53745.2022.00116",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/icde53745.2022.00116",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210210321",
+          "display_name": "IEEE International Conference on Data Engineering (ICDE)",
+          "issn_l": "1084-4627",
+          "issn": [
+            "1084-4627",
+            "2375-0286"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "norway-2"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "2022 IEEE 38th International Conference on Data Engineering (ICDE)",
+        "raw_type": "proceedings-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5038042250",
+            "display_name": "Renjie Wu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9326-7772",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9326-7772"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103635307",
+              "display_name": "University of California, Riverside",
+              "ror": "https://ror.org/03nawhv43",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Renjie Wu",
+          "raw_affiliation_strings": [
+            "University of California,Computer Science & Engineering Department,Riverside"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California,Computer Science & Engineering Department,Riverside",
+              "institution_ids": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5078245746",
+            "display_name": "Eamonn Keogh",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4188-3968",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4188-3968"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I103635307",
+              "display_name": "University of California, Riverside",
+              "ror": "https://ror.org/03nawhv43",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Eamonn J. Keogh",
+          "raw_affiliation_strings": [
+            "University of California,Computer Science & Engineering Department,Riverside"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California,Computer Science & Engineering Department,Riverside",
+              "institution_ids": [
+                "https://openalex.org/I103635307"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "1479",
+        "last_page": "1480"
+      }
+    }
+  ],
+  "group_by": []
+}

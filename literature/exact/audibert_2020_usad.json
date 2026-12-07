@@ -1,0 +1,302 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 12,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (USAD: UnSupervised Anomaly Detection on Multivariate Time Series) in the title, most cited first",
+      "x_new_oql": "get works with (USAD: UnSupervised Anomaly Detection on Multivariate Time Series) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "USAD: UnSupervised Anomaly Detection on Multivariate Time Series",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:USAD: UnSupervised Anomaly Detection on Multivariate Time Series&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3081497074",
+      "doi": "https://doi.org/10.1145/3394486.3403392",
+      "display_name": "USAD: UnSupervised Anomaly Detection on Multivariate Time Series",
+      "publication_year": 2020,
+      "cited_by_count": 1956,
+      "primary_location": {
+        "id": "doi:10.1145/3394486.3403392",
+        "doi": "https://doi.org/10.1145/3394486.3403392",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1145/3394486.3403392",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3394486.3403392",
+        "source": {
+          "id": "https://openalex.org/S4363608767",
+          "display_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "conference"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the 26th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining",
+        "raw_type": "proceedings-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5062541337",
+            "display_name": "Julien Audibert",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0003-2311-2398",
+            "observed_orcids": [
+              "https://orcid.org/0009-0003-2311-2398"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1902872",
+              "display_name": "EURECOM",
+              "ror": "https://ror.org/00sse7z02",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I1902872",
+                "https://openalex.org/I205703379"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Julien Audibert",
+          "raw_affiliation_strings": [
+            "EURECOM & Orange, Sophia Antipolis, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "EURECOM & Orange, Sophia Antipolis, France",
+              "institution_ids": [
+                "https://openalex.org/I1902872"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5017009335",
+            "display_name": "Pietro Michiardi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4675-7677",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4675-7677"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1902872",
+              "display_name": "EURECOM",
+              "ror": "https://ror.org/00sse7z02",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I1902872",
+                "https://openalex.org/I205703379"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Pietro Michiardi",
+          "raw_affiliation_strings": [
+            "EURECOM, Biot, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "EURECOM, Biot, France",
+              "institution_ids": [
+                "https://openalex.org/I1902872"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5064260662",
+            "display_name": "Fr\u00e9d\u00e9ric Guyard",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3370-9038",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3370-9038"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I19370010",
+              "display_name": "Orange (France)",
+              "ror": "https://ror.org/035j0tq82",
+              "country_code": "FR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I19370010"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Fr\u00e9d\u00e9ric Guyard",
+          "raw_affiliation_strings": [
+            "Orange Labs, Sophia Antipolis, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Orange Labs, Sophia Antipolis, France",
+              "institution_ids": [
+                "https://openalex.org/I19370010"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5007782519",
+            "display_name": "S\u00e9bastien Marti",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I19370010",
+              "display_name": "Orange (France)",
+              "ror": "https://ror.org/035j0tq82",
+              "country_code": "FR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I19370010"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "S\u00e9bastien Marti",
+          "raw_affiliation_strings": [
+            "Orange, Sophia Antipolis, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Orange, Sophia Antipolis, France",
+              "institution_ids": [
+                "https://openalex.org/I19370010"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5032634346",
+            "display_name": "Mar\u00eda A. Zuluaga",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1147-766X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1147-766X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1902872",
+              "display_name": "EURECOM",
+              "ror": "https://ror.org/00sse7z02",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I1902872",
+                "https://openalex.org/I205703379"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Maria A. Zuluaga",
+          "raw_affiliation_strings": [
+            "EURECOM, Biot, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "EURECOM, Biot, France",
+              "institution_ids": [
+                "https://openalex.org/I1902872"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "3395",
+        "last_page": "3404"
+      }
+    }
+  ],
+  "group_by": []
+}

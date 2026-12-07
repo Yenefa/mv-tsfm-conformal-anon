@@ -1,0 +1,25 @@
+\begin{snwidetable}[!htbp]
+\caption{Winsorisation-cap ablation for \texttt{Max-WREx + OC} on all 28 SMD machines ($N_{\mathrm{ch}}=N_{\mathrm{sys}}=200$, $\alpha=0.05$, native $[0,1]$ scale). The cap $\tau$ bounds the anomaly signal at $\log(N_{\mathrm{ch}}+1)+\tau$; the unbounded reference aggregators \texttt{Max-LREx + OC} and \texttt{Max-RobustZ + OC} are shown for comparison. Med.\ thr.\ is the median Stage-2 conformal threshold across machines.}
+\label{tab:tau}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+\textbf{Backbone} & \textbf{Aggregator} & \textbf{FAR} & \textbf{Pt-F1} & \textbf{Ev-Rec} & \textbf{Ev-F1} & \textbf{Med.\ thr.} \\
+\midrule
+Chronos-Bolt-Small (48M) & $\tau=1$ & 0.0565 & 0.0670 & 0.9782 & 0.0980 & 5.83 \\
+ & $\tau=3$ & 0.0550 & 0.0679 & 0.9818 & 0.0988 & 6.94 \\
+ & $\tau=10$ & 0.0527 & 0.0686 & 0.9806 & 0.1006 & 11.62 \\
+ & $\tau=\infty$ (no cap) & 0.0535 & 0.0673 & 0.9806 & 0.0982 & 7.15 \\
+ & \texttt{Max-LREx + OC} (unbounded) & 0.0556 & 0.0674 & 0.9818 & 0.0978 & 6.09 \\
+ & \texttt{Max-RobustZ + OC} (unbounded) & 0.0529 & 0.0670 & 0.9806 & 0.1021 & 2.69 \\
+\midrule
+TimesFM-2.5 (200M) & $\tau=1$ & 0.0570 & 0.0675 & 0.9814 & 0.0964 & 5.84 \\
+ & $\tau=3$ & 0.0553 & 0.0682 & 0.9850 & 0.0969 & 6.97 \\
+ & $\tau=10$ & 0.0529 & 0.0700 & 0.9850 & 0.1015 & 11.69 \\
+ & $\tau=\infty$ (no cap) & 0.0536 & 0.0695 & 0.9882 & 0.1008 & 7.17 \\
+ & \texttt{Max-LREx + OC} (unbounded) & 0.0559 & 0.0682 & 0.9850 & 0.0968 & 6.12 \\
+ & \texttt{Max-RobustZ + OC} (unbounded) & 0.0528 & 0.0697 & 0.9811 & 0.1036 & 2.82 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{snwidetable}

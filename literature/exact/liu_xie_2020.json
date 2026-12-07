@@ -1,0 +1,705 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 14,
+    "db_response_time_ms": 76,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Cauchy Combination Test) in the title, most cited first",
+      "x_new_oql": "get works with (Cauchy Combination Test) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Cauchy Combination Test",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Cauchy Combination Test&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2889418962",
+      "doi": "https://doi.org/10.1080/01621459.2018.1554485",
+      "display_name": "Cauchy Combination Test: A Powerful Test With Analytic p -Value Calculation Under Arbitrary Dependency Structures",
+      "publication_year": 2019,
+      "cited_by_count": 675,
+      "primary_location": {
+        "id": "doi:10.1080/01621459.2018.1554485",
+        "doi": "https://doi.org/10.1080/01621459.2018.1554485",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1080/01621459.2018.1554485",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4394736638",
+          "display_name": "Journal of the American Statistical Association",
+          "issn_l": "0162-1459",
+          "issn": [
+            "0162-1459",
+            "1537-274X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "jufo-3",
+            "ki-jl-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320547",
+          "host_organization_name": "Taylor & Francis",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320547",
+            "https://openalex.org/P4310320449"
+          ],
+          "host_organization_lineage_names": [
+            "Taylor & Francis",
+            "Informa"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the American Statistical Association",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5009978859",
+            "display_name": "Yaowu Liu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9869-0406",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9869-0406"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I136199984",
+              "display_name": "Harvard University",
+              "ror": "https://ror.org/03vek6s52",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yaowu Liu",
+          "raw_affiliation_strings": [
+            "Department of Biostatistics, Harvard School of Public Health, Boston, MA;"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Biostatistics, Harvard School of Public Health, Boston, MA;",
+              "institution_ids": [
+                "https://openalex.org/I136199984"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5016278248",
+            "display_name": "Jun Hua Xie",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1444-9234",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1444-9234"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I219193219",
+              "display_name": "Purdue University West Lafayette",
+              "ror": "https://ror.org/02dqehb95",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I219193219"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Jun Xie",
+          "raw_affiliation_strings": [
+            "Department of Statistics, Purdue University, West Lafayette, IN"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Statistics, Purdue University, West Lafayette, IN",
+              "institution_ids": [
+                "https://openalex.org/I219193219"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "115",
+        "issue": "529",
+        "first_page": "393",
+        "last_page": "402"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4292838354",
+      "doi": "https://doi.org/10.1080/00031305.2022.2116109",
+      "display_name": "The Cauchy Combination Test under Arbitrary Dependence Structures",
+      "publication_year": 2022,
+      "cited_by_count": 51,
+      "primary_location": {
+        "id": "doi:10.1080/00031305.2022.2116109",
+        "doi": "https://doi.org/10.1080/00031305.2022.2116109",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1080/00031305.2022.2116109",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4179095",
+          "display_name": "The American Statistician",
+          "issn_l": "0003-1305",
+          "issn": [
+            "0003-1305",
+            "1537-2731"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-b",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320547",
+          "host_organization_name": "Taylor & Francis",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320547",
+            "https://openalex.org/P4310320449"
+          ],
+          "host_organization_lineage_names": [
+            "Taylor & Francis",
+            "Informa"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The American Statistician",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5048744240",
+            "display_name": "Mingya Long",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7494-1378",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7494-1378"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I19820366",
+              "display_name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "country_code": "CN",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I19820366"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210120485",
+              "display_name": "Academy of Mathematics and Systems Science",
+              "ror": "https://ror.org/02jkmyk67",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210165038",
+              "display_name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210165038"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mingya Long",
+          "raw_affiliation_strings": [
+            "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, University of Chinese Academy of Sciences, Beijing, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, University of Chinese Academy of Sciences, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485",
+                "https://openalex.org/I4210165038"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5062938808",
+            "display_name": "Zhengbang Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6364-0086",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6364-0086"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40963666",
+              "display_name": "Central China Normal University",
+              "ror": "https://ror.org/03x1jna21",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40963666"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zhengbang Li",
+          "raw_affiliation_strings": [
+            "Central China Normal University, Wuhan, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Central China Normal University, Wuhan, China",
+              "institution_ids": [
+                "https://openalex.org/I40963666"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5115592026",
+            "display_name": "Wei Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0004-4280-7563",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-4280-7563"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I19820366",
+              "display_name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "country_code": "CN",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I19820366"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210120485",
+              "display_name": "Academy of Mathematics and Systems Science",
+              "ror": "https://ror.org/02jkmyk67",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210165038",
+              "display_name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210165038"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wei Zhang",
+          "raw_affiliation_strings": [
+            "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, University of Chinese Academy of Sciences, Beijing, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, University of Chinese Academy of Sciences, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485",
+                "https://openalex.org/I4210165038"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5002140917",
+            "display_name": "Qizhai Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3325-8265",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3325-8265"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I19820366",
+              "display_name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "country_code": "CN",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I19820366"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210120485",
+              "display_name": "Academy of Mathematics and Systems Science",
+              "ror": "https://ror.org/02jkmyk67",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210165038",
+              "display_name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210165038"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Qizhai Li",
+          "raw_affiliation_strings": [
+            "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, University of Chinese Academy of Sciences, Beijing, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, University of Chinese Academy of Sciences, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485",
+                "https://openalex.org/I4210165038"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "77",
+        "issue": "2",
+        "first_page": "134",
+        "last_page": "142"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4385525323",
+      "doi": "https://doi.org/10.1371/journal.pone.0289498",
+      "display_name": "Cauchy combination omnibus test for normality",
+      "publication_year": 2023,
+      "cited_by_count": 8,
+      "primary_location": {
+        "id": "doi:10.1371/journal.pone.0289498",
+        "doi": "https://doi.org/10.1371/journal.pone.0289498",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1371/journal.pone.0289498",
+        "pdf_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0289498&type=printable",
+        "source": {
+          "id": "https://openalex.org/S202381698",
+          "display_name": "PLoS ONE",
+          "issn_l": "1932-6203",
+          "issn": [
+            "1932-6203"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "doyens",
+            "erih-plus",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310315706",
+          "host_organization_name": "Public Library of Science",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310315706"
+          ],
+          "host_organization_lineage_names": [
+            "Public Library of Science"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "PLOS ONE",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5101462125",
+            "display_name": "Zhen Meng",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0337-422X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0337-422X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I90259746",
+              "display_name": "Capital University of Economics and Business",
+              "ror": "https://ror.org/01r5sf951",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I90259746"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/funding-acquisition",
+              "display_name": "Funding acquisition"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/software",
+              "display_name": "Software"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing \u2013 original draft"
+            }
+          ],
+          "raw_author_name": "Zhen Meng",
+          "raw_affiliation_strings": [
+            "School of Statistics, Capital University of Economics and Business, Beijing, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-0337-422X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Statistics, Capital University of Economics and Business, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I90259746"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5102978123",
+            "display_name": "Zhenzhen Jiang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0000-0656-9343",
+            "observed_orcids": [
+              "https://orcid.org/0009-0000-0656-9343"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I19820366",
+              "display_name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "country_code": "CN",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I19820366"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210120485",
+              "display_name": "Academy of Mathematics and Systems Science",
+              "ror": "https://ror.org/02jkmyk67",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210165038",
+              "display_name": "University of Chinese Academy of Sciences",
+              "ror": "https://ror.org/05qbk4x57",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210165038"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/software",
+              "display_name": "Software"
+            }
+          ],
+          "raw_author_name": "Zhenzhen Jiang",
+          "raw_affiliation_strings": [
+            "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing, China",
+            "School of Mathematical Sciences, University of Chinese Academy of Sciences, Beijing, China"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0000-0656-9343",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Mathematical Sciences, University of Chinese Academy of Sciences, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210165038"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "18",
+        "issue": "8",
+        "first_page": "e0289498",
+        "last_page": "e0289498"
+      }
+    }
+  ],
+  "group_by": []
+}

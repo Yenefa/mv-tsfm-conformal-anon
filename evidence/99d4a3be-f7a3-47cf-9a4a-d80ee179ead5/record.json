@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:25:46.689892+00:00",
+  "title": "T1b: corrected Bonferroni det-vs-randomized table + exact knife-edge thresholds",
+  "sandbox": "wsl-bwrap"
+}

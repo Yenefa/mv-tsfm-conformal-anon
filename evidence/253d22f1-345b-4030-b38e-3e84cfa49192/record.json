@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:32:40.227254+00:00",
+  "title": "EXP3: zero-IQR constant channels + glitches — eps blow-up test",
+  "sandbox": "wsl-bwrap"
+}

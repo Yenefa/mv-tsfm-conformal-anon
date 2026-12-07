@@ -1,0 +1,142 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 21,
+    "page": 1,
+    "per_page": 2,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Evaluating Real-Time Anomaly Detection Algorithms - The Numenta Anomaly Benchmark) in the title, most cited first",
+      "x_new_oql": "get works with (Evaluating Real-Time Anomaly Detection Algorithms - The Numenta Anomaly Benchmark) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Evaluating Real-Time Anomaly Detection Algorithms - The Numenta Anomaly Benchmark",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Evaluating Real-Time Anomaly Detection Algorithms - The Numenta Anomaly Benchmark&sort=cited_by_count:desc&per_page=2&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2191950414",
+      "doi": "https://doi.org/10.1109/icmla.2015.141",
+      "display_name": "Evaluating Real-Time Anomaly Detection Algorithms -- The Numenta Anomaly Benchmark",
+      "publication_year": 2015,
+      "cited_by_count": 720,
+      "primary_location": {
+        "id": "doi:10.1109/icmla.2015.141",
+        "doi": "https://doi.org/10.1109/icmla.2015.141",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/icmla.2015.141",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306419645",
+          "display_name": "International Conference on Machine Learning and Applications",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "2015 IEEE 14th International Conference on Machine Learning and Applications (ICMLA)",
+        "raw_type": "proceedings-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5000311824",
+            "display_name": "Alexander Lavin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3422-7820",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3422-7820"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alexander Lavin",
+          "raw_affiliation_strings": [
+            "Numenta, Inc., Redwood City, CA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Numenta, Inc., Redwood City, CA",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5049553911",
+            "display_name": "Subutai Ahmad",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2141-0629",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2141-0629"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Subutai Ahmad",
+          "raw_affiliation_strings": [
+            "Numenta, Inc., Redwood City, CA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Numenta, Inc., Redwood City, CA",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "38",
+        "last_page": "44"
+      }
+    }
+  ],
+  "group_by": []
+}

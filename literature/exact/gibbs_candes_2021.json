@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 3,
+    "db_response_time_ms": 37,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Adaptive Conformal Inference Under Distribution Shift) in the title, most cited first",
+      "x_new_oql": "get works with (Adaptive Conformal Inference Under Distribution Shift) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Adaptive Conformal Inference Under Distribution Shift",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Adaptive Conformal Inference Under Distribution Shift&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3172668605",
+      "doi": "https://doi.org/10.48550/arxiv.2106.00170",
+      "display_name": "Adaptive Conformal Inference Under Distribution Shift",
+      "publication_year": 2021,
+      "cited_by_count": 972,
+      "primary_location": {
+        "id": "pmh:oai:proceedings.neurips.cc:2021/0d441de75945e5acbc865406fc9a2559",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/0d441de75945e5acbc865406fc9a2559-Abstract.html",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2021/file/0d441de75945e5acbc865406fc9a2559-Paper.pdf",
+        "source": {
+          "id": "https://openalex.org/S4363606243",
+          "display_name": "neural information processing systems",
+          "issn_l": "1049-5258",
+          "issn": [
+            "1049-5258"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "norway-2"
+          ],
+          "host_organization": "https://openalex.org/P4404678063",
+          "host_organization_name": "Neural Information Processing Systems Foundation",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404678063"
+          ],
+          "host_organization_lineage_names": [
+            "Neural Information Processing Systems Foundation"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Advances in Neural Information Processing Systems 34",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5034642620",
+            "display_name": "Isaac Gibbs",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gibbs, Isaac",
+          "raw_affiliation_strings": [
+            "Department of Statistics Stanford University",
+            "Stanford University ()"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Statistics Stanford University",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Stanford University ()",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5072495084",
+            "display_name": "Emmanuel J. Cand\u00e8s",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9234-924X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9234-924X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Cand\u00e8s, Emmanuel",
+          "raw_affiliation_strings": [
+            "Stanford University ()"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Stanford University ()",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "34",
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    },
+    {
+      "id": "https://openalex.org/W7238646556",
+      "doi": null,
+      "display_name": "Score-Based Diffusion Priors for Adaptive Conformal Inference under Distribution Shift",
+      "publication_year": 2026,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "pmh:oai:proceedings.mlr.press:v337/jiang26a",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://proceedings.mlr.press/v337/jiang26a.html",
+        "pdf_url": "https://raw.githubusercontent.com/mlresearch/v337/main/assets/jiang26a/jiang26a.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306421103",
+          "display_name": "Uncertainty in Artificial Intelligence",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5143587488",
+            "display_name": "Xiangyu Jiang",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204831749",
+              "display_name": "Southwestern University of Finance and Economics",
+              "ror": "https://ror.org/04ewct822",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204831749"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Xiangyu Jiang",
+          "raw_affiliation_strings": [
+            "Southwestern University of Finance and Economics , Chengdu , China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Southwestern University of Finance and Economics , Chengdu , China",
+              "institution_ids": [
+                "https://openalex.org/I204831749"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    },
+    {
+      "id": "https://openalex.org/W7213543174",
+      "doi": "https://doi.org/10.1109/sam68950.2026.11687984",
+      "display_name": "Robust Wind Power Interval Forecasting via Adaptive Graph Conformal Inference Under Distribution Shifts",
+      "publication_year": 2026,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1109/sam68950.2026.11687984",
+        "doi": "https://doi.org/10.1109/sam68950.2026.11687984",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/sam68950.2026.11687984",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4393917545",
+          "display_name": "IEEE Sensor Array and Multichannel Signal Processing Workshop (SAM)",
+          "issn_l": "1551-2282",
+          "issn": [
+            "1551-2282"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "jufo-1",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "2026 IEEE 14th Sensor Array and Multichannel Signal Processing Workshop (SAM)",
+        "raw_type": "proceedings-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5152087008",
+            "display_name": "Yang Bian",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210153869",
+              "display_name": "Huai'an University",
+              "ror": "https://ror.org/0555ezg60",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210153869"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yang Bian",
+          "raw_affiliation_strings": [
+            "Huaiyin Institute of Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Huaiyin Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I4210153869"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5103116616",
+            "display_name": "Jie Bao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3668-5502",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3668-5502"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210153869",
+              "display_name": "Huai'an University",
+              "ror": "https://ror.org/0555ezg60",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210153869"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jie Bao",
+          "raw_affiliation_strings": [
+            "Huaiyin Institute of Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Huaiyin Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I4210153869"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5152058697",
+            "display_name": "Suqun Cao",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210153869",
+              "display_name": "Huai'an University",
+              "ror": "https://ror.org/0555ezg60",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210153869"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Suqun Cao",
+          "raw_affiliation_strings": [
+            "Huaiyin Institute of Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Huaiyin Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I4210153869"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5103025031",
+            "display_name": "Rui Luo",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0711-8039",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0711-8039"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I168719708",
+              "display_name": "City University of Hong Kong",
+              "ror": "https://ror.org/03q8dnn23",
+              "country_code": "HK",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I168719708"
+              ]
+            }
+          ],
+          "countries": [
+            "HK"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rui Luo",
+          "raw_affiliation_strings": [
+            "City University of Hong Kong, Hong Kong, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "City University of Hong Kong, Hong Kong, China",
+              "institution_ids": [
+                "https://openalex.org/I168719708"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "1",
+        "last_page": "5"
+      }
+    }
+  ],
+  "group_by": []
+}

@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 5,
+    "db_response_time_ms": 18,
+    "page": 1,
+    "per_page": 2,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Algorithmic Learning in a Random World) in the title, most cited first",
+      "x_new_oql": "get works with (Algorithmic Learning in a Random World) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Algorithmic Learning in a Random World",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Algorithmic Learning in a Random World&sort=cited_by_count:desc&per_page=2&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W1553101044",
+      "doi": "https://doi.org/10.1007/b106715",
+      "display_name": "Algorithmic Learning in a Random World",
+      "publication_year": 2005,
+      "cited_by_count": 4275,
+      "primary_location": {
+        "id": "doi:10.1007/b106715",
+        "doi": "https://doi.org/10.1007/b106715",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/b106715",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463937",
+          "display_name": "Springer eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319965",
+          "host_organization_name": "Springer Nature",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Nature"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "book"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5063978613",
+            "display_name": "Vladimir Vovk",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2602-6877",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2602-6877"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I184558857",
+              "display_name": "Royal Holloway University of London",
+              "ror": "https://ror.org/04g2vpn86",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vovk, Vladimir",
+          "raw_affiliation_strings": [
+            "\u2020Royal Holloway, University of London"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "\u2020Royal Holloway, University of London",
+              "institution_ids": [
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035540038",
+            "display_name": "Alex Gammerman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9671-8441",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9671-8441"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I184558857",
+              "display_name": "Royal Holloway University of London",
+              "ror": "https://ror.org/04g2vpn86",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Gammerman, Alex",
+          "raw_affiliation_strings": [
+            "\u2020Royal Holloway, University of London"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "\u2020Royal Holloway, University of London",
+              "institution_ids": [
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5141756115",
+            "display_name": "Glenn Shafer",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shafer, Glenn",
+          "raw_affiliation_strings": [
+            "RBS Acctg & Info Systems"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "RBS Acctg & Info Systems",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    },
+    {
+      "id": "https://openalex.org/W4312294904",
+      "doi": "https://doi.org/10.1007/978-3-031-06649-8",
+      "display_name": "Algorithmic Learning in a Random World",
+      "publication_year": 2022,
+      "cited_by_count": 394,
+      "primary_location": {
+        "id": "doi:10.1007/978-3-031-06649-8",
+        "doi": "https://doi.org/10.1007/978-3-031-06649-8",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/978-3-031-06649-8",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463937",
+          "display_name": "Springer eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319965",
+          "host_organization_name": "Springer Nature",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Nature"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": null,
+        "raw_type": "book"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5063978613",
+            "display_name": "Vladimir Vovk",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2602-6877",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2602-6877"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I184558857",
+              "display_name": "Royal Holloway University of London",
+              "ror": "https://ror.org/04g2vpn86",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I124357947",
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vladimir Vovk",
+          "raw_affiliation_strings": [
+            "Royal Holloway, University of London, London, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Royal Holloway, University of London, London, UK",
+              "institution_ids": [
+                "https://openalex.org/I184558857"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035540038",
+            "display_name": "Alex Gammerman",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9671-8441",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9671-8441"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I102322142",
+              "display_name": "Rutgers, The State University of New Jersey",
+              "ror": "https://ror.org/05vt9qd57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I102322142"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Alexander Gammerman",
+          "raw_affiliation_strings": [
+            "Rutgers University, Newark, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Rutgers University, Newark, USA",
+              "institution_ids": [
+                "https://openalex.org/I102322142"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5105842094",
+            "display_name": "Glenn R. Shafer",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2148-2451",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2148-2451"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I102322142",
+              "display_name": "Rutgers, The State University of New Jersey",
+              "ror": "https://ror.org/05vt9qd57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I102322142"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Glenn Shafer",
+          "raw_affiliation_strings": [
+            "Rutgers University, Newark, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Rutgers University, Newark, USA",
+              "institution_ids": [
+                "https://openalex.org/I102322142"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    }
+  ],
+  "group_by": []
+}

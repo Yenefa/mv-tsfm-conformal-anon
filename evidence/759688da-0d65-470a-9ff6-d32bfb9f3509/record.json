@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:32:29.259041+00:00",
+  "title": "T6: consolidated combiner comparison (size+power) and real-conformal dependence validation",
+  "sandbox": "wsl-bwrap"
+}

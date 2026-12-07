@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:22:06.249013+00:00",
+  "title": "Locate research_protocol and smd_profile inputs",
+  "sandbox": "wsl-bwrap"
+}

@@ -1,0 +1,1156 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 3,
+    "db_response_time_ms": 57,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy) in the title, most cited first",
+      "x_new_oql": "get works with (Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3204263062",
+      "doi": "https://doi.org/10.48550/arxiv.2110.02642",
+      "display_name": "Anomaly Transformer: Time Series Anomaly Detection with Association Discrepancy",
+      "publication_year": 2022,
+      "cited_by_count": 1618,
+      "primary_location": {
+        "id": "pmh:oai:iclr.cc:2022/LzQQ89U1qm_",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://openreview.net/forum?id=LzQQ89U1qm_",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306419637",
+          "display_name": "International Conference on Learning Representations",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Conference on Learning Representations 2022",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5066274144",
+            "display_name": "Jiehui Xu",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xu, Jiehui",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , China",
+            "Tsinghua University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Tsinghua University",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5002224926",
+            "display_name": "Haixu Wu",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0007-5715-0527",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-5715-0527",
+              "https://orcid.org/0000-0003-4644-0354",
+              "https://orcid.org/0009-0003-7261-0705"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wu, Haixu",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , China",
+            "Tsinghua University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Tsinghua University",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100373517",
+            "display_name": "Jianmin Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6841-7943",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6841-7943"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wang, Jianmin",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , China",
+            "Tsinghua University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Tsinghua University",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5019241553",
+            "display_name": "Mingsheng Long",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9421-463X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9421-463X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Long, Mingsheng",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , China",
+            "Tsinghua University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Tsinghua University",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    },
+    {
+      "id": "https://openalex.org/W4389331178",
+      "doi": "https://doi.org/10.1016/j.ins.2023.119978",
+      "display_name": "A time series anomaly detection method based on series-parallel transformers with spatial and temporal association discrepancies",
+      "publication_year": 2023,
+      "cited_by_count": 36,
+      "primary_location": {
+        "id": "doi:10.1016/j.ins.2023.119978",
+        "doi": "https://doi.org/10.1016/j.ins.2023.119978",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.ins.2023.119978",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S192650101",
+          "display_name": "Information Sciences",
+          "issn_l": "0020-0255",
+          "issn": [
+            "0020-0255",
+            "1872-6291"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-b",
+            "cwts-core",
+            "dongbi-b",
+            "fnege-4",
+            "jufo-3",
+            "ki-jl-1",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Information Sciences",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5032623063",
+            "display_name": "Shiyuan Fu",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139759216",
+              "display_name": "Beijing University of Posts and Telecommunications",
+              "ror": "https://ror.org/04w9fbh59",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shiyuan Fu",
+          "raw_affiliation_strings": [
+            "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China",
+              "institution_ids": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5072422271",
+            "display_name": "Xin Gao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1183-7223",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1183-7223"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139759216",
+              "display_name": "Beijing University of Posts and Telecommunications",
+              "ror": "https://ror.org/04w9fbh59",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Xin Gao",
+          "raw_affiliation_strings": [
+            "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China",
+              "institution_ids": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100302040",
+            "display_name": "Feng Zhai",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4392738113",
+              "display_name": "China Electric Power Research Institute",
+              "ror": "https://ror.org/05ehpzy81",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I17442442",
+                "https://openalex.org/I4392738113"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Feng Zhai",
+          "raw_affiliation_strings": [
+            "China Electric Power Research Institute Company Limited, Beijing 100192, China",
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "China Electric Power Research Institute Company Limited, Beijing 100192, China",
+              "institution_ids": [
+                "https://openalex.org/I4392738113"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin 300072, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5102972274",
+            "display_name": "Baofeng Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8517-2263",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8517-2263"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4392738113",
+              "display_name": "China Electric Power Research Institute",
+              "ror": "https://ror.org/05ehpzy81",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I17442442",
+                "https://openalex.org/I4392738113"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Baofeng Li",
+          "raw_affiliation_strings": [
+            "China Electric Power Research Institute Company Limited, Beijing 100192, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "China Electric Power Research Institute Company Limited, Beijing 100192, China",
+              "institution_ids": [
+                "https://openalex.org/I4392738113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5077569089",
+            "display_name": "Bing Xue",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4865-8026",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4865-8026"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139759216",
+              "display_name": "Beijing University of Posts and Telecommunications",
+              "ror": "https://ror.org/04w9fbh59",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bing Xue",
+          "raw_affiliation_strings": [
+            "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China",
+              "institution_ids": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5077782592",
+            "display_name": "Jiahao Yu",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-1520-4632",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-1520-4632"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139759216",
+              "display_name": "Beijing University of Posts and Telecommunications",
+              "ror": "https://ror.org/04w9fbh59",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jiahao Yu",
+          "raw_affiliation_strings": [
+            "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China",
+              "institution_ids": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5065177770",
+            "display_name": "Zhihang Meng",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139759216",
+              "display_name": "Beijing University of Posts and Telecommunications",
+              "ror": "https://ror.org/04w9fbh59",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zhihang Meng",
+          "raw_affiliation_strings": [
+            "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China",
+              "institution_ids": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5101517043",
+            "display_name": "Guangyao Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8822-0638",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8822-0638"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139759216",
+              "display_name": "Beijing University of Posts and Telecommunications",
+              "ror": "https://ror.org/04w9fbh59",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Guangyao Zhang",
+          "raw_affiliation_strings": [
+            "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Artificial Intelligence, Beijing University of Posts and Telecommunications, Beijing 100876, China",
+              "institution_ids": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "657",
+        "issue": null,
+        "first_page": "119978",
+        "last_page": "119978"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4407949303",
+      "doi": "https://doi.org/10.1109/jsen.2025.3543835",
+      "display_name": "AD2T: Multivariate Time-Series Anomaly Detection With Association Discrepancy Dual-Decoder Transformer",
+      "publication_year": 2025,
+      "cited_by_count": 14,
+      "primary_location": {
+        "id": "doi:10.1109/jsen.2025.3543835",
+        "doi": "https://doi.org/10.1109/jsen.2025.3543835",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/jsen.2025.3543835",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S189694085",
+          "display_name": "IEEE Sensors Journal",
+          "issn_l": "1530-437X",
+          "issn": [
+            "1530-437X",
+            "1558-1748",
+            "2379-9153"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-c",
+            "jufo-2",
+            "ki-jl-2",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310321027",
+          "host_organization_name": "IEEE Sensors Council",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321027",
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "IEEE Sensors Council",
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Sensors Journal",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5111440648",
+            "display_name": "Zezhong Li",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0009-7867-1019",
+            "observed_orcids": [
+              "https://orcid.org/0009-0009-7867-1019"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zezhong Li",
+          "raw_affiliation_strings": [
+            "School of Mechanical Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0009-7867-1019",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mechanical Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5026113129",
+            "display_name": "Wei Guo",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8175-5373",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8175-5373"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wei Guo",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8175-5373",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5055976919",
+            "display_name": "Jianpeng An",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9108-6182",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9108-6182"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jianpeng An",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9108-6182",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Qi Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0001-7952-950X",
+            "observed_orcids": [
+              "https://orcid.org/0009-0001-7952-950X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210140589",
+              "display_name": "China Huadian Corporation (China)",
+              "ror": "https://ror.org/03wj9h986",
+              "country_code": "CN",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210140589"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Qi Wang",
+          "raw_affiliation_strings": [
+            "Huadian Heavy Industries Company Ltd., Beijing, China"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0001-7952-950X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Huadian Heavy Industries Company Ltd., Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I4210140589"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Yingchun Mei",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0003-2092-7890",
+            "observed_orcids": [
+              "https://orcid.org/0009-0003-2092-7890"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210140589",
+              "display_name": "China Huadian Corporation (China)",
+              "ror": "https://ror.org/03wj9h986",
+              "country_code": "CN",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210140589"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yingchun Mei",
+          "raw_affiliation_strings": [
+            "Huadian Heavy Industries Company Ltd., Beijing, China"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0003-2092-7890",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Huadian Heavy Industries Company Ltd., Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I4210140589"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5065250586",
+            "display_name": "Rongshun Juan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0840-2528",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0840-2528"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rongshun Juan",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-0840-2528",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100690947",
+            "display_name": "Tianshu Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-9068-2819",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-9068-2819"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Tianshu Wang",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0006-9068-2819",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5138416818",
+            "display_name": "Yang Li",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0002-6510-1868",
+            "observed_orcids": [
+              "https://orcid.org/0009-0002-6510-1868",
+              "https://orcid.org/0000-0002-1127-6307"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yang Li",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0002-6510-1868",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5082820311",
+            "display_name": "Zhongke Gao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9551-202X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9551-202X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I162868743",
+              "display_name": "Tianjin University",
+              "ror": "https://ror.org/012tb2g32",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zhongke Gao",
+          "raw_affiliation_strings": [
+            "School of Electrical and Information Engineering, Tianjin University, Tianjin, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9551-202X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Electrical and Information Engineering, Tianjin University, Tianjin, China",
+              "institution_ids": [
+                "https://openalex.org/I162868743"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "25",
+        "issue": "7",
+        "first_page": "11710",
+        "last_page": "11721"
+      }
+    }
+  ],
+  "group_by": []
+}

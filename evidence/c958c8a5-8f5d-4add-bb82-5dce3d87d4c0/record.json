@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:29:03.588791+00:00",
+  "title": "EXP1: baseline comparison of all aggregators (sparse k=1 vs dense k=5)",
+  "sandbox": "wsl-bwrap"
+}

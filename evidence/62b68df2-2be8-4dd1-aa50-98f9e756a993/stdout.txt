@@ -1,0 +1,78 @@
+=== EXACT Prop-2 boundary: p_ceil = 1-(N/(N+1))^D_live <= alpha ===
+  D_live=38: collapse (p_ceil>alpha) for N_ch <=  740 ; p_ceil at N=100/200/400/800: 0.3148/0.1726/0.0905/0.0464
+  D_live=28: collapse (p_ceil>alpha) for N_ch <=  545 ; p_ceil at N=100/200/400/800: 0.2432/0.1303/0.0675/0.0344
+  D_live=20: collapse (p_ceil>alpha) for N_ch <=  389 ; p_ceil at N=100/200/400/800: 0.1805/0.0949/0.0487/0.0247
+  (Proposition-2 text says the barrier is 'N_ch <~ D/alpha = 760'; exact boundary is
+   D/|ln(1-alpha)| - 1 = 739.8 for D_live=38, i.e. 740 not 760.)
+
+=== prop-2 collapse is exactly reproduced by ceiling-saturation of the empirical (1-a) quantile ===
+ N_ch D_live   p_ceil |  Nsys  #need    P_sat power(=1-P_sat) | FAR_ge(->p_ceil)
+   50     38   0.5288 |    19      1   1.0000          0.0000 |           0.5288
+   50     38   0.5288 |    99      5   1.0000          0.0000 |           0.5288
+   50     38   0.5288 |   999     50   1.0000          0.0000 |           0.5288
+  100     38   0.3148 |    19      1   0.9992          0.0008 |           0.3148
+  100     38   0.3148 |    99      5   1.0000          0.0000 |           0.3148
+  100     38   0.3148 |   999     50   1.0000          0.0000 |           0.3148
+  200     38   0.1726 |    19      1   0.9727          0.0273 |           0.1726
+  200     38   0.1726 |    99      5   0.9999          0.0001 |           0.1726
+  200     38   0.1726 |   999     50   1.0000          0.0000 |           0.1726
+  400     38   0.0905 |    19      1   0.8352          0.1648 |           0.0905
+  400     38   0.0905 |    99      5   0.9515          0.0485 |           0.0905
+  400     38   0.0905 |   999     50   1.0000          0.0000 |           0.0905
+  740     38   0.0500 |    19      1   0.6228          0.3772 |           0.0500
+  740     38   0.0500 |    99      5   0.5554          0.4446 |           0.0500
+  740     38   0.0500 |   999     50   0.5187          0.4813 |           0.0500
+  800     38   0.0464 |    19      1   0.5942          0.4058 |           0.0464
+  800     38   0.0464 |    99      5   0.4875          0.5125 |           0.0464
+  800     38   0.0464 |   999     50   0.3097          0.6903 |           0.0464
+ 1000     38   0.0373 |    19      1   0.5140          0.4860 |           0.0373
+ 1000     38   0.0373 |    99      5   0.3096          0.6904 |           0.0373
+ 1000     38   0.0373 |   999     50   0.0240          0.9760 |           0.0373
+  200     38   0.1726 |    19      1   0.9727          0.0273 |           0.1726
+  200     38   0.1726 |    99      5   0.9999          0.0001 |           0.1726
+  200     38   0.1726 |   999     50   1.0000          0.0000 |           0.1726
+  200     28   0.1303 |    19      1   0.9296          0.0704 |           0.1303
+  200     28   0.1303 |    99      5   0.9975          0.0025 |           0.1303
+  200     28   0.1303 |   999     50   1.0000          0.0000 |           0.1303
+  600     28   0.0456 |    19      1   0.5877          0.4123 |           0.0456
+  600     28   0.0456 |    99      5   0.4721          0.5279 |           0.0456
+  600     28   0.0456 |   999     50   0.2677          0.7323 |           0.0456
+  800     28   0.0344 |    19      1   0.4855          0.5145 |           0.0344
+  800     28   0.0344 |    99      5   0.2544          0.7456 |           0.0344
+  800     28   0.0344 |   999     50   0.0062          0.9938 |           0.0344
+
+=== the USABLE threshold: N_ch needed for power>=0.9 (not merely p_ceil<alpha) ===
+  N_sys=  99: power>=0.9 needs N_ch>=1515 (D_live=38), N_ch>=1116 (D_live=28)   [vs validity boundary 740/545]
+  N_sys= 999: power>=0.9 needs N_ch>=899 (D_live=38), N_ch>=662 (D_live=28)   [vs validity boundary 740/545]
+  N_sys=4999: power>=0.9 needs N_ch>=805 (D_live=38), N_ch>=593 (D_live=28)   [vs validity boundary 740/545]
+
+=== MC: net P_0(ceiling) check (proxy vs exact), 20000 draws ===
+  N_ch=  50 D_live=38 rho=0.0: MC=0.5279  exact_indep=0.5288
+  N_ch=  50 D_live=38 rho=0.5: MC=0.2417  exact_indep=0.5288
+  N_ch=  50 D_live=38 rho=0.9: MC=0.0741  exact_indep=0.5288
+  N_ch=  50 D_live=28 rho=0.0: MC=0.4229  exact_indep=0.4256
+  N_ch= 100 D_live=38 rho=0.0: MC=0.3119  exact_indep=0.3148
+  N_ch= 100 D_live=38 rho=0.5: MC=0.1487  exact_indep=0.3148
+  N_ch= 100 D_live=38 rho=0.9: MC=0.0423  exact_indep=0.3148
+  N_ch= 100 D_live=28 rho=0.0: MC=0.2389  exact_indep=0.2432
+  N_ch= 200 D_live=38 rho=0.0: MC=0.1749  exact_indep=0.1726
+  N_ch= 200 D_live=38 rho=0.5: MC=0.0866  exact_indep=0.1726
+  N_ch= 200 D_live=38 rho=0.9: MC=0.0268  exact_indep=0.1726
+  N_ch= 200 D_live=28 rho=0.0: MC=0.1297  exact_indep=0.1303
+  N_ch= 400 D_live=38 rho=0.0: MC=0.0944  exact_indep=0.0905
+  N_ch= 400 D_live=38 rho=0.5: MC=0.0519  exact_indep=0.0905
+  N_ch= 400 D_live=38 rho=0.9: MC=0.0143  exact_indep=0.0905
+  N_ch= 400 D_live=28 rho=0.0: MC=0.0684  exact_indep=0.0675
+  N_ch= 800 D_live=38 rho=0.0: MC=0.0447  exact_indep=0.0464
+  N_ch= 800 D_live=38 rho=0.5: MC=0.0279  exact_indep=0.0464
+  N_ch= 800 D_live=38 rho=0.9: MC=0.0073  exact_indep=0.0464
+  N_ch= 800 D_live=28 rho=0.0: MC=0.0353  exact_indep=0.0344
+
+=== MC: full two-stage detector (strict '>' vs non-strict '>=' alarm) ===
+    buffer=Nsys clean null A's; test point: null (FAR) and inf-SNR anomaly (A=ceiling)
+  N_ch= 100 N_sys=  99: P(Q=ceiling)=1.0000 | strict FAR=0.0000 power=0.0000 | non-strict FAR=0.3208 (x6.42 nominal)
+  N_ch= 100 N_sys= 999: P(Q=ceiling)=1.0000 | strict FAR=0.0000 power=0.0000 | non-strict FAR=0.3267 (x6.53 nominal)
+  N_ch= 200 N_sys=  99: P(Q=ceiling)=1.0000 | strict FAR=0.0000 power=0.0000 | non-strict FAR=0.1700 (x3.40 nominal)
+  N_ch= 200 N_sys= 999: P(Q=ceiling)=1.0000 | strict FAR=0.0000 power=0.0000 | non-strict FAR=0.1758 (x3.52 nominal)
+  N_ch= 800 N_sys=  99: P(Q=ceiling)=0.4225 | strict FAR=0.0258 power=0.5775 | non-strict FAR=0.0667 (x1.33 nominal)
+  N_ch= 800 N_sys= 999: P(Q=ceiling)=0.4200 | strict FAR=0.0308 power=0.5800 | non-strict FAR=0.0700 (x1.40 nominal)

@@ -1,0 +1,82 @@
+\begin{snwidetable}[!t]
+\caption{Full 28-machine SMD benchmark (\texttt{Chronos-Bolt-Small}, $D=38$, $N_{\mathrm{ch}}=N_{\mathrm{sys}}=200$, $\alpha=0.05$, 689{,}600 evaluated timestamps, 322 events) under native $[0,1]$ normalization versus heterogeneous physical-unit scaling ($10^{u_d}$, $u_d \sim \mathrm{Uniform}[-2,4]$). All metrics are unadjusted (no point-adjustment).}
+\label{tab:primary_smd}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lcccc|cccc@{}}
+\toprule
+ & \multicolumn{4}{c|}{\textbf{Native $[0,1]$ SMD}} & \multicolumn{4}{c}{\textbf{Heterogeneous-Unit SMD ($10^{[-2,4]}$)}} \\
+\textbf{Method} & \textbf{FAR} & \textbf{Pt-F1} & \textbf{Ev-Rec} & \textbf{Ev-F1} & \textbf{FAR} & \textbf{Pt-F1} & \textbf{Ev-Rec} & \textbf{Ev-F1} \\
+\midrule
+\texttt{Bonf-Det} (Analytic) & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 \\
+\texttt{Bonf-Rand} (Analytic) & 0.0666 & 0.0711 & 0.9411 & 0.1036 & 0.0666 & 0.0711 & 0.9411 & 0.1036 \\
+\texttt{Fisher} ($\chi^2_{2D}$) & 0.2038 & 0.0771 & 0.9537 & 0.0823 & 0.2038 & 0.0771 & 0.9537 & 0.0823 \\
+\texttt{CCT-Raw} (Analytic) & 0.0266 & 0.0698 & 0.7881 & 0.1305 & 0.0266 & 0.0698 & 0.7881 & 0.1305 \\
+\texttt{CCT-Clip} (Analytic) & 0.0307 & 0.0766 & 0.8396 & 0.1306 & 0.0307 & 0.0766 & 0.8396 & 0.1306 \\
+\texttt{CCT-MidFlat} (Analytic) & 0.0639 & 0.0787 & 0.9408 & 0.1017 & 0.0639 & 0.0787 & 0.9408 & 0.1017 \\
+\texttt{HMP} & 0.0453 & 0.0851 & 0.9227 & 0.1247 & 0.0453 & 0.0851 & 0.9227 & 0.1247 \\
+\midrule
+\texttt{Max-Raw + OC} & 0.0540 & 0.0917 & 0.9777 & 0.1199 & 0.0574 & 0.0804 & 0.8952 & 0.1099 \\
+\texttt{L2-Raw + OC} & 0.0563 & 0.0907 & 0.9668 & 0.1181 & 0.0576 & 0.0813 & 0.9089 & 0.1098 \\
+\texttt{Mean-Raw + OC} & 0.0612 & 0.0798 & 0.9382 & 0.1027 & 0.0602 & 0.0781 & 0.8591 & 0.1036 \\
+\texttt{Max-RobustZ + OC} & 0.0529 & 0.0670 & 0.9806 & 0.1021 & 0.0529 & 0.0670 & 0.9806 & 0.1021 \\
+\midrule
+\texttt{Max-Rank (strict) + OC} & 0.0032 & 0.0040 & 0.0520 & 0.0358 & 0.0032 & 0.0040 & 0.0520 & 0.0358 \\
+\texttt{Max-Rank (non-str.) + OC} & 0.1390 & 0.0803 & 0.9892 & 0.0892 & 0.1390 & 0.0803 & 0.9892 & 0.0893 \\
+\texttt{Top-$3$-Rank + OC} & 0.0515 & 0.0496 & 0.7325 & 0.0843 & 0.0515 & 0.0496 & 0.7325 & 0.0843 \\
+\texttt{Max-REx ($\epsilon$-floor) + OC} & 0.0540 & 0.0767 & 0.9230 & 0.0977 & 0.0540 & 0.0760 & 0.9262 & 0.0971 \\
+\textbf{\texttt{Max-WREx + OC}} & 0.0550 & 0.0679 & 0.9818 & 0.0988 & 0.0550 & 0.0679 & 0.9818 & 0.0988 \\
+\textbf{\texttt{Max-LREx + OC}} & 0.0556 & 0.0674 & 0.9818 & 0.0978 & 0.0556 & 0.0674 & 0.9818 & 0.0978 \\
+\textbf{\texttt{Top-$3$-LREx + OC}} & 0.0592 & 0.0682 & 0.9678 & 0.0960 & 0.0592 & 0.0682 & 0.9678 & 0.0960 \\
+\texttt{LSE-WREx + OC} & 0.0559 & 0.0667 & 0.9756 & 0.0956 & 0.0559 & 0.0667 & 0.9756 & 0.0956 \\
+\textbf{\texttt{Max-WREx + ACI}} & 0.0494 & 0.0506 & 0.9422 & 0.0912 & 0.0494 & 0.0506 & 0.9422 & 0.0912 \\
+\textbf{\texttt{Max-LREx + ACI}} & 0.0494 & 0.0507 & 0.9404 & 0.0904 & 0.0494 & 0.0507 & 0.9404 & 0.0904 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{snwidetable}
+
+\begin{snwidetable}[!t]
+\caption{Cross-architecture validation across all 28 SMD machines ($N_{\mathrm{ch}}=N_{\mathrm{sys}}=200$, $\alpha=0.05$). Across every TSFM family and classical baseline, naive \texttt{Fisher} inflates FAR, \texttt{Max-Rank (strict)} saturates ($P_{\mathrm{sat}}$) and collapses recall, \texttt{Max-Raw} degrades under heterogeneous physical units, whereas \texttt{Max-WREx}/\texttt{Max-LREx} preserve calibrated FAR and high event recall uniformly.}
+\label{tab:cross_backbone}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+\textbf{Forecaster} & \textbf{$D_{\mathrm{eff}}^{\mathrm{res}}$} & \textbf{$P_{\mathrm{sat}}$} & \multicolumn{2}{c}{\textbf{Native: failure modes}} & \multicolumn{2}{c}{\textbf{Native: proposed}} & \multicolumn{2}{c}{\textbf{Hetero.\ units: Ev-Rec}} \\
+ & & & \textbf{Fisher FAR} & \textbf{MaxRank-S} & \textbf{WREx-ACI FAR} & \textbf{LREx-OC} & \textbf{Raw-OC} & \textbf{LREx-OC} \\
+\cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+\midrule
+Chronos-Bolt-Tiny (9M) & 9.49 & 0.970 & 0.196 & 0.051 & 0.0495 & 0.9895 & 0.8892 & 0.9895 \\
+Chronos-Bolt-Small (48M) & 9.57 & 0.971 & 0.204 & 0.052 & 0.0494 & 0.9818 & 0.8952 & 0.9818 \\
+Chronos-2 Uni (120M) & 9.98 & 0.971 & 0.195 & 0.037 & 0.0494 & 0.9837 & 0.8873 & 0.9837 \\
+Chronos-2 MV-Group (120M) & 9.37 & 0.968 & 0.188 & 0.052 & 0.0494 & 0.9910 & 0.8803 & 0.9910 \\
+Moirai-1.1-R-Small (14M) & 13.50 & 0.998 & 0.207 & 0.010 & 0.0495 & 0.9800 & 0.8893 & 0.9800 \\
+TimesFM-2.5 (200M) & 9.48 & 0.965 & 0.087 & 0.062 & 0.0494 & 0.9850 & 0.9007 & 0.9850 \\
+Local AR(1) & 7.86 & 0.896 & 0.057 & 0.124 & 0.0494 & 0.9900 & 0.9267 & 0.9900 \\
+Robust Z/MAD & 8.52 & 0.927 & 0.074 & 0.109 & 0.0494 & 0.9805 & 0.8769 & 0.9805 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{snwidetable}
+
+\begin{snwidetable}[!t]
+\caption{Window-size phase transition ($N_{\mathrm{ch}} \in \{50,100,200,400,800\}$), strict budget ($\alpha=0.01$, $D/\alpha=3800$), and score-definition ablations on all 28 SMD machines (\texttt{Chronos-Bolt-Small}, $N_{\mathrm{sys}}=200$).}
+\label{tab:sweeps}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+\textbf{Regime} & \textbf{$P_{\mathrm{sat}}$} & \textbf{Bonf-Det} & \textbf{HMP} & \textbf{MaxRank-S} & \textbf{MaxRank-NS} & \textbf{LREx-OC} & \textbf{LREx-OC} & \textbf{WREx-ACI} \\
+ & & \textbf{Ev-Rec} & \textbf{Ev-Rec} & \textbf{Ev-Rec} & \textbf{FAR} & \textbf{FAR} & \textbf{Ev-Rec} & \textbf{FAR} \\
+\midrule
+$N_{\mathrm{ch}}=50$ ($\alpha=0.05$) & 1.000 & 0.0000 & 0.4385 & 0.0000 & 0.3968 & 0.0494 & 0.9679 & 0.0495 \\
+$N_{\mathrm{ch}}=100$ ($\alpha=0.05$) & 1.000 & 0.0000 & 0.7250 & 0.0000 & 0.2420 & 0.0507 & 0.9865 & 0.0494 \\
+$N_{\mathrm{ch}}=200$ ($\alpha=0.05$) & 0.971 & 0.0000 & 0.9227 & 0.0520 & 0.1390 & 0.0556 & 0.9818 & 0.0494 \\
+$N_{\mathrm{ch}}=400$ ($\alpha=0.05$) & 0.629 & 0.0000 & 0.9672 & 0.3211 & 0.0903 & 0.0566 & 0.9808 & 0.0494 \\
+$N_{\mathrm{ch}}=800$ ($\alpha=0.05$) & 0.290 & 0.9684 & 0.9877 & 0.6691 & 0.0698 & 0.0556 & 0.9817 & 0.0494 \\
+\midrule
+$N_{\mathrm{ch}}=200$ ($\alpha=0.01$) & 1.000 & 0.0000 & 0.0909 & 0.0071 & 0.1367 & 0.0108 & 0.7805 & 0.0098 \\
+CQR-Hinge ($N=200$, $\alpha=0.05$) & 0.966 & 0.0000 & 0.9124 & 0.0489 & 0.1333 & 0.0552 & 0.9818 & 0.0494 \\
+Abs-Err $|y-\hat{q}_{0.5}|$ ($N=200$) & 0.952 & 0.0000 & 0.9235 & 0.0646 & 0.1441 & 0.0561 & 0.9774 & 0.0494 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{snwidetable}

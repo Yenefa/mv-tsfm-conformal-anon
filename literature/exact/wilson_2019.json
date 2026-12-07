@@ -1,0 +1,362 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 4,
+    "db_response_time_ms": 20,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (harmonic mean p-value for combining dependent tests) in the title, most cited first",
+      "x_new_oql": "get works with (harmonic mean p-value for combining dependent tests) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "harmonic mean p-value for combining dependent tests",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:harmonic mean p-value for combining dependent tests&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2907099021",
+      "doi": "https://doi.org/10.1073/pnas.1814092116",
+      "display_name": "The harmonic mean p -value for combining dependent tests",
+      "publication_year": 2019,
+      "cited_by_count": 559,
+      "primary_location": {
+        "id": "doi:10.1073/pnas.1814092116",
+        "doi": "https://doi.org/10.1073/pnas.1814092116",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1073/pnas.1814092116",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S125754415",
+          "display_name": "Proceedings of the National Academy of Sciences",
+          "issn_l": "0027-8424",
+          "issn": [
+            "0027-8424",
+            "1091-6490"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "erih-plus",
+            "jufo-3",
+            "ki-jl-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320052",
+          "host_organization_name": "National Academy of Sciences",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320052"
+          ],
+          "host_organization_lineage_names": [
+            "National Academy of Sciences"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the National Academy of Sciences",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5021345648",
+            "display_name": "Daniel J. Wilson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0940-3311",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0940-3311",
+              "https://orcid.org/0000-0002-4493-5380"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40120149",
+              "display_name": "University of Oxford",
+              "ror": "https://ror.org/052gg0110",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Daniel J. Wilson",
+          "raw_affiliation_strings": [
+            "Big Data Institute, Nuffield Department of Population Health, Li Ka Shing Centre for Health Information and Discovery, University of Oxford, Oxford OX3 7LF, United Kingdom"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-0940-3311",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Big Data Institute, Nuffield Department of Population Health, Li Ka Shing Centre for Health Information and Discovery, University of Oxford, Oxford OX3 7LF, United Kingdom",
+              "institution_ids": [
+                "https://openalex.org/I40120149"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "116",
+        "issue": "4",
+        "first_page": "1195",
+        "last_page": "1200"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4237331780",
+      "doi": "https://doi.org/10.1073/pnas.1914128116",
+      "display_name": "Correction for Wilson, The harmonic mean p -value for combining dependent tests",
+      "publication_year": 2019,
+      "cited_by_count": 6,
+      "primary_location": {
+        "id": "doi:10.1073/pnas.1914128116",
+        "doi": "https://doi.org/10.1073/pnas.1914128116",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1073/pnas.1914128116",
+        "pdf_url": "https://www.pnas.org/content/pnas/116/43/21948.full.pdf",
+        "source": {
+          "id": "https://openalex.org/S125754415",
+          "display_name": "Proceedings of the National Academy of Sciences",
+          "issn_l": "0027-8424",
+          "issn": [
+            "0027-8424",
+            "1091-6490"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "erih-plus",
+            "jufo-3",
+            "ki-jl-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320052",
+          "host_organization_name": "National Academy of Sciences",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320052"
+          ],
+          "host_organization_lineage_names": [
+            "National Academy of Sciences"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the National Academy of Sciences",
+        "raw_type": "journal-article"
+      },
+      "authorships": [],
+      "biblio": {
+        "volume": "116",
+        "issue": "43",
+        "first_page": "21948",
+        "last_page": "21948"
+      }
+    },
+    {
+      "id": "https://openalex.org/W7128786419",
+      "doi": "https://doi.org/10.1002/sim.70439",
+      "display_name": "The Generalized Harmonic Mean for p\u2010Values: Combining Dependent and Independent Tests",
+      "publication_year": 2026,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "doi:10.1002/sim.70439",
+        "doi": "https://doi.org/10.1002/sim.70439",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1002/sim.70439",
+        "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sim.70439",
+        "source": {
+          "id": "https://openalex.org/S55189604",
+          "display_name": "Statistics in Medicine",
+          "issn_l": "0277-6715",
+          "issn": [
+            "0277-6715",
+            "1097-0258"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "doyens",
+            "jufo-2",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320595",
+          "host_organization_name": "Wiley",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "public-domain",
+        "license_id": "https://openalex.org/licenses/public-domain",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Statistics in Medicine",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5023092138",
+            "display_name": "Zhengbang LI",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40963666",
+              "display_name": "Central China Normal University",
+              "ror": "https://ror.org/03x1jna21",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40963666"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Zhengbang Li",
+          "raw_affiliation_strings": [
+            "School of Mathematics and Statistics, Key Laboratory of NAA\u2010MOE Central China Normal University  Wuhan China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mathematics and Statistics, Key Laboratory of NAA\u2010MOE Central China Normal University  Wuhan China",
+              "institution_ids": [
+                "https://openalex.org/I40963666"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5125893781",
+            "display_name": "Xinjie Zhou",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0002-4754-5406",
+            "observed_orcids": [
+              "https://orcid.org/0009-0002-4754-5406"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40963666",
+              "display_name": "Central China Normal University",
+              "ror": "https://ror.org/03x1jna21",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40963666"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xinjie Zhou",
+          "raw_affiliation_strings": [
+            "School of Mathematics and Statistics, Key Laboratory of NAA\u2010MOE Central China Normal University  Wuhan China"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0002-4754-5406",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Mathematics and Statistics, Key Laboratory of NAA\u2010MOE Central China Normal University  Wuhan China",
+              "institution_ids": [
+                "https://openalex.org/I40963666"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "45",
+        "issue": "3-5",
+        "first_page": "e70439",
+        "last_page": "e70439"
+      }
+    }
+  ],
+  "group_by": []
+}

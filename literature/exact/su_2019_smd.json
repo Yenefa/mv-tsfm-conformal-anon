@@ -1,0 +1,343 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 33,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network) in the title, most cited first",
+      "x_new_oql": "get works with (Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2950361482",
+      "doi": "https://doi.org/10.1145/3292500.3330672",
+      "display_name": "Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network",
+      "publication_year": 2019,
+      "cited_by_count": 2707,
+      "primary_location": {
+        "id": "doi:10.1145/3292500.3330672",
+        "doi": "https://doi.org/10.1145/3292500.3330672",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1145/3292500.3330672",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4363608767",
+          "display_name": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining",
+        "raw_type": "proceedings-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5028459386",
+            "display_name": "Ya Su",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4432-1135",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4432-1135",
+              "https://orcid.org/0000-0003-3520-8314"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ya Su",
+          "raw_affiliation_strings": [
+            "Tsinghua University, Beijing, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Tsinghua University, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101491459",
+            "display_name": "Youjian Zhao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9841-1796",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9841-1796"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Youjian Zhao",
+          "raw_affiliation_strings": [
+            "Tsinghua University, Beijing, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Tsinghua University, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5010833451",
+            "display_name": "Chenhao Niu",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Chenhao Niu",
+          "raw_affiliation_strings": [
+            "Tsinghua University, Beijing, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Tsinghua University, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100346454",
+            "display_name": "Rong Liu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7176-1999",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7176-1999"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I108468826",
+              "display_name": "Stevens Institute of Technology",
+              "ror": "https://ror.org/02z43xh36",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I108468826"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rong Liu",
+          "raw_affiliation_strings": [
+            "Stevens Institute of Technology, Hoboken, NJ, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Stevens Institute of Technology, Hoboken, NJ, USA",
+              "institution_ids": [
+                "https://openalex.org/I108468826"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101618534",
+            "display_name": "Wei Sun",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0317-583X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0317-583X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139759216",
+              "display_name": "Beijing University of Posts and Telecommunications",
+              "ror": "https://ror.org/04w9fbh59",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wei Sun",
+          "raw_affiliation_strings": [
+            "Beijing University of Posts and Telecommunications, Beijing, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Beijing University of Posts and Telecommunications, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I139759216"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5046419834",
+            "display_name": "Dan Pei",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5113-838X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5113-838X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Dan Pei",
+          "raw_affiliation_strings": [
+            "Tsinghua University, Beijing, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Tsinghua University, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "2828",
+        "last_page": "2837"
+      }
+    }
+  ],
+  "group_by": []
+}

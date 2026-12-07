@@ -1,0 +1,1518 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 9832,
+    "db_response_time_ms": 193,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Robust Anomaly Detection for Multivariate Time Series through Stochastic Recurrent Neural Network&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3135028703",
+      "doi": "https://doi.org/10.1007/s42979-021-00592-x",
+      "display_name": "Machine Learning: Algorithms, Real-World Applications and Research Directions",
+      "publication_year": 2021,
+      "cited_by_count": 8033,
+      "primary_location": {
+        "id": "doi:10.1007/s42979-021-00592-x",
+        "doi": "https://doi.org/10.1007/s42979-021-00592-x",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1007/s42979-021-00592-x",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210174798",
+          "display_name": "SN Computer Science",
+          "issn_l": "2661-8907",
+          "issn": [
+            "2661-8907",
+            "2662-995X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "jufo-1",
+            "norway-1",
+            "poland-20",
+            "russia-white-list-4",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319965",
+          "host_organization_name": "Springer Nature",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "SN Computer Science",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5055312229",
+            "display_name": "Iqbal Hasan Sarker",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1740-5517",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1740-5517"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I102782458",
+              "display_name": "Chittagong University of Engineering & Technology",
+              "ror": "https://ror.org/052qsay17",
+              "country_code": "BD",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I102782458"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I57093077",
+              "display_name": "Swinburne University of Technology",
+              "ror": "https://ror.org/031rekg67",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57093077"
+              ]
+            }
+          ],
+          "countries": [
+            "AU",
+            "BD"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Iqbal H. Sarker",
+          "raw_affiliation_strings": [
+            "Department of Computer Science and Engineering, Chittagong University of Engineering & Technology, 4349 Chattogram, Bangladesh",
+            "Swinburne University of Technology, Melbourne, VIC, 3122, Australia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-1740-5517",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Computer Science and Engineering, Chittagong University of Engineering & Technology, 4349 Chattogram, Bangladesh",
+              "institution_ids": [
+                "https://openalex.org/I102782458"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Swinburne University of Technology, Melbourne, VIC, 3122, Australia",
+              "institution_ids": [
+                "https://openalex.org/I57093077"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2790979755",
+      "doi": "https://doi.org/10.1016/j.compag.2018.02.016",
+      "display_name": "Deep learning in agriculture: A survey",
+      "publication_year": 2018,
+      "cited_by_count": 7369,
+      "primary_location": {
+        "id": "doi:10.1016/j.compag.2018.02.016",
+        "doi": "https://doi.org/10.1016/j.compag.2018.02.016",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.compag.2018.02.016",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S116775814",
+          "display_name": "Computers and Electronics in Agriculture",
+          "issn_l": "0168-1699",
+          "issn": [
+            "0168-1699",
+            "1872-7107"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-2",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Computers and Electronics in Agriculture",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5007428307",
+            "display_name": "Andreas Kamilaris",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8484-4256",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8484-4256"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210100913",
+              "display_name": "Institute of Agrifood Research and Technology",
+              "ror": "https://ror.org/012zh9h13",
+              "country_code": "ES",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I157913058",
+                "https://openalex.org/I4210100913",
+                "https://openalex.org/I4387153040"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Andreas Kamilaris",
+          "raw_affiliation_strings": [
+            "Institute for Food and Agricultural Research and Technology (IRTA), Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Food and Agricultural Research and Technology (IRTA), Spain",
+              "institution_ids": [
+                "https://openalex.org/I4210100913"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5068243518",
+            "display_name": "Francesc Xavier Prenafeta-Bold\u00fa",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9514-7029",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9514-7029"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210100913",
+              "display_name": "Institute of Agrifood Research and Technology",
+              "ror": "https://ror.org/012zh9h13",
+              "country_code": "ES",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I157913058",
+                "https://openalex.org/I4210100913",
+                "https://openalex.org/I4387153040"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Francesc X. Prenafeta-Bold\u00fa",
+          "raw_affiliation_strings": [
+            "Institute for Food and Agricultural Research and Technology (IRTA), Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Food and Agricultural Research and Technology (IRTA), Spain",
+              "institution_ids": [
+                "https://openalex.org/I4210100913"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2099419573",
+      "doi": "https://doi.org/10.1145/2523813",
+      "display_name": "A survey on concept drift adaptation",
+      "publication_year": 2014,
+      "cited_by_count": 6001,
+      "primary_location": {
+        "id": "doi:10.1145/2523813",
+        "doi": "https://doi.org/10.1145/2523813",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1145/2523813",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S157921468",
+          "display_name": "ACM Computing Surveys",
+          "issn_l": "0360-0300",
+          "issn": [
+            "0360-0300",
+            "1557-7341"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "ki-jl-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "ACM Computing Surveys",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5114376321",
+            "display_name": "Jo\u00e3o Manuel Portela da Gama",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3357-1195",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3357-1195"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I182534213",
+              "display_name": "Universidade do Porto",
+              "ror": "https://ror.org/043pwc612",
+              "country_code": "PT",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I182534213"
+              ]
+            }
+          ],
+          "countries": [
+            "PT"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jo\u00e3o Gama",
+          "raw_affiliation_strings": [
+            "University of Porto, Portugal"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Porto, Portugal",
+              "institution_ids": [
+                "https://openalex.org/I182534213"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5037208593",
+            "display_name": "Indr\u0117 \u017dliobait\u0117",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2427-5407",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2427-5407"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I32943570",
+              "display_name": "Helsinki Institute for Information Technology",
+              "ror": "https://ror.org/05kph4940",
+              "country_code": "FI",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I133731052",
+                "https://openalex.org/I32943570",
+                "https://openalex.org/I9927081"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I9927081",
+              "display_name": "Aalto University",
+              "ror": "https://ror.org/020hwjq30",
+              "country_code": "FI",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I9927081"
+              ]
+            }
+          ],
+          "countries": [
+            "FI"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Indr\u0117 \u017dliobait\u0117",
+          "raw_affiliation_strings": [
+            "Aalto University and HIIT, Finland",
+            "Aalto University and HIIT, Finland#TAB#"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Aalto University and HIIT, Finland",
+              "institution_ids": [
+                "https://openalex.org/I32943570",
+                "https://openalex.org/I9927081"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Aalto University and HIIT, Finland#TAB#",
+              "institution_ids": [
+                "https://openalex.org/I32943570",
+                "https://openalex.org/I9927081"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5080970505",
+            "display_name": "Albert Bifet",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8339-7773",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8339-7773"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I2800095910",
+              "display_name": "Yahoo (Spain)",
+              "ror": "https://ror.org/03gq8sg42",
+              "country_code": "ES",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2800095910",
+                "https://openalex.org/I4210134091"
+              ]
+            }
+          ],
+          "countries": [
+            "ES"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Albert Bifet",
+          "raw_affiliation_strings": [
+            "Yahoo! Research Barcelona, Spain"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Yahoo! Research Barcelona, Spain",
+              "institution_ids": [
+                "https://openalex.org/I2800095910"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022601535",
+            "display_name": "Mykola Pechenizkiy",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4955-0743",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4955-0743"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I83019370",
+              "display_name": "Eindhoven University of Technology",
+              "ror": "https://ror.org/02c2kyt77",
+              "country_code": "NL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I83019370"
+              ]
+            }
+          ],
+          "countries": [
+            "NL"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mykola Pechenizkiy",
+          "raw_affiliation_strings": [
+            "Eindhoven University of Technology, the Netherlands"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Eindhoven University of Technology, the Netherlands",
+              "institution_ids": [
+                "https://openalex.org/I83019370"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5063662012",
+            "display_name": "Abdelhamid Bouchachia",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1980-5517",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1980-5517"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I9300472",
+              "display_name": "Bournemouth University",
+              "ror": "https://ror.org/05wwcw481",
+              "country_code": "GB",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I9300472"
+              ]
+            }
+          ],
+          "countries": [
+            "GB"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdelhamid Bouchachia",
+          "raw_affiliation_strings": [
+            "Bournemouth University, UK"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Bournemouth University, UK",
+              "institution_ids": [
+                "https://openalex.org/I9300472"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4303438998",
+      "doi": "https://doi.org/10.48550/arxiv.2210.02186",
+      "display_name": "TimesNet: Temporal 2D-Variation Modeling for General Time Series Analysis",
+      "publication_year": 2023,
+      "cited_by_count": 4406,
+      "primary_location": {
+        "id": "pmh:oai:iclr.cc:2023/ju_Uqw384Oq",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://openreview.net/forum?id=ju_Uqw384Oq",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306419637",
+          "display_name": "International Conference on Learning Representations",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "International Conference on Learning Representations 2023",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5002224926",
+            "display_name": "Haixu Wu",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0007-5715-0527",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-5715-0527",
+              "https://orcid.org/0000-0003-4644-0354",
+              "https://orcid.org/0009-0003-7261-0705"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wu, Haixu",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , Beijing 100084 , China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , Beijing 100084 , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5005488081",
+            "display_name": "Tengge Hu",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hu, Tengge",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , Beijing 100084 , China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , Beijing 100084 , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100371160",
+            "display_name": "Yong Liu",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0007-4553-9316",
+            "observed_orcids": [
+              "https://orcid.org/0009-0007-4553-9316"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Liu, Yong",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , Beijing 100084 , China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , Beijing 100084 , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100707855",
+            "display_name": "Hang Zhou",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2616-923X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2616-923X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zhou, Hang",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , Beijing 100084 , China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , Beijing 100084 , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100373517",
+            "display_name": "Jianmin Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6841-7943",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6841-7943"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wang, Jianmin",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , Beijing 100084 , China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , Beijing 100084 , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5019241553",
+            "display_name": "Mingsheng Long",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9421-463X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9421-463X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I99065089",
+              "display_name": "Tsinghua University",
+              "ror": "https://ror.org/03cve4549",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Long, Mingsheng",
+          "raw_affiliation_strings": [
+            "School of Software , BNRist , Tsinghua University , Beijing 100084 , China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Software , BNRist , Tsinghua University , Beijing 100084 , China",
+              "institution_ids": [
+                "https://openalex.org/I99065089"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3102100346",
+      "doi": "https://doi.org/10.1016/j.inffus.2021.05.008",
+      "display_name": "A review of uncertainty quantification in deep learning: Techniques, applications and challenges",
+      "publication_year": 2021,
+      "cited_by_count": 4086,
+      "primary_location": {
+        "id": "doi:10.1016/j.inffus.2021.05.008",
+        "doi": "https://doi.org/10.1016/j.inffus.2021.05.008",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.inffus.2021.05.008",
+        "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1566253521001081/pdf",
+        "source": {
+          "id": "https://openalex.org/S7560371",
+          "display_name": "Information Fusion",
+          "issn_l": "1566-2535",
+          "issn": [
+            "1566-2535",
+            "1872-6305"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-1",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Information Fusion",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5014000715",
+            "display_name": "Moloud Abdar",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3059-6357",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3059-6357"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I149704539",
+              "display_name": "Deakin University",
+              "ror": "https://ror.org/02czsnj07",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Moloud Abdar",
+          "raw_affiliation_strings": [
+            "Institute for Intelligent Systems Research and Innovation (IISRI), Deakin University, Geelong, Australia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3059-6357",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Intelligent Systems Research and Innovation (IISRI), Deakin University, Geelong, Australia",
+              "institution_ids": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5031691031",
+            "display_name": "Farhad Pourpanah",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7122-9975",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7122-9975"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I180726961",
+              "display_name": "Shenzhen University",
+              "ror": "https://ror.org/01vy4gh70",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I180726961"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Farhad Pourpanah",
+          "raw_affiliation_strings": [
+            "College of Mathematics and Statistics, Guangdong Key Lab. of Intelligent Information Processing, Shenzhen University, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7122-9975",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Mathematics and Statistics, Guangdong Key Lab. of Intelligent Information Processing, Shenzhen University, China",
+              "institution_ids": [
+                "https://openalex.org/I180726961"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5062872897",
+            "display_name": "Sadiq Hussain",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9840-4796",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9840-4796"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I64128412",
+              "display_name": "Dibrugarh University",
+              "ror": "https://ror.org/045kfbt16",
+              "country_code": "IN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I64128412"
+              ]
+            }
+          ],
+          "countries": [
+            "IN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sadiq Hussain",
+          "raw_affiliation_strings": [
+            "System Administrator, Dibrugarh University, Dibrugarh, India"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9840-4796",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "System Administrator, Dibrugarh University, Dibrugarh, India",
+              "institution_ids": [
+                "https://openalex.org/I64128412"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5052059250",
+            "display_name": "Dana Rezazadegan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0097-3801",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0097-3801"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I57093077",
+              "display_name": "Swinburne University of Technology",
+              "ror": "https://ror.org/031rekg67",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57093077"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Dana Rezazadegan",
+          "raw_affiliation_strings": [
+            "Department of Computer Science and Software Engineering, Swinburne University of Technology, Melbourne, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Computer Science and Software Engineering, Swinburne University of Technology, Melbourne, Australia",
+              "institution_ids": [
+                "https://openalex.org/I57093077"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100418783",
+            "display_name": "Li Liu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2011-2873",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2011-2873"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I98381234",
+              "display_name": "University of Oulu",
+              "ror": "https://ror.org/03yj89h83",
+              "country_code": "FI",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I98381234"
+              ]
+            }
+          ],
+          "countries": [
+            "FI"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Li Liu",
+          "raw_affiliation_strings": [
+            "Center for Machine Vision and Signal Analysis, University of Oulu, Oulu, Finland"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Machine Vision and Signal Analysis, University of Oulu, Oulu, Finland",
+              "institution_ids": [
+                "https://openalex.org/I98381234"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5013843778",
+            "display_name": "Mohammad Ghavamzadeh",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0930-8688",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0930-8688"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1291425158",
+              "display_name": "Google (United States)",
+              "ror": "https://ror.org/00njsd438",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1291425158",
+                "https://openalex.org/I4210128969"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mohammad Ghavamzadeh",
+          "raw_affiliation_strings": [
+            "Google Research, Google, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Google Research, Google, USA",
+              "institution_ids": [
+                "https://openalex.org/I1291425158"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5078015739",
+            "display_name": "Paul Fieguth",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7260-2260",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7260-2260"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I151746483",
+              "display_name": "University of Waterloo",
+              "ror": "https://ror.org/01aff2v68",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I151746483"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Paul Fieguth",
+          "raw_affiliation_strings": [
+            "Department of Systems Design Engineering, University of Waterloo, Waterloo, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-7260-2260",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Systems Design Engineering, University of Waterloo, Waterloo, Canada",
+              "institution_ids": [
+                "https://openalex.org/I151746483"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5068837264",
+            "display_name": "Xiaochun Cao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7141-708X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7141-708X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I19820366",
+              "display_name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "country_code": "CN",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I19820366"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210156404",
+              "display_name": "Institute of Information Engineering",
+              "ror": "https://ror.org/04r53se39",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210156404"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4391768012",
+              "display_name": "State Key Laboratory of Information Security",
+              "ror": "https://ror.org/012cr4033",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210156404",
+                "https://openalex.org/I4391768012"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xiaochun Cao",
+          "raw_affiliation_strings": [
+            "State Key Laboratory of Information Security, Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-7141-708X",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "State Key Laboratory of Information Security, Institute of Information Engineering, Chinese Academy of Sciences, Beijing, China",
+              "institution_ids": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210156404",
+                "https://openalex.org/I4391768012"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5059557438",
+            "display_name": "Abbas Khosravi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6927-0744",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6927-0744"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I149704539",
+              "display_name": "Deakin University",
+              "ror": "https://ror.org/02czsnj07",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abbas Khosravi",
+          "raw_affiliation_strings": [
+            "Institute for Intelligent Systems Research and Innovation (IISRI), Deakin University, Geelong, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Intelligent Systems Research and Innovation (IISRI), Deakin University, Geelong, Australia",
+              "institution_ids": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5074179735",
+            "display_name": "U. Rajendra Acharya",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2689-8552",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2689-8552"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I143578492",
+              "display_name": "Asia University",
+              "ror": "https://ror.org/038a1tp19",
+              "country_code": "TW",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I143578492"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I58236372",
+              "display_name": "Ngee Ann Polytechnic",
+              "ror": "https://ror.org/01w953x65",
+              "country_code": "SG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I58236372"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I8696757",
+              "display_name": "Singapore University of Social Sciences",
+              "ror": "https://ror.org/01s57k749",
+              "country_code": "SG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I8696757"
+              ]
+            }
+          ],
+          "countries": [
+            "SG",
+            "TW"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "U. Rajendra Acharya",
+          "raw_affiliation_strings": [
+            "Department of Biomedical Engineering, School of Science and Technology, SUSS University, Singapore",
+            "Department of Biomedical Informatics and Medical Engineering, Asia University, Taichung, Taiwan",
+            "Department of Electronics and Computer Engineering, Ngee Ann Polytechnic, Clementi, Singapore"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Biomedical Engineering, School of Science and Technology, SUSS University, Singapore",
+              "institution_ids": [
+                "https://openalex.org/I8696757"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Biomedical Informatics and Medical Engineering, Asia University, Taichung, Taiwan",
+              "institution_ids": [
+                "https://openalex.org/I143578492"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Electronics and Computer Engineering, Ngee Ann Polytechnic, Clementi, Singapore",
+              "institution_ids": [
+                "https://openalex.org/I58236372"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5004592090",
+            "display_name": "Vladimir Makarenkov",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3753-5925",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3753-5925"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I159129438",
+              "display_name": "Universit\u00e9 du Qu\u00e9bec \u00e0 Montr\u00e9al",
+              "ror": "https://ror.org/002rjbv21",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I159129438",
+                "https://openalex.org/I49663120"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vladimir Makarenkov",
+          "raw_affiliation_strings": [
+            "Department of Computer Science, University of Quebec in Montreal, Montreal (QC), Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-3753-5925",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Computer Science, University of Quebec in Montreal, Montreal (QC), Canada",
+              "institution_ids": [
+                "https://openalex.org/I159129438"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5015293969",
+            "display_name": "Saeid Nahavandi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0360-5270",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0360-5270"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I149704539",
+              "display_name": "Deakin University",
+              "ror": "https://ror.org/02czsnj07",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Saeid Nahavandi",
+          "raw_affiliation_strings": [
+            "Institute for Intelligent Systems Research and Innovation (IISRI), Deakin University, Geelong, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute for Intelligent Systems Research and Innovation (IISRI), Deakin University, Geelong, Australia",
+              "institution_ids": [
+                "https://openalex.org/I149704539"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

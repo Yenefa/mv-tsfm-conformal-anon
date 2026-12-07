@@ -1,0 +1,765 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 39,
+    "db_response_time_ms": 14,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Conformalized Quantile Regression) in the title, most cited first",
+      "x_new_oql": "get works with (Conformalized Quantile Regression) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Conformalized Quantile Regression",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Conformalized Quantile Regression&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2946063682",
+      "doi": "https://doi.org/10.48550/arxiv.1905.03222",
+      "display_name": "Conformalized Quantile Regression",
+      "publication_year": 2019,
+      "cited_by_count": 961,
+      "primary_location": {
+        "id": "pmh:oai:proceedings.neurips.cc:2019/5103c3584b063c431bd1268e9b5e76fb",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/5103c3584b063c431bd1268e9b5e76fb-Abstract.html",
+        "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2019/file/5103c3584b063c431bd1268e9b5e76fb-Paper.pdf",
+        "source": {
+          "id": "https://openalex.org/S4363606243",
+          "display_name": "neural information processing systems",
+          "issn_l": "1049-5258",
+          "issn": [
+            "1049-5258"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "norway-2"
+          ],
+          "host_organization": "https://openalex.org/P4404678063",
+          "host_organization_name": "Neural Information Processing Systems Foundation",
+          "host_organization_lineage": [
+            "https://openalex.org/P4404678063"
+          ],
+          "host_organization_lineage_names": [
+            "Neural Information Processing Systems Foundation"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Advances in Neural Information Processing Systems 32",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5041723842",
+            "display_name": "Yaniv Romano",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8951-8583",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8951-8583",
+              "https://orcid.org/0000-0001-9031-8829"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I174306211",
+              "display_name": "Technion \u2013 Israel Institute of Technology",
+              "ror": "https://ror.org/03qryx823",
+              "country_code": "IL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I174306211"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "IL",
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Romano, Yaniv",
+          "raw_affiliation_strings": [
+            "Department of Statistics Stanford University",
+            "Technion \u2013 Israel Institute of Technology, Haifa, Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Statistics Stanford University",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Technion \u2013 Israel Institute of Technology, Haifa, Israel",
+              "institution_ids": [
+                "https://openalex.org/I174306211"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5006534234",
+            "display_name": "Evan Patterson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8600-949X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8600-949X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Patterson, Evan",
+          "raw_affiliation_strings": [
+            "Department of Statistics Stanford University",
+            "Stanford University, Stanford, United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Statistics Stanford University",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Stanford University, Stanford, United States",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5072495084",
+            "display_name": "Emmanuel J. Cand\u00e8s",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9234-924X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9234-924X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Cand\u00e8s, Emmanuel J.",
+          "raw_affiliation_strings": [
+            "Stanford University, Stanford, United States"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Stanford University, Stanford, United States",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "32",
+        "issue": null,
+        "first_page": "3538",
+        "last_page": "3548"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4308369811",
+      "doi": "https://doi.org/10.1109/tnnls.2022.3217694",
+      "display_name": "Ensemble Conformalized Quantile Regression for Probabilistic Time Series Forecasting",
+      "publication_year": 2022,
+      "cited_by_count": 149,
+      "primary_location": {
+        "id": "doi:10.1109/tnnls.2022.3217694",
+        "doi": "https://doi.org/10.1109/tnnls.2022.3217694",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1109/tnnls.2022.3217694",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210175523",
+          "display_name": "IEEE Transactions on Neural Networks and Learning Systems",
+          "issn_l": "2162-237X",
+          "issn": [
+            "2162-237X",
+            "2162-2388"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-b",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "jufo-3",
+            "medline",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319808",
+          "host_organization_name": "Institute of Electrical and Electronics Engineers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319808"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Electrical and Electronics Engineers"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "IEEE Transactions on Neural Networks and Learning Systems",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5084092048",
+            "display_name": "Vilde Jensen",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210135529",
+              "display_name": "Kongsberg Satellite Services (Norway)",
+              "ror": "https://ror.org/04gbnqd17",
+              "country_code": "NO",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210135529",
+                "https://openalex.org/I4210141380"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I78037679",
+              "display_name": "UiT The Arctic University of Norway",
+              "ror": "https://ror.org/00wge5k78",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I78037679"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Vilde Jensen",
+          "raw_affiliation_strings": [
+            "Department of Physics and Technology, UiT The Arctic University of Norway, Troms\u00f8, Norway",
+            "Kongsberg Satellite Services, Tromso, Norway"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Physics and Technology, UiT The Arctic University of Norway, Troms\u00f8, Norway",
+              "institution_ids": [
+                "https://openalex.org/I78037679"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Kongsberg Satellite Services, Tromso, Norway",
+              "institution_ids": [
+                "https://openalex.org/I4210135529"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5036254733",
+            "display_name": "Filippo Maria Bianchi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7145-3846",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7145-3846"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210107808",
+              "display_name": "NORCE Research AS",
+              "ror": "https://ror.org/02gagpf75",
+              "country_code": "NO",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210107808"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I78037679",
+              "display_name": "UiT The Arctic University of Norway",
+              "ror": "https://ror.org/00wge5k78",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I78037679"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Filippo Maria Bianchi",
+          "raw_affiliation_strings": [
+            "Department of Mathematics and Statistics, and the NORCE Norwegian Research, UiT The Arctic University of Norway, Troms\u00f8, Norway"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7145-3846",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics and Statistics, and the NORCE Norwegian Research, UiT The Arctic University of Norway, Troms\u00f8, Norway",
+              "institution_ids": [
+                "https://openalex.org/I4210107808",
+                "https://openalex.org/I78037679"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5019438000",
+            "display_name": "Stian Normann Anfinsen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3758-4295",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3758-4295"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210107808",
+              "display_name": "NORCE Research AS",
+              "ror": "https://ror.org/02gagpf75",
+              "country_code": "NO",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210107808"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I78037679",
+              "display_name": "UiT The Arctic University of Norway",
+              "ror": "https://ror.org/00wge5k78",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I78037679"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stian Normann Anfinsen",
+          "raw_affiliation_strings": [
+            "NORCE Norwegian Research Centre and the Department of Physics and Technology, UiT The Arctic University of Norway, Troms\u00f8, Norway"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3758-4295",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NORCE Norwegian Research Centre and the Department of Physics and Technology, UiT The Arctic University of Norway, Troms\u00f8, Norway",
+              "institution_ids": [
+                "https://openalex.org/I4210107808",
+                "https://openalex.org/I78037679"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "35",
+        "issue": "7",
+        "first_page": "9014",
+        "last_page": "9025"
+      }
+    },
+    {
+      "id": "https://openalex.org/W4213137001",
+      "doi": "https://doi.org/10.1016/j.energy.2022.123497",
+      "display_name": "Conformalized temporal convolutional quantile regression networks for wind power interval forecasting",
+      "publication_year": 2022,
+      "cited_by_count": 105,
+      "primary_location": {
+        "id": "doi:10.1016/j.energy.2022.123497",
+        "doi": "https://doi.org/10.1016/j.energy.2022.123497",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.energy.2022.123497",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S2497375143",
+          "display_name": "Energy",
+          "issn_l": "0360-5442",
+          "issn": [
+            "0360-5442",
+            "1873-6785"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Energy",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5101570776",
+            "display_name": "Jianming Hu",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0004-5353-4644",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-5353-4644"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I37987034",
+              "display_name": "Guangzhou University",
+              "ror": "https://ror.org/05ar8rn06",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I37987034"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jianming Hu",
+          "raw_affiliation_strings": [
+            "College of Economics and Statistics, Guangzhou University, Guangzhou, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Economics and Statistics, Guangzhou University, Guangzhou, China",
+              "institution_ids": [
+                "https://openalex.org/I37987034"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5030474139",
+            "display_name": "Qingxi Luo",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I37987034",
+              "display_name": "Guangzhou University",
+              "ror": "https://ror.org/05ar8rn06",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I37987034"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Qingxi Luo",
+          "raw_affiliation_strings": [
+            "College of Economics and Statistics, Guangzhou University, Guangzhou, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Economics and Statistics, Guangzhou University, Guangzhou, China",
+              "institution_ids": [
+                "https://openalex.org/I37987034"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5085901795",
+            "display_name": "Jingwei Tang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4847-0453",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4847-0453"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204512498",
+              "display_name": "University of Macau",
+              "ror": "https://ror.org/01r4q9n85",
+              "country_code": "MO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204512498"
+              ]
+            }
+          ],
+          "countries": [
+            "MO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jingwei Tang",
+          "raw_affiliation_strings": [
+            "Department of Mathematics, Faculty of Science and Technology, University of Macau, Macau, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mathematics, Faculty of Science and Technology, University of Macau, Macau, China",
+              "institution_ids": [
+                "https://openalex.org/I204512498"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5022340753",
+            "display_name": "Jiani Heng",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2597-4210",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2597-4210"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I19820366",
+              "display_name": "Chinese Academy of Sciences",
+              "ror": "https://ror.org/034t30j35",
+              "country_code": "CN",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I19820366"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210120485",
+              "display_name": "Academy of Mathematics and Systems Science",
+              "ror": "https://ror.org/02jkmyk67",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jiani Heng",
+          "raw_affiliation_strings": [
+            "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing, 100190, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences, Beijing, 100190, China",
+              "institution_ids": [
+                "https://openalex.org/I19820366",
+                "https://openalex.org/I4210120485"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5064163016",
+            "display_name": "Yuwen Deng",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4195-8050",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4195-8050"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I37987034",
+              "display_name": "Guangzhou University",
+              "ror": "https://ror.org/05ar8rn06",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I37987034"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yuwen Deng",
+          "raw_affiliation_strings": [
+            "College of Economics and Statistics, Guangzhou University, Guangzhou, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Economics and Statistics, Guangzhou University, Guangzhou, China",
+              "institution_ids": [
+                "https://openalex.org/I37987034"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "248",
+        "issue": null,
+        "first_page": "123497",
+        "last_page": "123497"
+      }
+    }
+  ],
+  "group_by": []
+}

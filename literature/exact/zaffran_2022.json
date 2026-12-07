@@ -1,0 +1,1084 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 5,
+    "db_response_time_ms": 41,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Adaptive Conformal Predictions for Time Series) in the title, most cited first",
+      "x_new_oql": "get works with (Adaptive Conformal Predictions for Time Series) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Adaptive Conformal Predictions for Time Series",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Adaptive Conformal Predictions for Time Series&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4225602389",
+      "doi": "https://doi.org/10.48550/arxiv.2202.07282",
+      "display_name": "Adaptive Conformal Predictions for Time Series",
+      "publication_year": 2022,
+      "cited_by_count": 404,
+      "primary_location": {
+        "id": "pmh:oai:proceedings.mlr.press:v162/zaffran22a",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://proceedings.mlr.press/v162/zaffran22a.html",
+        "pdf_url": "https://proceedings.mlr.press/v162/zaffran22a/zaffran22a.pdf",
+        "source": {
+          "id": "https://openalex.org/S4306419644",
+          "display_name": "International Conference on Machine Learning",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "conference"
+        },
+        "license": "other-oa",
+        "license_id": "https://openalex.org/licenses/other-oa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the 39th International Conference on Machine Learning",
+        "raw_type": "info:eu-repo/semantics/conferenceObject"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5009587136",
+            "display_name": "Margaux Zaffran",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7560-8916",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7560-8916"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I142476485",
+              "display_name": "\u00c9cole Polytechnique",
+              "ror": "https://ror.org/05hy3tk52",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I142476485",
+                "https://openalex.org/I4210145102"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210106545",
+              "display_name": "Centre Inria d'Universit\u00e9 C\u00f4te d'Azur",
+              "ror": "https://ror.org/01nzkaw91",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1326498283",
+                "https://openalex.org/I4210106545"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210107641",
+              "display_name": "Centre de Math\u00e9matiques Appliqu\u00e9es de l'\u00c9cole polytechnique",
+              "ror": "https://ror.org/012e1xn46",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I1326498283",
+                "https://openalex.org/I142476485",
+                "https://openalex.org/I4210107641",
+                "https://openalex.org/I4210141950",
+                "https://openalex.org/I4210145102"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210143116",
+              "display_name": "\u00c9lectricit\u00e9 de France (France)",
+              "ror": "https://ror.org/03wb8xz10",
+              "country_code": "FR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143116"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zaffran, Margaux",
+          "raw_affiliation_strings": [
+            "EDF R&D, CRISAM, CMAP, PARIETAL",
+            "Centre de Math\u00e9matiques Appliqu\u00e9es - Ecole Polytechnique",
+            "Inria Sophia Antipolis - M\u00e9diterran\u00e9e"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "EDF R&D, CRISAM, CMAP, PARIETAL",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Centre de Math\u00e9matiques Appliqu\u00e9es - Ecole Polytechnique",
+              "institution_ids": [
+                "https://openalex.org/I142476485",
+                "https://openalex.org/I4210107641"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria Sophia Antipolis - M\u00e9diterran\u00e9e",
+              "institution_ids": [
+                "https://openalex.org/I4210106545"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5023396823",
+            "display_name": "Aymeric Dieuleveut",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0005-1848-1724",
+            "observed_orcids": [
+              "https://orcid.org/0009-0005-1848-1724"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I142476485",
+              "display_name": "\u00c9cole Polytechnique",
+              "ror": "https://ror.org/05hy3tk52",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I142476485",
+                "https://openalex.org/I4210145102"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210107641",
+              "display_name": "Centre de Math\u00e9matiques Appliqu\u00e9es de l'\u00c9cole polytechnique",
+              "ror": "https://ror.org/012e1xn46",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I1326498283",
+                "https://openalex.org/I142476485",
+                "https://openalex.org/I4210107641",
+                "https://openalex.org/I4210141950",
+                "https://openalex.org/I4210145102"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Dieuleveut, Aymeric",
+          "raw_affiliation_strings": [
+            "CMAP",
+            "Centre de Math\u00e9matiques Appliqu\u00e9es - Ecole Polytechnique"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CMAP",
+              "institution_ids": [
+                "https://openalex.org/I4210107641"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Centre de Math\u00e9matiques Appliqu\u00e9es - Ecole Polytechnique",
+              "institution_ids": [
+                "https://openalex.org/I142476485",
+                "https://openalex.org/I4210107641"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101804578",
+            "display_name": "Olivier F\u00e9ron",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3659-3309",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3659-3309"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143116",
+              "display_name": "\u00c9lectricit\u00e9 de France (France)",
+              "ror": "https://ror.org/03wb8xz10",
+              "country_code": "FR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143116"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405261524",
+              "display_name": "Laboratoire de Finance des March\u00e9s de l'\u00c9nergie",
+              "ror": "https://ror.org/05eedav07",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I142476485",
+                "https://openalex.org/I2746051580",
+                "https://openalex.org/I4210108488",
+                "https://openalex.org/I4210137396",
+                "https://openalex.org/I4210145102",
+                "https://openalex.org/I4210150854",
+                "https://openalex.org/I4405261524",
+                "https://openalex.org/I56435720",
+                "https://openalex.org/I84009706"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "F\u00e9ron, Olivier",
+          "raw_affiliation_strings": [
+            "EDF R&D, FiME Lab",
+            "Laboratoire de Finance des March\u00e9s d'Energie"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "EDF R&D, FiME Lab",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Laboratoire de Finance des March\u00e9s d'Energie",
+              "institution_ids": [
+                "https://openalex.org/I4405261524"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5075118391",
+            "display_name": "Yannig Goude",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2028-5536",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2028-5536"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210143116",
+              "display_name": "\u00c9lectricit\u00e9 de France (France)",
+              "ror": "https://ror.org/03wb8xz10",
+              "country_code": "FR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I4210143116"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Goude, Yannig",
+          "raw_affiliation_strings": [
+            "EDF R&D"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "EDF R&D",
+              "institution_ids": [
+                "https://openalex.org/I4210143116"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5084745161",
+            "display_name": "Julie Josse",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9547-891X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9547-891X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210106545",
+              "display_name": "Centre Inria d'Universit\u00e9 C\u00f4te d'Azur",
+              "ror": "https://ror.org/01nzkaw91",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I1326498283",
+                "https://openalex.org/I4210106545"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4402554172",
+              "display_name": "Institut Desbrest d'Epid\u00e9miologie et de Sant\u00e9 Publique",
+              "ror": "https://ror.org/01dwzy755",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I154526488",
+                "https://openalex.org/I19894307",
+                "https://openalex.org/I4402554172"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Josse, Julie",
+          "raw_affiliation_strings": [
+            "CRISAM, IDESP",
+            "Inria Sophia Antipolis - M\u00e9diterran\u00e9e",
+            "Institut Desbrest de sant\u00e9 publique"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "CRISAM, IDESP",
+              "institution_ids": [
+                "https://openalex.org/I4402554172"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Inria Sophia Antipolis - M\u00e9diterran\u00e9e",
+              "institution_ids": [
+                "https://openalex.org/I4210106545"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Institut Desbrest de sant\u00e9 publique",
+              "institution_ids": []
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "162",
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    },
+    {
+      "id": "https://openalex.org/W7170051903",
+      "doi": "https://doi.org/10.3390/en19143446",
+      "display_name": "Out-of-Distribution-Aware Time Series Conformal Prediction with Adaptive Retraining for Solar Power Forecasting",
+      "publication_year": 2026,
+      "cited_by_count": 3,
+      "primary_location": {
+        "id": "doi:10.3390/en19143446",
+        "doi": "https://doi.org/10.3390/en19143446",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.3390/en19143446",
+        "pdf_url": "https://www.mdpi.com/1996-1073/19/14/3446/pdf?version=1784709842",
+        "source": {
+          "id": "https://openalex.org/S198098182",
+          "display_name": "Energies",
+          "issn_l": "1996-1073",
+          "issn": [
+            "1996-1073"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "doaj",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-2",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310310987",
+          "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310310987"
+          ],
+          "host_organization_lineage_names": [
+            "Multidisciplinary Digital Publishing Institute"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Energies",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5114856068",
+            "display_name": "Uro\u0161 Ili\u0107",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-0414-6404",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-0414-6404"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I152518017",
+              "display_name": "University of Nis",
+              "ror": "https://ror.org/00965bg92",
+              "country_code": "RS",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I152518017"
+              ]
+            }
+          ],
+          "countries": [
+            "RS"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/data-curation",
+              "display_name": "Data curation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/visualization",
+              "display_name": "Visualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing \u2013 original draft"
+            }
+          ],
+          "raw_author_name": "Uro\u0161 Ili\u0107",
+          "raw_affiliation_strings": [
+            "University of Ni\u0161, Faculty of Electronic Engineering, 18000 Ni\u0161, Serbia"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0006-0414-6404",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Ni\u0161, Faculty of Electronic Engineering, 18000 Ni\u0161, Serbia",
+              "institution_ids": [
+                "https://openalex.org/I152518017"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5054333704",
+            "display_name": "Ognjen Kunda\u010dina",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0198-3363",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0198-3363"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/conceptualization",
+              "display_name": "Conceptualization"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/methodology",
+              "display_name": "Methodology"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-original-draft",
+              "display_name": "Writing \u2013 original draft"
+            }
+          ],
+          "raw_author_name": "Ognjen Kunda\u010dina",
+          "raw_affiliation_strings": [
+            "Microsoft Corporation, 11000 Beograd, Serbia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Corporation, 11000 Beograd, Serbia",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028861324",
+            "display_name": "Andrija Petru\u0161i\u0107",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0004-7615-6500",
+            "observed_orcids": [
+              "https://orcid.org/0009-0004-7615-6500"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I152518017",
+              "display_name": "University of Nis",
+              "ror": "https://ror.org/00965bg92",
+              "country_code": "RS",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I152518017"
+              ]
+            }
+          ],
+          "countries": [
+            "RS"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/formal-analysis",
+              "display_name": "Formal analysis"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/visualization",
+              "display_name": "Visualization"
+            }
+          ],
+          "raw_author_name": "Andrija Petru\u0161i\u0107",
+          "raw_affiliation_strings": [
+            "University of Ni\u0161, Faculty of Electronic Engineering, 18000 Ni\u0161, Serbia"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0004-7615-6500",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Ni\u0161, Faculty of Electronic Engineering, 18000 Ni\u0161, Serbia",
+              "institution_ids": [
+                "https://openalex.org/I152518017"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5082137961",
+            "display_name": "Miona Andrejevi\u0107 Sto\u0161ovi\u0107",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2211-9024",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2211-9024"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1290206253",
+              "display_name": "Microsoft (United States)",
+              "ror": "https://ror.org/00d0nc645",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Miona Andrejevi\u0107 Sto\u0161ovi\u0107",
+          "raw_affiliation_strings": [
+            "Microsoft Corporation, 11000 Beograd, Serbia"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-2211-9024",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Microsoft Corporation, 11000 Beograd, Serbia",
+              "institution_ids": [
+                "https://openalex.org/I1290206253"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5011051493",
+            "display_name": "Novak Radivojevi\u0107",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0000-4423-6224",
+            "observed_orcids": [
+              "https://orcid.org/0009-0000-4423-6224"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I152518017",
+              "display_name": "University of Nis",
+              "ror": "https://ror.org/00965bg92",
+              "country_code": "RS",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I152518017"
+              ]
+            }
+          ],
+          "countries": [
+            "RS"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Novak Radivojevi\u0107",
+          "raw_affiliation_strings": [
+            "University of Ni\u0161, Faculty of Electronic Engineering, 18000 Ni\u0161, Serbia"
+          ],
+          "raw_orcid": "https://orcid.org/0009-0000-4423-6224",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Ni\u0161, Faculty of Electronic Engineering, 18000 Ni\u0161, Serbia",
+              "institution_ids": [
+                "https://openalex.org/I152518017"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5027428784",
+            "display_name": "Zoran P. Staji\u0107",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2551-0790",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2551-0790"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I152518017",
+              "display_name": "University of Nis",
+              "ror": "https://ror.org/00965bg92",
+              "country_code": "RS",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I152518017"
+              ]
+            }
+          ],
+          "countries": [
+            "RS"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [
+            {
+              "id": "https://openalex.org/contributor-roles/validation",
+              "display_name": "Validation"
+            },
+            {
+              "id": "https://openalex.org/contributor-roles/writing-review-editing",
+              "display_name": "Writing \u2013 review & editing"
+            }
+          ],
+          "raw_author_name": "Zoran Staji\u0107",
+          "raw_affiliation_strings": [
+            "University of Ni\u0161, Faculty of Electronic Engineering, 18000 Ni\u0161, Serbia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Ni\u0161, Faculty of Electronic Engineering, 18000 Ni\u0161, Serbia",
+              "institution_ids": [
+                "https://openalex.org/I152518017"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "19",
+        "issue": "14",
+        "first_page": "3446",
+        "last_page": null
+      }
+    },
+    {
+      "id": "https://openalex.org/W7171492790",
+      "doi": "https://doi.org/10.48550/arxiv.2607.23165",
+      "display_name": "Adaptive Multi-Scale Forecasting and Gate-Localized Conformal Prediction for Multivariate Nonstationary Time Series",
+      "publication_year": 2026,
+      "cited_by_count": 0,
+      "primary_location": {
+        "id": "pmh:oai:repository.kaust.edu.sa:10754/710730",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "http://hdl.handle.net/10754/710730",
+        "pdf_url": "https://repository.kaust.edu.sa/server/api/core/bitstreams/82ce4fe7-5808-45dc-bb92-fb32b499f054/content",
+        "source": {
+          "id": "https://openalex.org/S4306401596",
+          "display_name": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/I71920554",
+          "host_organization_name": "King Abdullah University of Science and Technology",
+          "host_organization_lineage": [
+            "https://openalex.org/I71920554"
+          ],
+          "host_organization_lineage_names": [],
+          "type": "repository"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "acceptedVersion",
+        "is_accepted": true,
+        "is_published": false,
+        "raw_source_name": null,
+        "raw_type": "Preprint"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5123904393",
+            "display_name": "Ziling Ma",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-0323-6467",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-0323-6467"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ma, Ziling",
+          "raw_affiliation_strings": [
+            "NeuroAI Laboratory , Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia",
+            "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NeuroAI Laboratory , Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5143803762",
+            "display_name": "Junshu Jiang",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jiang, Junshu",
+          "raw_affiliation_strings": [
+            "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028117010",
+            "display_name": "\u00c1ngel L\u00f3pez\u2010Oriona",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-1456-7342",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-1456-7342"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "L\u00f3pez-Oriona, \u00c1ngel",
+          "raw_affiliation_strings": [
+            "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5143770382",
+            "display_name": "Ying Sun",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sun, Ying",
+          "raw_affiliation_strings": [
+            "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5022587472",
+            "display_name": "Hernando Ombao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7020-8091",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7020-8091"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I71920554",
+              "display_name": "King Abdullah University of Science and Technology",
+              "ror": "https://ror.org/01q3tbs38",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ombao, Hernando",
+          "raw_affiliation_strings": [
+            "NeuroAI Laboratory , Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia",
+            "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "NeuroAI Laboratory , Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Statistics Department, Computer, Electrical and Mathematical Sciences and Engineering Division , King Abdullah University of Science and Technology , Thuwal 23955-6900 , Saudi Arabia",
+              "institution_ids": [
+                "https://openalex.org/I71920554"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    }
+  ],
+  "group_by": []
+}

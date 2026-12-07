@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:27:30.750063+00:00",
+  "title": "T3: discrete max-rank ceiling saturation, system-level quantile collapse, exact barrier & usable threshold",
+  "sandbox": "wsl-bwrap"
+}

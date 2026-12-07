@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 34,
+    "page": 1,
+    "per_page": 2,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Controlling the False Discovery Rate: A Practical \"and\" Powerful Approach to Multiple Testing) in the title, most cited first",
+      "x_new_oql": "get works with (Controlling the False Discovery Rate: A Practical \"and\" Powerful Approach to Multiple Testing) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing&sort=cited_by_count:desc&per_page=2&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2110065044",
+      "doi": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+      "display_name": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+      "publication_year": 1995,
+      "cited_by_count": 126055,
+      "primary_location": {
+        "id": "doi:10.1111/j.2517-6161.1995.tb02031.x",
+        "doi": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S145009937",
+          "display_name": "Journal of the Royal Statistical Society Series B (Statistical Methodology)",
+          "issn_l": "1369-7412",
+          "issn": [
+            "1369-7412",
+            "1467-9868"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "jufo-3",
+            "ki-jl-1",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310311648",
+          "host_organization_name": "Oxford University Press",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310311648",
+            "https://openalex.org/P4310311647"
+          ],
+          "host_organization_lineage_names": [
+            "Oxford University Press",
+            "University of Oxford"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5062207756",
+            "display_name": "Yoav Benjamini",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3253-7588",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3253-7588"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I16391192",
+              "display_name": "Tel Aviv University",
+              "ror": "https://ror.org/04mhzgx49",
+              "country_code": "IL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I16391192"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Yoav Benjamini",
+          "raw_affiliation_strings": [
+            "Tel Aviv University , Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Tel Aviv University , Israel",
+              "institution_ids": [
+                "https://openalex.org/I16391192"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5111786816",
+            "display_name": "Yosef Hochberg",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I16391192",
+              "display_name": "Tel Aviv University",
+              "ror": "https://ror.org/04mhzgx49",
+              "country_code": "IL",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I16391192"
+              ]
+            }
+          ],
+          "countries": [
+            "IL"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yosef Hochberg",
+          "raw_affiliation_strings": [
+            "Tel Aviv University , Israel"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Tel Aviv University , Israel",
+              "institution_ids": [
+                "https://openalex.org/I16391192"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "57",
+        "issue": "1",
+        "first_page": "289",
+        "last_page": "300"
+      }
+    }
+  ],
+  "group_by": []
+}

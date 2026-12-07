@@ -1,0 +1,93 @@
+{
+  "status": "success",
+  "results_count": 6,
+  "papers": [
+    {
+      "id": "2507.17796v1",
+      "title": "CoCAI: Copula-based Conformal Anomaly Identification for Multivariate Time-Series",
+      "pdf_url": "https://arxiv.org/pdf/2507.17796v1",
+      "summary": "We propose a novel framework that harnesses the power of generative artificial intelligence and copula-based modeling to address two critical challenges in multivariate time-series analysis: delivering accurate predictions and enabling robust anomaly detection. Our method, Copula-based Conformal Anomaly Identification for Multivariate Time-Series (CoCAI), leverages a diffusion-based model to capture complex dependencies within the data, enabling high quality forecasting. The model's outputs are further calibrated using a conformal prediction technique, yielding predictive regions which are statistically valid, i.e., cover the true target values with a desired confidence level. Starting from these calibrated forecasts, robust outlier detection is performed by combining dimensionality reduction techniques with copula-based modeling, providing a statistically grounded anomaly score. CoCAI benefits from an offline calibration phase that allows for minimal overhead during deployment and delivers actionable results rooted in established theoretical foundations. Empirical tests conducted on real operational data derived from water distribution and sewerage systems confirm CoCAI's effectiveness in accurately forecasting target sequences of data and in identifying anomalous segments within them.",
+      "published": "2025-07-23T14:15:31Z",
+      "comment": "Accepted for Presentation at Runtime Verification 25",
+      "primary_category": "cs.LG",
+      "doi": "10.1007/978-3-032-05435-7_17",
+      "authors": [
+        "Nicholas A. Pearson",
+        "Francesca Zanello",
+        "Davide Russo",
+        "Luca Bortolussi",
+        "Francesca Cairoli"
+      ]
+    },
+    {
+      "id": "2607.25020v2",
+      "title": "Localized Anomaly Detection via Differentiable D-vine Copulas",
+      "pdf_url": "https://arxiv.org/pdf/2607.25020v2",
+      "summary": "Vine copulas provide a flexible framework for modeling complex multivariate distributions through a hierarchical decomposition into bivariate pair-copulas. Fitting a D-vine requires selecting a copula family and parameter configuration for each pair-copula from a set of candidates encoding different dependence patterns. As the number of variables and candidate families increases, the number of possible configurations grows combinatorially. Existing fitting procedures address this challenge through sequential greedy decisions, committing to a single locally optimal family at each step and potentially discarding configurations that would yield a better global fit. To overcome this limitation, we propose a novel estimation framework that combines gradient-based maximum likelihood estimation, enabled by our fully differentiable implementation, with a beam-search strategy that maintains multiple competing D-vine configurations throughout the fitting process. This allows a broader exploration of the configuration space while remaining computationally tractable. Building on the fitted D-vine, we introduce a localized anomaly detection framework that exploits the hierarchical decomposition to produce both global anomaly scores and edge-level explanations. Statistical guarantees are provided through Mondrian conformal prediction, while the pair-copula structure enables the localization of anomalies to specific variable relationships. We evaluate the proposed framework on both benchmark and real-world datasets, demonstrating its effectiveness for interpretable anomaly detection with uncertainty quantification.",
+      "published": "2026-07-27T19:29:26Z",
+      "comment": "Workshop paper accepted for presentation at the CAESAR workshop within ECML-PKDD (September 2026, Naples)",
+      "primary_category": "cs.AI",
+      "authors": [
+        "Nicholas Andrea Pearson",
+        "Francesca Zanello",
+        "Davide Russo",
+        "Luca Bortolussi",
+        "Francesca Cairoli"
+      ]
+    },
+    {
+      "id": "2603.11756v2",
+      "title": "Anomaly detection in time-series via inductive biases in the latent space of conditional normalizing flows",
+      "pdf_url": "https://arxiv.org/pdf/2603.11756v2",
+      "summary": "Deep generative models for anomaly detection in multivariate time-series are typically trained by maximizing observed data likelihood. However, likelihood in observation space measures marginal density rather than conformity to structured temporal dynamics, and therefore can assign high probability to anomalous or out-of-distribution samples. We address this structural limitation by relocating the notion of anomaly to a prescribed latent space. We introduce explicit inductive biases in conditional normalizing flows, modeling time-series observations within a discrete-time state-space framework that constrains latent representations to evolve according to prescribed temporal dynamics. Under this formulation, expected behavior corresponds to compliance with a specified distribution over latent trajectories, while anomalies are defined as violations of these dynamics. Anomaly detection is consequently reformulated as a statistically grounded compliance test, such that observations are mapped to latent space and evaluated via goodness-of-fit tests against the prescribed latent evolution. This yields a principled decision rule that remains effective even in regions of high observation likelihood. Experiments on synthetic and real-world time-series demonstrate reliable detection of anomalies in frequency, amplitude, and observation noise, while providing interpretable diagnostics of model compliance.",
+      "published": "2026-03-12T10:02:38Z",
+      "primary_category": "cs.AI",
+      "authors": [
+        "David Baumgartner",
+        "Eliezer de Souza da Silva",
+        "I\u00f1igo Urteaga"
+      ]
+    },
+    {
+      "id": "2512.23602v1",
+      "title": "Distribution-Free Process Monitoring with Conformal Prediction",
+      "pdf_url": "https://arxiv.org/pdf/2512.23602v1",
+      "summary": "Traditional Statistical Process Control (SPC) is essential for quality management but is limited by its reliance on often violated statistical assumptions, leading to unreliable monitoring in modern, complex manufacturing environments. This paper introduces a hybrid framework that enhances SPC by integrating the distribution free, model agnostic guarantees of Conformal Prediction. We propose two novel applications: Conformal-Enhanced Control Charts, which visualize process uncertainty and enable proactive signals like 'uncertainty spikes', and Conformal-Enhanced Process Monitoring, which reframes multivariate control as a formal anomaly detection problem using an intuitive p-value chart. Our framework provides a more robust and statistically rigorous approach to quality control while maintaining the interpretability and ease of use of classic methods.",
+      "published": "2025-12-29T16:56:48Z",
+      "comment": "9 pages, 4 figures",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Christopher Burger"
+      ]
+    },
+    {
+      "id": "2512.15685v1",
+      "title": "A Multivariate Statistical Framework for Detection, Classification and Pre-localization of Anomalies in Water Distribution Networks",
+      "pdf_url": "https://arxiv.org/pdf/2512.15685v1",
+      "summary": "This paper presents a unified framework, for the detection, classification, and preliminary localization of anomalies in water distribution networks using multivariate statistical analysis. The approach, termed SICAMS (Statistical Identification and Classification of Anomalies in Mahalanobis Space), processes heterogeneous pressure and flow sensor data through a whitening transformation to eliminate spatial correlations among measurements. Based on the transformed data, the Hotelling's $T^2$ statistic is constructed, enabling the formulation of anomaly detection as a statistical hypothesis test of network conformity to normal operating conditions. It is shown that Hotelling's $T^2$ statistic can serve as an integral indicator of the overall \"health\" of the system, exhibiting correlation with total leakage volume, and thereby enabling approximate estimation of water losses via a regression model. A heuristic algorithm is developed to analyze the $T^2$ time series and classify detected anomalies into abrupt leaks, incipient leaks, and sensor malfunctions. Furthermore, a coarse leak localization method is proposed, which ranks sensors according to their statistical contribution and employs Laplacian interpolation to approximate the affected region within the network. Application of the proposed framework to the BattLeDIM L-Town benchmark dataset demonstrates high sensitivity and reliability in leak detection, maintaining robust performance even under multiple leaks. These capabilities make the method applicable to real-world operational environments without the need for a calibrated hydraulic model.",
+      "published": "2025-12-17T18:38:37Z",
+      "comment": "48 pages, 18 figures, 3 tables",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Oleg Melnikov",
+        "Yurii Dorofieiev",
+        "Yurii Shakhnovskiy",
+        "Huy Truong",
+        "Victoria Degeler"
+      ]
+    },
+    {
+      "id": "2505.11806v3",
+      "title": "Robust normality transformation and outlier detection in diverse distributions, with application to functional neuroimaging data",
+      "pdf_url": "https://arxiv.org/pdf/2505.11806v3",
+      "summary": "Normality transformations improve conformity with parametric assumptions and, for outlier detection, facilitate parametric thresholds. However, transformation parameters must be estimated from data that may contain contamination, which can distort the transformation of non-outlying observations and lead to masking and swamping. Recently developed robust power transformations address skew but not more general departures from normality, and they remain vulnerable to outliers due to reliance on Huber M-estimators of location and scale, which are heavily biased under contamination. Here, we propose a novel robust transformation based on the flexible sinh--arcsinh (SHASH) family of distributions, which accommodates skewness, non-Gaussian tail weights, and combinations thereof. To robustly estimate the transformation, we consider two methods for initializing outliers: a conventional distance-based approach and a novel variant of anomaly detection. Through extensive simulations and real data analyses, we find that robust SHASH transformation more successfully transforms non-outlying observations toward normality and better identifies outliers at contamination levels up to 20%, compared with existing approaches. In an application to fMRI volume censoring using robust MCD distances, which are approximately $F$-distributed under Gaussianity, robust normality transformation improves distinction of artifactual volumes, illustrating its potential as a preprocessing step for automatic, robust multivariate outlier detection in large neuroimaging studies.",
+      "published": "2025-05-17T03:24:44Z",
+      "primary_category": "stat.ME",
+      "authors": [
+        "Fatma Parlak",
+        "Saranjeet Singh Saluja",
+        "Amanda Mejia"
+      ]
+    }
+  ]
+}

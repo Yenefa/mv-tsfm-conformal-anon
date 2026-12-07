@@ -1,0 +1,6 @@
+{
+  "kind": "experiment",
+  "utc": "2026-12-07T11:27:30.749071+00:00",
+  "title": "T4: proxy validation vs real conformal p-values; high-precision CCT/HMP/Fisher FAR; HMP barrier",
+  "sandbox": "wsl-bwrap"
+}

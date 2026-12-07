@@ -1,0 +1,1899 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 7329,
+    "db_response_time_ms": 70,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Cauchy combination test Liu Xie) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (Cauchy combination test Liu Xie) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Cauchy combination test Liu Xie",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Cauchy combination test Liu Xie&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2900954917",
+      "doi": "https://doi.org/10.1016/j.zemedi.2018.11.002",
+      "display_name": "An overview of deep learning in medical imaging focusing on MRI",
+      "publication_year": 2018,
+      "cited_by_count": 2692,
+      "primary_location": {
+        "id": "doi:10.1016/j.zemedi.2018.11.002",
+        "doi": "https://doi.org/10.1016/j.zemedi.2018.11.002",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.zemedi.2018.11.002",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S13941947",
+          "display_name": "Zeitschrift f\u00fcr Medizinische Physik",
+          "issn_l": "0939-3889",
+          "issn": [
+            "0939-3889",
+            "1876-4436"
+          ],
+          "is_oa": false,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-c",
+            "jufo-1",
+            "ki-jl-1",
+            "medline",
+            "norway-1",
+            "oarl",
+            "poland-70"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Zeitschrift f\u00fcr Medizinische Physik",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5019454276",
+            "display_name": "Alexander Selvikv\u00e5g Lundervold",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8663-4247",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8663-4247"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I179863766",
+              "display_name": "Western Norway University of Applied Sciences",
+              "ror": "https://ror.org/05phns765",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I179863766"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2800740805",
+              "display_name": "Haukeland University Hospital",
+              "ror": "https://ror.org/03np4e098",
+              "country_code": "NO",
+              "type": "healthcare",
+              "lineage": [
+                "https://openalex.org/I2800740805"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Alexander Selvikv\u00e5g Lundervold",
+          "raw_affiliation_strings": [
+            "Mohn Medical Imaging and Visualization Centre (MMIV), Haukeland University Hospital, Norway; Department of Computing, Mathematics and Physics, Western Norway University of Applied Sciences, Norway. Electronic address: allu@hvl.no"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mohn Medical Imaging and Visualization Centre (MMIV), Haukeland University Hospital, Norway; Department of Computing, Mathematics and Physics, Western Norway University of Applied Sciences, Norway. Electronic address: allu@hvl.no",
+              "institution_ids": [
+                "https://openalex.org/I179863766",
+                "https://openalex.org/I2800740805"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5104110577",
+            "display_name": "Arvid Lundervold",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I179863766",
+              "display_name": "Western Norway University of Applied Sciences",
+              "ror": "https://ror.org/05phns765",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I179863766"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2800740805",
+              "display_name": "Haukeland University Hospital",
+              "ror": "https://ror.org/03np4e098",
+              "country_code": "NO",
+              "type": "healthcare",
+              "lineage": [
+                "https://openalex.org/I2800740805"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4432739",
+              "display_name": "University of Bergen",
+              "ror": "https://ror.org/03zga2b32",
+              "country_code": "NO",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4432739"
+              ]
+            }
+          ],
+          "countries": [
+            "NO"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Arvid Lundervold",
+          "raw_affiliation_strings": [
+            "Mohn Medical Imaging and Visualization Centre (MMIV), Haukeland University Hospital, Norway; Neuroinformatics and Image Analysis Laboratory, Department of Biomedicine, University of Bergen, Norway; Department of Health and Functioning, Western Norway University of Applied Sciences, Norway. Electronic address: mfyal@uib.no"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Mohn Medical Imaging and Visualization Centre (MMIV), Haukeland University Hospital, Norway; Neuroinformatics and Image Analysis Laboratory, Department of Biomedicine, University of Bergen, Norway; Department of Health and Functioning, Western Norway University of Applied Sciences, Norway. Electronic address: mfyal@uib.no",
+              "institution_ids": [
+                "https://openalex.org/I179863766",
+                "https://openalex.org/I2800740805",
+                "https://openalex.org/I4432739"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W1859314164",
+      "doi": "https://doi.org/10.1155/2015/931256",
+      "display_name": "A Comprehensive Survey on Particle Swarm Optimization Algorithm and Its Applications",
+      "publication_year": 2015,
+      "cited_by_count": 1452,
+      "primary_location": {
+        "id": "doi:10.1155/2015/931256",
+        "doi": "https://doi.org/10.1155/2015/931256",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1155/2015/931256",
+        "pdf_url": "https://downloads.hindawi.com/journals/mpe/2015/931256.pdf",
+        "source": {
+          "id": "https://openalex.org/S178238111",
+          "display_name": "Mathematical Problems in Engineering",
+          "issn_l": "1024-123X",
+          "issn": [
+            "1024-123X",
+            "1026-7077",
+            "1563-5147"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "cwts-core",
+            "poland-20",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319869",
+          "host_organization_name": "Hindawi Publishing Corporation",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319869",
+            "https://openalex.org/P4310320595"
+          ],
+          "host_organization_lineage_names": [
+            "Hindawi Publishing Corporation",
+            "Wiley"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Mathematical Problems in Engineering",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5100434437",
+            "display_name": "Yudong Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4870-1493",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4870-1493",
+              "https://orcid.org/0000-0002-5977-9405"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I152031979",
+              "display_name": "Nanjing Normal University",
+              "ror": "https://ror.org/036trcv74",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I152031979"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Yudong Zhang",
+          "raw_affiliation_strings": [
+            "School of Computer Science and Technology, Nanjing Normal University, Nanjing, Jiangsu 210023, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Computer Science and Technology, Nanjing Normal University, Nanjing, Jiangsu 210023, China",
+              "institution_ids": [
+                "https://openalex.org/I152031979"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5007987858",
+            "display_name": "Shuihua Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-4713-2791",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-4713-2791"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I152031979",
+              "display_name": "Nanjing Normal University",
+              "ror": "https://ror.org/036trcv74",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I152031979"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I881766915",
+              "display_name": "Nanjing University",
+              "ror": "https://ror.org/01rxvg760",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I881766915"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shuihua Wang",
+          "raw_affiliation_strings": [
+            "School of Computer Science and Technology, Nanjing Normal University, Nanjing, Jiangsu 210023, China",
+            "School of Electronic Science and Engineering, Nanjing University, Nanjing, Jiangsu 210046, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Computer Science and Technology, Nanjing Normal University, Nanjing, Jiangsu 210023, China",
+              "institution_ids": [
+                "https://openalex.org/I152031979"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Electronic Science and Engineering, Nanjing University, Nanjing, Jiangsu 210046, China",
+              "institution_ids": [
+                "https://openalex.org/I881766915"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5085214289",
+            "display_name": "Genlin Ji",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7475-1910",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7475-1910"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I152031979",
+              "display_name": "Nanjing Normal University",
+              "ror": "https://ror.org/036trcv74",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I152031979"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Genlin Ji",
+          "raw_affiliation_strings": [
+            "School of Computer Science and Technology, Nanjing Normal University, Nanjing, Jiangsu 210023, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Computer Science and Technology, Nanjing Normal University, Nanjing, Jiangsu 210023, China",
+              "institution_ids": [
+                "https://openalex.org/I152031979"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W2553169220",
+      "doi": "https://doi.org/10.1016/j.eml.2017.01.008",
+      "display_name": "A review on mechanics and mechanical properties of 2D materials\u2014Graphene and beyond",
+      "publication_year": 2017,
+      "cited_by_count": 1438,
+      "primary_location": {
+        "id": "doi:10.1016/j.eml.2017.01.008",
+        "doi": "https://doi.org/10.1016/j.eml.2017.01.008",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.eml.2017.01.008",
+        "pdf_url": "https://www.sciencedirect.com/science/article/am/pii/S235243161630236X",
+        "source": {
+          "id": "https://openalex.org/S2764369487",
+          "display_name": "Extreme Mechanics Letters",
+          "issn_l": "2352-4316",
+          "issn": [
+            "2352-4316"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-1",
+            "ki-jl-1",
+            "norway-1",
+            "poland-140",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "acceptedVersion",
+        "is_accepted": true,
+        "is_published": false,
+        "raw_source_name": "Extreme Mechanics Letters",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5063313700",
+            "display_name": "Deji Akinwande",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7133-5586",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7133-5586"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Deji Akinwande",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX 78712, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5087429617",
+            "display_name": "Christopher J. Brennan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8523-2895",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8523-2895"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Christopher J. Brennan",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX 78712, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-8523-2895",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5018143233",
+            "display_name": "J. Scott Bunch",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1527-2979",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1527-2979"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I111088046",
+              "display_name": "Boston University",
+              "ror": "https://ror.org/05qwgg493",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I111088046"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "J. Scott Bunch",
+          "raw_affiliation_strings": [
+            "Department of Mechanical Engineering, Boston University, Boston, MA 02215, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, Boston University, Boston, MA 02215, USA",
+              "institution_ids": [
+                "https://openalex.org/I111088046"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5062808892",
+            "display_name": "Philip Egberts",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3353-4493",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3353-4493"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I168635309",
+              "display_name": "University of Calgary",
+              "ror": "https://ror.org/03yjb2x39",
+              "country_code": "CA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I168635309"
+              ]
+            }
+          ],
+          "countries": [
+            "CA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Philip Egberts",
+          "raw_affiliation_strings": [
+            "Department of Mechanical and Manufacturing Engineering, University of Calgary, 40 Research Place NW, Calgary, AB T2L 1Y6, Canada"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-3353-4493",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical and Manufacturing Engineering, University of Calgary, 40 Research Place NW, Calgary, AB T2L 1Y6, Canada",
+              "institution_ids": [
+                "https://openalex.org/I168635309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5068236113",
+            "display_name": "Jonathan R. Felts",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8232-4660",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8232-4660"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I91045830",
+              "display_name": "Texas A&M University",
+              "ror": "https://ror.org/01f5ytq51",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I91045830"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jonathan R. Felts",
+          "raw_affiliation_strings": [
+            "Department of Mechanical Engineering, Texas A&M University, College Station, TX, 77843, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, Texas A&M University, College Station, TX, 77843, USA",
+              "institution_ids": [
+                "https://openalex.org/I91045830"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5001073146",
+            "display_name": "Huajian Gao",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8656-846X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8656-846X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I27804330",
+              "display_name": "Brown University",
+              "ror": "https://ror.org/05gq02987",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I27804330"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Huajian Gao",
+          "raw_affiliation_strings": [
+            "School of Engineering, Brown University, Providence, RI 02912, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "School of Engineering, Brown University, Providence, RI 02912, USA",
+              "institution_ids": [
+                "https://openalex.org/I27804330"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5018539904",
+            "display_name": "Rui Huang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0328-3862",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0328-3862"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Rui Huang",
+          "raw_affiliation_strings": [
+            "Department of Aerospace Engineering & Engineering Mechanics, University of Texas at Austin, Austin, TX 78712, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Aerospace Engineering & Engineering Mechanics, University of Texas at Austin, Austin, TX 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5060335239",
+            "display_name": "Joon\u2010Seok Kim",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2395-7588",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2395-7588"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Joon-Seok Kim",
+          "raw_affiliation_strings": [
+            "Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX 78712, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2395-7588",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical and Computer Engineering, University of Texas at Austin, Austin, TX 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100416716",
+            "display_name": "Teng Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6252-561X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6252-561X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I66946132",
+              "display_name": "University of Maryland, College Park",
+              "ror": "https://ror.org/047s2c258",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I66946132"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Teng Li",
+          "raw_affiliation_strings": [
+            "Department of Mechanical Engineering, University of Maryland, College Park, MD 20742, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, University of Maryland, College Park, MD 20742, USA",
+              "institution_ids": [
+                "https://openalex.org/I66946132"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": null,
+            "display_name": "Yao Li",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yao Li",
+          "raw_affiliation_strings": [
+            "Department of Applied Physics, Stanford University, Stanford, CA 94305, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Applied Physics, Stanford University, Stanford, CA 94305, USA",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5057597624",
+            "display_name": "Kenneth M. Liechti",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5064-0354",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5064-0354"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Kenneth M. Liechti",
+          "raw_affiliation_strings": [
+            "Department of Aerospace Engineering & Engineering Mechanics, University of Texas at Austin, Austin, TX 78712, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Aerospace Engineering & Engineering Mechanics, University of Texas at Austin, Austin, TX 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5039650266",
+            "display_name": "Nanshu Lu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3595-3851",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3595-3851"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Nanshu Lu",
+          "raw_affiliation_strings": [
+            "Department of Aerospace Engineering & Engineering Mechanics, University of Texas at Austin, Austin, TX 78712, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Aerospace Engineering & Engineering Mechanics, University of Texas at Austin, Austin, TX 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5006794186",
+            "display_name": "Harold S. Park",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5365-7776",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5365-7776"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I111088046",
+              "display_name": "Boston University",
+              "ror": "https://ror.org/05qwgg493",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I111088046"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Harold S. Park",
+          "raw_affiliation_strings": [
+            "Department of Mechanical Engineering, Boston University, Boston, MA 02215, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical Engineering, Boston University, Boston, MA 02215, USA",
+              "institution_ids": [
+                "https://openalex.org/I111088046"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5049135299",
+            "display_name": "Evan J. Reed",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7910-9401",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7910-9401"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Evan J. Reed",
+          "raw_affiliation_strings": [
+            "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5115602728",
+            "display_name": "Peng Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8128-5372",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8128-5372"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I86519309",
+              "display_name": "The University of Texas at Austin",
+              "ror": "https://ror.org/00hj54h04",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Peng Wang",
+          "raw_affiliation_strings": [
+            "Department of Aerospace Engineering & Engineering Mechanics, University of Texas at Austin, Austin, TX 78712, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Aerospace Engineering & Engineering Mechanics, University of Texas at Austin, Austin, TX 78712, USA",
+              "institution_ids": [
+                "https://openalex.org/I86519309"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5003665485",
+            "display_name": "Boris I. Yakobson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8369-3567",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8369-3567"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74775410",
+              "display_name": "Rice University",
+              "ror": "https://ror.org/008zs3103",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74775410"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Boris I. Yakobson",
+          "raw_affiliation_strings": [
+            "Department of Chemistry, Rice University, Houston, TX 77005, USA",
+            "Department of Materials Science & NanoEngineering, Rice University, Houston, TX 77005, USA",
+            "The Richard E. Smalley Institute, Rice University, Houston, TX 77005, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Chemistry, Rice University, Houston, TX 77005, USA",
+              "institution_ids": [
+                "https://openalex.org/I74775410"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Department of Materials Science & NanoEngineering, Rice University, Houston, TX 77005, USA",
+              "institution_ids": [
+                "https://openalex.org/I74775410"
+              ]
+            },
+            {
+              "raw_affiliation_string": "The Richard E. Smalley Institute, Rice University, Houston, TX 77005, USA",
+              "institution_ids": [
+                "https://openalex.org/I74775410"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100372485",
+            "display_name": "Teng Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5001-8485",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5001-8485",
+              "https://orcid.org/0000-0002-6964-6374"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I70983195",
+              "display_name": "Syracuse University",
+              "ror": "https://ror.org/025r5qe02",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I70983195"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Teng Zhang",
+          "raw_affiliation_strings": [
+            "Department of Mechanical and Aerospace Engineering, Syracuse University, Syracuse, NY 13244, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical and Aerospace Engineering, Syracuse University, Syracuse, NY 13244, USA",
+              "institution_ids": [
+                "https://openalex.org/I70983195"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100675809",
+            "display_name": "Yong\u2010Wei Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7255-1678",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7255-1678"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I115228651",
+              "display_name": "Agency for Science, Technology and Research",
+              "ror": "https://ror.org/036wvzt09",
+              "country_code": "SG",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I115228651"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I3004594783",
+              "display_name": "Institute of High Performance Computing",
+              "ror": "https://ror.org/02n0ejh50",
+              "country_code": "SG",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I115228651",
+                "https://openalex.org/I3004594783",
+                "https://openalex.org/I91275662"
+              ]
+            }
+          ],
+          "countries": [
+            "SG"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yong-Wei Zhang",
+          "raw_affiliation_strings": [
+            "Institute of High Performance Computing, A*STAR, 138632, Singapore"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Institute of High Performance Computing, A*STAR, 138632, Singapore",
+              "institution_ids": [
+                "https://openalex.org/I115228651",
+                "https://openalex.org/I3004594783"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101580104",
+            "display_name": "Yao Zhou",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7696-4039",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7696-4039"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yao Zhou",
+          "raw_affiliation_strings": [
+            "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-7696-4039",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5002477721",
+            "display_name": "Yong Zhu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3862-5757",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3862-5757"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I137902535",
+              "display_name": "North Carolina State University",
+              "ror": "https://ror.org/04tj63d06",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I137902535"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Yong Zhu",
+          "raw_affiliation_strings": [
+            "Department of Mechanical and Aerospace Engineering, North Carolina State University, NC 27695, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Mechanical and Aerospace Engineering, North Carolina State University, NC 27695, USA",
+              "institution_ids": [
+                "https://openalex.org/I137902535"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3154719286",
+      "doi": "https://doi.org/10.1016/j.eswa.2021.115079",
+      "display_name": "RUN beyond the metaphor: An efficient optimization algorithm based on Runge Kutta method",
+      "publication_year": 2021,
+      "cited_by_count": 1203,
+      "primary_location": {
+        "id": "doi:10.1016/j.eswa.2021.115079",
+        "doi": "https://doi.org/10.1016/j.eswa.2021.115079",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1016/j.eswa.2021.115079",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S13144211",
+          "display_name": "Expert Systems with Applications",
+          "issn_l": "0957-4174",
+          "issn": [
+            "0957-4174",
+            "1873-6793"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-c",
+            "cwts-core",
+            "dongbi-c",
+            "doyens",
+            "fnege-3",
+            "jufo-2",
+            "ki-jl-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Expert Systems with Applications",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5030772128",
+            "display_name": "Iman Ahmadianfar",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9960-1222",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9960-1222"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4405272793",
+              "display_name": "Behbahan Khatam Alanbia University of Technology",
+              "ror": "https://ror.org/04qkytk14",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4405272793"
+              ]
+            }
+          ],
+          "countries": [
+            "IR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Iman Ahmadianfar",
+          "raw_affiliation_strings": [
+            "Department of Civil Engineering, Behbahan Khatam Alanbia University of Technology, Behbahan, Iran"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-9960-1222",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Civil Engineering, Behbahan Khatam Alanbia University of Technology, Behbahan, Iran",
+              "institution_ids": [
+                "https://openalex.org/I4405272793"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028441474",
+            "display_name": "Ali Asghar Heidari",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6938-9948",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6938-9948",
+              "https://orcid.org/0000-0002-0205-5481"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165932596",
+              "display_name": "National University of Singapore",
+              "ror": "https://ror.org/01tgyzw49",
+              "country_code": "SG",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165932596"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I23946033",
+              "display_name": "University of Tehran",
+              "ror": "https://ror.org/05vf56z40",
+              "country_code": "IR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I23946033"
+              ]
+            }
+          ],
+          "countries": [
+            "IR",
+            "SG"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ali Asghar Heidari",
+          "raw_affiliation_strings": [
+            "Department of Computer Science, School of Computing, National University of Singapore, Singapore 117417, Singapore",
+            "School of Surveying and Geospatial Engineering, College of Engineering, University of Tehran, Tehran 1439957131, Iran"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Computer Science, School of Computing, National University of Singapore, Singapore 117417, Singapore",
+              "institution_ids": [
+                "https://openalex.org/I165932596"
+              ]
+            },
+            {
+              "raw_affiliation_string": "School of Surveying and Geospatial Engineering, College of Engineering, University of Tehran, Tehran 1439957131, Iran",
+              "institution_ids": [
+                "https://openalex.org/I23946033"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5039341855",
+            "display_name": "Amir H. Gandomi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2798-0104",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2798-0104"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I114017466",
+              "display_name": "University of Technology Sydney",
+              "ror": "https://ror.org/03f0f6041",
+              "country_code": "AU",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I114017466"
+              ]
+            }
+          ],
+          "countries": [
+            "AU"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Amir H. Gandomi",
+          "raw_affiliation_strings": [
+            "University of Technology Sydney, Ultimo, NSW 2007, Australia"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Technology Sydney, Ultimo, NSW 2007, Australia",
+              "institution_ids": [
+                "https://openalex.org/I114017466"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5087402051",
+            "display_name": "Xuefeng Chu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0322-0271",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0322-0271"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I57328836",
+              "display_name": "North Dakota State University",
+              "ror": "https://ror.org/05h1bnb22",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57328836"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xuefeng Chu",
+          "raw_affiliation_strings": [
+            "Department of Civil & Environmental Engineering, North Dakota State University, Department 2470, Fargo, ND, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Civil & Environmental Engineering, North Dakota State University, Department 2470, Fargo, ND, USA",
+              "institution_ids": [
+                "https://openalex.org/I57328836"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5100648348",
+            "display_name": "Huiling Chen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7714-9693",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7714-9693",
+              "https://orcid.org/0009-0004-1057-1349"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I146620803",
+              "display_name": "Wenzhou University",
+              "ror": "https://ror.org/020hxh324",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I146620803"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Huiling Chen",
+          "raw_affiliation_strings": [
+            "College of Computer Science and Artificial Intelligence, Wenzhou University, Wenzhou, Zhejiang 325035, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "College of Computer Science and Artificial Intelligence, Wenzhou University, Wenzhou, Zhejiang 325035, China",
+              "institution_ids": [
+                "https://openalex.org/I146620803"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4360949780",
+      "doi": "https://doi.org/10.1038/s41524-023-01000-z",
+      "display_name": "Small data machine learning in materials science",
+      "publication_year": 2023,
+      "cited_by_count": 1182,
+      "primary_location": {
+        "id": "doi:10.1038/s41524-023-01000-z",
+        "doi": "https://doi.org/10.1038/s41524-023-01000-z",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1038/s41524-023-01000-z",
+        "pdf_url": "https://www.nature.com/articles/s41524-023-01000-z.pdf",
+        "source": {
+          "id": "https://openalex.org/S4210232664",
+          "display_name": "npj Computational Materials",
+          "issn_l": "2057-3960",
+          "issn": [
+            "2057-3960"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "doaj",
+            "dongbi-a",
+            "jufo-1",
+            "norway-1",
+            "oarl",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319908",
+          "host_organization_name": "Nature Portfolio",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319908",
+            "https://openalex.org/P4310319965"
+          ],
+          "host_organization_lineage_names": [
+            "Nature Portfolio",
+            "Springer Nature"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "npj Computational Materials",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5039377251",
+            "display_name": "Pengcheng Xu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-5231-877X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-5231-877X",
+              "https://orcid.org/0000-0001-5513-8072"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I113940042",
+              "display_name": "Shanghai University",
+              "ror": "https://ror.org/006teas31",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I113940042"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Pengcheng Xu",
+          "raw_affiliation_strings": [
+            "Materials Genome Institute, Shanghai University, 200444, Shanghai, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Materials Genome Institute, Shanghai University, 200444, Shanghai, China",
+              "institution_ids": [
+                "https://openalex.org/I113940042"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5090222944",
+            "display_name": "Xiaobo Ji",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0006-7768-4596",
+            "observed_orcids": [
+              "https://orcid.org/0009-0006-7768-4596"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I113940042",
+              "display_name": "Shanghai University",
+              "ror": "https://ror.org/006teas31",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I113940042"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Xiaobo Ji",
+          "raw_affiliation_strings": [
+            "Department of Chemistry, College of Sciences, Shanghai University, 200444, Shanghai, China"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Chemistry, College of Sciences, Shanghai University, 200444, Shanghai, China",
+              "institution_ids": [
+                "https://openalex.org/I113940042"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101545914",
+            "display_name": "Minjie Li",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5048-6211",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5048-6211"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I113940042",
+              "display_name": "Shanghai University",
+              "ror": "https://ror.org/006teas31",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I113940042"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Minjie Li",
+          "raw_affiliation_strings": [
+            "Department of Chemistry, College of Sciences, Shanghai University, 200444, Shanghai, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5048-6211",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Chemistry, College of Sciences, Shanghai University, 200444, Shanghai, China",
+              "institution_ids": [
+                "https://openalex.org/I113940042"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5101967058",
+            "display_name": "Wencong Lu",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5361-6122",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5361-6122"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I113940042",
+              "display_name": "Shanghai University",
+              "ror": "https://ror.org/006teas31",
+              "country_code": "CN",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I113940042"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210123185",
+              "display_name": "Zhejiang Lab",
+              "ror": "https://ror.org/02m2h7991",
+              "country_code": "CN",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I4210123185"
+              ]
+            }
+          ],
+          "countries": [
+            "CN"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Wencong Lu",
+          "raw_affiliation_strings": [
+            "Department of Chemistry, College of Sciences, Shanghai University, 200444, Shanghai, China",
+            "Materials Genome Institute, Shanghai University, 200444, Shanghai, China",
+            "Zhejiang Laboratory, Hangzhou, 311100, China"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0001-5361-6122",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Chemistry, College of Sciences, Shanghai University, 200444, Shanghai, China",
+              "institution_ids": [
+                "https://openalex.org/I113940042"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Materials Genome Institute, Shanghai University, 200444, Shanghai, China",
+              "institution_ids": [
+                "https://openalex.org/I113940042"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Zhejiang Laboratory, Hangzhou, 311100, China",
+              "institution_ids": [
+                "https://openalex.org/I4210123185"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

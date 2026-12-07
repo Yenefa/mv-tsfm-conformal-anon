@@ -1,0 +1,878 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 16,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Chronos: Learning the Language of Time Series) in the title, most cited first",
+      "x_new_oql": "get works with (Chronos: Learning the Language of Time Series) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Chronos: Learning the Language of Time Series",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Chronos: Learning the Language of Time Series&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4392781393",
+      "doi": "https://doi.org/10.48550/arxiv.2403.07815",
+      "display_name": "Chronos: Learning the Language of Time Series",
+      "publication_year": 2024,
+      "cited_by_count": 2136,
+      "primary_location": {
+        "id": "pmh:oai:jmlr.org:tmlr/gerNCVqqtR",
+        "doi": null,
+        "is_oa": true,
+        "landing_page_url": "https://openreview.net/pdf?id=gerNCVqqtR",
+        "pdf_url": "https://openreview.net/pdf?id=gerNCVqqtR",
+        "source": {
+          "id": "https://openalex.org/S4393919742",
+          "display_name": "Transactions on machine learning research",
+          "issn_l": "2835-8856",
+          "issn": [
+            "2835-8856"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "doaj",
+            "jufo-1",
+            "norway-1",
+            "oarl",
+            "vabb-shw"
+          ],
+          "host_organization": null,
+          "host_organization_name": null,
+          "host_organization_lineage": [],
+          "host_organization_lineage_names": [],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Transactions on Machine Learning Research",
+        "raw_type": "info:eu-repo/semantics/article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5004795231",
+            "display_name": "Abdul Fatir Ansari",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0263-9142",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0263-9142"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ansari, Abdul Fatir",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5028410511",
+            "display_name": "Lorenzo Stella",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8304-7327",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8304-7327"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stella, Lorenzo",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5020675074",
+            "display_name": "Ali Caner T\u00fcrkmen",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2593-1824",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2593-1824"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Turkmen, Caner",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100725664",
+            "display_name": "Xiyuan Zhang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8908-1307",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8908-1307",
+              "https://orcid.org/0009-0004-3111-7655",
+              "https://orcid.org/0009-0009-0917-4414"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I36258959",
+              "display_name": "University of California San Diego",
+              "ror": "https://ror.org/0168r3w48",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zhang, Xiyuan",
+          "raw_affiliation_strings": [
+            "UC San Diego ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UC San Diego ,",
+              "institution_ids": [
+                "https://openalex.org/I36258959"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5159983241",
+            "display_name": "Pedro Mercado",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mercado, Pedro",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5045433598",
+            "display_name": "Huibin Shen",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shen, Huibin",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5059880955",
+            "display_name": "Oleksandr Shchur",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7627-5295",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7627-5295",
+              "https://orcid.org/0000-0002-4027-161X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Shchur, Oleksandr",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5020003974",
+            "display_name": "Syama Sundar Rangapuram",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-9357-0154",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-9357-0154"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rangapuram, Syama Sundar",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5018199868",
+            "display_name": "Sebastian Pineda Arango",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9057-3408",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9057-3408"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I161046081",
+              "display_name": "University of Freiburg",
+              "ror": "https://ror.org/0245cg223",
+              "country_code": "DE",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I161046081"
+              ]
+            }
+          ],
+          "countries": [
+            "DE"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Arango, Sebastian Pineda",
+          "raw_affiliation_strings": [
+            "University of Freiburg ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Freiburg ,",
+              "institution_ids": [
+                "https://openalex.org/I161046081"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5101773525",
+            "display_name": "Shubham Kapoor",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-5036-5858",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-5036-5858"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kapoor, Shubham",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5092536398",
+            "display_name": "Jasper Zschiegner",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Zschiegner, Jasper",
+          "raw_affiliation_strings": [],
+          "raw_orcid": null,
+          "affiliations": []
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5077131548",
+            "display_name": "Danielle C. Maddix",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2317-4068",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2317-4068"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Maddix, Danielle C.",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5127777716",
+            "display_name": "Hao Wang",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7308-938X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7308-938X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I102322142",
+              "display_name": "Rutgers, The State University of New Jersey",
+              "ror": "https://ror.org/05vt9qd57",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I102322142"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wang, Hao",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,",
+            "Rutgers University , 6 UC Berkeley ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Rutgers University , 6 UC Berkeley ,",
+              "institution_ids": [
+                "https://openalex.org/I102322142",
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5033006662",
+            "display_name": "Michael W. Mahoney",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-7920-4652",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-7920-4652"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Mahoney, Michael W.",
+          "raw_affiliation_strings": [
+            "Amazon Supply Chain Optimization Technologies ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Amazon Supply Chain Optimization Technologies ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5112199217",
+            "display_name": "Kari Torkkola",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Torkkola, Kari",
+          "raw_affiliation_strings": [
+            "Amazon Supply Chain Optimization Technologies ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Amazon Supply Chain Optimization Technologies ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5043360924",
+            "display_name": "Andrew Wilson",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-1010-858X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-1010-858X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I57206974",
+              "display_name": "New York University",
+              "ror": "https://ror.org/0190ak572",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wilson, Andrew Gordon",
+          "raw_affiliation_strings": [
+            "Amazon Supply Chain Optimization Technologies ,",
+            "New York University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Amazon Supply Chain Optimization Technologies ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            },
+            {
+              "raw_affiliation_string": "New York University",
+              "institution_ids": [
+                "https://openalex.org/I57206974"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5034900644",
+            "display_name": "Michael Bohlke\u2010Schneider",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Bohlke-Schneider, Michael",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": null,
+            "display_name": "Wang, Yuyang",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I1311688040",
+              "display_name": "Amazon (United States)",
+              "ror": "https://ror.org/04mv4n011",
+              "country_code": "US",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Wang, Yuyang",
+          "raw_affiliation_strings": [
+            "AWS AI Labs ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "AWS AI Labs ,",
+              "institution_ids": [
+                "https://openalex.org/I1311688040"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": null,
+        "last_page": null
+      }
+    }
+  ],
+  "group_by": []
+}

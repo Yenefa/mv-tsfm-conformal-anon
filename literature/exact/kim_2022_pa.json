@@ -1,0 +1,332 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 16,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Towards a Rigorous Evaluation of Time-Series Anomaly Detection) in the title, most cited first",
+      "x_new_oql": "get works with (Towards a Rigorous Evaluation of Time-Series Anomaly Detection) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Towards a Rigorous Evaluation of Time-Series Anomaly Detection",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Towards a Rigorous Evaluation of Time-Series Anomaly Detection&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W3199473923",
+      "doi": "https://doi.org/10.1609/aaai.v36i7.20680",
+      "display_name": "Towards a Rigorous Evaluation of Time-Series Anomaly Detection",
+      "publication_year": 2022,
+      "cited_by_count": 448,
+      "primary_location": {
+        "id": "doi:10.1609/aaai.v36i7.20680",
+        "doi": "https://doi.org/10.1609/aaai.v36i7.20680",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1609/aaai.v36i7.20680",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210191458",
+          "display_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+          "issn_l": "2159-5399",
+          "issn": [
+            "2159-5399",
+            "2374-3468"
+          ],
+          "is_oa": true,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "jufo-2",
+            "norway-1"
+          ],
+          "host_organization": "https://openalex.org/P4310320058",
+          "host_organization_name": "Association for the Advancement of Artificial Intelligence",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320058"
+          ],
+          "host_organization_lineage_names": [
+            "Association for the Advancement of Artificial Intelligence"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5088814740",
+            "display_name": "Siwon Kim",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8258-6804",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8258-6804",
+              "https://orcid.org/0009-0007-6154-4473"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139264467",
+              "display_name": "Seoul National University",
+              "ror": "https://ror.org/04h9pn542",
+              "country_code": "KR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139264467"
+              ]
+            }
+          ],
+          "countries": [
+            "KR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Siwon Kim",
+          "raw_affiliation_strings": [
+            "Data Science and AI Laboratory, Seoul National University, Korea"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Data Science and AI Laboratory, Seoul National University, Korea",
+              "institution_ids": [
+                "https://openalex.org/I139264467"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5059827014",
+            "display_name": "Kukjin Choi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2779-6569",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2779-6569"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139264467",
+              "display_name": "Seoul National University",
+              "ror": "https://ror.org/04h9pn542",
+              "country_code": "KR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139264467"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I2250650973",
+              "display_name": "Samsung (South Korea)",
+              "ror": "https://ror.org/04w3jy968",
+              "country_code": "KR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2250650973"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4405259277",
+              "display_name": "Samsung Electronics (South Korea)",
+              "ror": "https://ror.org/020m7t761",
+              "country_code": "KR",
+              "type": "company",
+              "lineage": [
+                "https://openalex.org/I2250650973",
+                "https://openalex.org/I4405259277"
+              ]
+            }
+          ],
+          "countries": [
+            "KR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Kukjin Choi",
+          "raw_affiliation_strings": [
+            "Data Science and AI Laboratory, Seoul National University, Korea\nDIT Center, Samsung Electronics, Korea"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Data Science and AI Laboratory, Seoul National University, Korea\nDIT Center, Samsung Electronics, Korea",
+              "institution_ids": [
+                "https://openalex.org/I139264467",
+                "https://openalex.org/I2250650973",
+                "https://openalex.org/I4405259277"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5100366819",
+            "display_name": "Hyun-Soo Choi",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3594-8948",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3594-8948"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I165507594",
+              "display_name": "Kangwon National University",
+              "ror": "https://ror.org/01mh5ph17",
+              "country_code": "KR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I165507594"
+              ]
+            }
+          ],
+          "countries": [
+            "KR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Hyun-Soo Choi",
+          "raw_affiliation_strings": [
+            "Department of CSE and Education Research Team for Medical Big-data Convergence, Kangwon National University, Korea\nZiovision"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of CSE and Education Research Team for Medical Big-data Convergence, Kangwon National University, Korea\nZiovision",
+              "institution_ids": [
+                "https://openalex.org/I165507594"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5070152050",
+            "display_name": "Byunghan Lee",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6727-0975",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6727-0975",
+              "https://orcid.org/0000-0003-1323-0633"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I118373667",
+              "display_name": "Seoul National University of Science and Technology",
+              "ror": "https://ror.org/00chfja07",
+              "country_code": "KR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I118373667"
+              ]
+            }
+          ],
+          "countries": [
+            "KR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Byunghan Lee",
+          "raw_affiliation_strings": [
+            "Department of Electronic and IT Media Engineering, Seoul National University of Science and Technology, Korea"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electronic and IT Media Engineering, Seoul National University of Science and Technology, Korea",
+              "institution_ids": [
+                "https://openalex.org/I118373667"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5086877012",
+            "display_name": "Sungroh Yoon",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2367-197X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2367-197X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I139264467",
+              "display_name": "Seoul National University",
+              "ror": "https://ror.org/04h9pn542",
+              "country_code": "KR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I139264467"
+              ]
+            }
+          ],
+          "countries": [
+            "KR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Sungroh Yoon",
+          "raw_affiliation_strings": [
+            "Data Science and AI Laboratory, Seoul National University, Korea\nDepartment of ECE and Interdisciplinary Program in AI, Seoul National University, Korea\nAIIS, ASRI, and INMC, Seoul National University, Korea"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Data Science and AI Laboratory, Seoul National University, Korea\nDepartment of ECE and Interdisciplinary Program in AI, Seoul National University, Korea\nAIIS, ASRI, and INMC, Seoul National University, Korea",
+              "institution_ids": [
+                "https://openalex.org/I139264467"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "36",
+        "issue": "7",
+        "first_page": "7194",
+        "last_page": "7201"
+      }
+    }
+  ],
+  "group_by": []
+}

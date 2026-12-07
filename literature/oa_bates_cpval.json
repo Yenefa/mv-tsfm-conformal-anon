@@ -1,0 +1,1312 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 713,
+    "db_response_time_ms": 96,
+    "page": 1,
+    "per_page": 5,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Testing for Outliers with Conformal p-values Bates Candes) in the title, abstract, or full text, most cited first",
+      "x_new_oql": "get works with (Testing for Outliers with Conformal p-values Bates Candes) in the title, abstract, or full text, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "fulltext.search",
+            "value": "Testing for Outliers with Conformal p-values Bates Candes",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=fulltext.search:Testing for Outliers with Conformal p-values Bates Candes&sort=cited_by_count:desc&per_page=5&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4361012985",
+      "doi": "https://doi.org/10.1561/2200000101",
+      "display_name": "Conformal Prediction: A Gentle Introduction",
+      "publication_year": 2023,
+      "cited_by_count": 3953,
+      "primary_location": {
+        "id": "doi:10.1561/2200000101",
+        "doi": "https://doi.org/10.1561/2200000101",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1561/2200000101",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210188176",
+          "display_name": "Foundations and Trends\u00ae in Machine Learning",
+          "issn_l": "1935-8237",
+          "issn": [
+            "1935-8237",
+            "1935-8245"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "jufo-3",
+            "poland-140",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310318575",
+          "host_organization_name": "Now Publishers",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310318575",
+            "https://openalex.org/P4310319811"
+          ],
+          "host_organization_lineage_names": [
+            "Now Publishers",
+            "Emerald Publishing Limited"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Foundations and Trends\u00ae in Machine Learning",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5019661690",
+            "display_name": "Anastasios N. Angelopoulos",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9787-0579",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9787-0579"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anastasios N. Angelopoulos",
+          "raw_affiliation_strings": [
+            "University of California, Berkeley, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California, Berkeley, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5045046961",
+            "display_name": "Stephen Bates",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3273-8179",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3273-8179"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stephen Bates",
+          "raw_affiliation_strings": [
+            "University of California, Berkeley, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of California, Berkeley, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4380490520",
+      "doi": "https://doi.org/10.1214/23-aos2276",
+      "display_name": "Conformal prediction beyond exchangeability",
+      "publication_year": 2023,
+      "cited_by_count": 1194,
+      "primary_location": {
+        "id": "doi:10.1214/23-aos2276",
+        "doi": "https://doi.org/10.1214/23-aos2276",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1214/23-aos2276",
+        "pdf_url": "https://projecteuclid.org/journals/annals-of-statistics/volume-51/issue-2/Conformal-prediction-beyond-exchangeability/10.1214/23-AOS2276.pdf",
+        "source": {
+          "id": "https://openalex.org/S119757635",
+          "display_name": "The Annals of Statistics",
+          "issn_l": "0090-5364",
+          "issn": [
+            "0090-5364",
+            "2168-8966"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a-star",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-a",
+            "doyens",
+            "jufo-3",
+            "ki-jl-2",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319881",
+          "host_organization_name": "Institute of Mathematical Statistics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319881"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Mathematical Statistics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Annals of Statistics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5048658972",
+            "display_name": "Rina Foygel Barber",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4854-8644",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4854-8644"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Rina Foygel Barber",
+          "raw_affiliation_strings": [
+            "Department of Statistics, University of Chicago"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Statistics, University of Chicago",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5072495084",
+            "display_name": "Emmanuel J. Cand\u00e8s",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9234-924X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9234-924X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Emmanuel J. Cand\u00e8s",
+          "raw_affiliation_strings": [
+            "Departments of Statistics and Mathematics, Stanford University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departments of Statistics and Mathematics, Stanford University",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5032389695",
+            "display_name": "Aaditya Ramdas",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-0497-311X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-0497-311X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Aaditya Ramdas",
+          "raw_affiliation_strings": [
+            "Departments of Statistics and Machine Learning, Carnegie Mellon University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departments of Statistics and Machine Learning, Carnegie Mellon University",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5076708141",
+            "display_name": "Ryan J. Tibshirani",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2158-8304",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2158-8304"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I74973139",
+              "display_name": "Carnegie Mellon University",
+              "ror": "https://ror.org/05x2bcf33",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ryan J. Tibshirani",
+          "raw_affiliation_strings": [
+            "Departments of Statistics and Machine Learning, Carnegie Mellon University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Departments of Statistics and Machine Learning, Carnegie Mellon University",
+              "institution_ids": [
+                "https://openalex.org/I74973139"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W3118640283",
+      "doi": "https://doi.org/10.1145/3478535",
+      "display_name": "Distribution-free, Risk-controlling Prediction Sets",
+      "publication_year": 2021,
+      "cited_by_count": 613,
+      "primary_location": {
+        "id": "doi:10.1145/3478535",
+        "doi": "https://doi.org/10.1145/3478535",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1145/3478535",
+        "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3478535",
+        "source": {
+          "id": "https://openalex.org/S118992489",
+          "display_name": "Journal of the ACM",
+          "issn_l": "0004-5411",
+          "issn": [
+            "0004-5411",
+            "1557-735X"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-class-a",
+            "anvur-scientific",
+            "ccf-a",
+            "cwts-core",
+            "dongbi-a",
+            "jufo-3",
+            "norway-2",
+            "poland-200",
+            "russia-white-list-1"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by",
+        "license_id": "https://openalex.org/licenses/cc-by",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Journal of the ACM",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5045046961",
+            "display_name": "Stephen Bates",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3273-8179",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3273-8179"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stephen Bates",
+          "raw_affiliation_strings": [
+            "UC Berkeley, Berkeley, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UC Berkeley, Berkeley, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5019661690",
+            "display_name": "Anastasios N. Angelopoulos",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9787-0579",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9787-0579"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anastasios Angelopoulos",
+          "raw_affiliation_strings": [
+            "UC Berkeley, Berkeley, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UC Berkeley, Berkeley, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5032933169",
+            "display_name": "Lihua Lei",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0946-3752",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0946-3752",
+              "https://orcid.org/0009-0005-3956-1133"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lihua Lei",
+          "raw_affiliation_strings": [
+            "Stanford University, Stanford, CA, USA",
+            "Stanford Univ., Stanford, CA (USA)"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Stanford University, Stanford, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Stanford Univ., Stanford, CA (USA)",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5001594573",
+            "display_name": "Jitendra Malik",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3695-1580",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3695-1580"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Jitendra Malik",
+          "raw_affiliation_strings": [
+            "UC Berkeley, Berkeley, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UC Berkeley, Berkeley, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5049812527",
+            "display_name": "Michael I. Jordan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8935-817X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8935-817X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael Jordan",
+          "raw_affiliation_strings": [
+            "UC Berkeley, Berkeley, CA, USA"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "UC Berkeley, Berkeley, CA, USA",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4410803261",
+      "doi": "https://doi.org/10.1214/24-aoas1998",
+      "display_name": "Learn then test: Calibrating predictive algorithms to achieve risk control",
+      "publication_year": 2025,
+      "cited_by_count": 566,
+      "primary_location": {
+        "id": "doi:10.1214/24-aoas1998",
+        "doi": "https://doi.org/10.1214/24-aoas1998",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1214/24-aoas1998",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S112778392",
+          "display_name": "The Annals of Applied Statistics",
+          "issn_l": "1932-6157",
+          "issn": [
+            "1932-6157",
+            "1941-7330"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "abdc-a",
+            "anvur-class-a",
+            "anvur-scientific",
+            "cwts-core",
+            "dongbi-c",
+            "doyens",
+            "jufo-3",
+            "norway-2",
+            "poland-140",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319881",
+          "host_organization_name": "Institute of Mathematical Statistics",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319881"
+          ],
+          "host_organization_lineage_names": [
+            "Institute of Mathematical Statistics"
+          ],
+          "type": "journal"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "The Annals of Applied Statistics",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5019661690",
+            "display_name": "Anastasios N. Angelopoulos",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9787-0579",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9787-0579"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Anastasios N. Angelopoulos",
+          "raw_affiliation_strings": [
+            "Department of Electrical Engineering and Computer Science, University of California, Berkeley"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical Engineering and Computer Science, University of California, Berkeley",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5045046961",
+            "display_name": "Stephen Bates",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-3273-8179",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-3273-8179"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I63966007",
+              "display_name": "Massachusetts Institute of Technology",
+              "ror": "https://ror.org/042nb2s44",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Stephen Bates",
+          "raw_affiliation_strings": [
+            "Department of Electrical Engineering and Computer Science, Massachusetts Institute of Technology"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical Engineering and Computer Science, Massachusetts Institute of Technology",
+              "institution_ids": [
+                "https://openalex.org/I63966007"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5072495084",
+            "display_name": "Emmanuel J. Cand\u00e8s",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9234-924X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9234-924X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Emmanuel J. Cand\u00e8s",
+          "raw_affiliation_strings": [
+            "Department of Statistics, Stanford University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Statistics, Stanford University",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5049812527",
+            "display_name": "Michael I. Jordan",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8935-817X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8935-817X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I95457486",
+              "display_name": "University of California, Berkeley",
+              "ror": "https://ror.org/01an7q238",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael I. Jordan",
+          "raw_affiliation_strings": [
+            "Department of Electrical Engineering and Computer Science, University of California, Berkeley"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Electrical Engineering and Computer Science, University of California, Berkeley",
+              "institution_ids": [
+                "https://openalex.org/I95457486"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5032933169",
+            "display_name": "Lihua Lei",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0946-3752",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0946-3752",
+              "https://orcid.org/0009-0005-3956-1133"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I97018004",
+              "display_name": "Stanford University",
+              "ror": "https://ror.org/00f54p054",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Lihua Lei",
+          "raw_affiliation_strings": [
+            "Stanford Graduate School of Business"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Stanford Graduate School of Business",
+              "institution_ids": [
+                "https://openalex.org/I97018004"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4304195579",
+      "doi": "https://doi.org/10.1016/j.artmed.2024.102830",
+      "display_name": "Trustworthy clinical AI solutions: A unified review of uncertainty quantification in Deep Learning models for medical image analysis",
+      "publication_year": 2024,
+      "cited_by_count": 477,
+      "primary_location": {
+        "id": "doi:10.1016/j.artmed.2024.102830",
+        "doi": "https://doi.org/10.1016/j.artmed.2024.102830",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.1016/j.artmed.2024.102830",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S42468263",
+          "display_name": "Artificial Intelligence in Medicine",
+          "issn_l": "0933-3657",
+          "issn": [
+            "0933-3657",
+            "1873-2860"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "anvur-scientific",
+            "ccf-c",
+            "cwts-core",
+            "dongbi-c",
+            "doyens",
+            "jufo-2",
+            "ki-jl-2",
+            "medline",
+            "norway-2",
+            "poland-100",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310320990",
+          "host_organization_name": "Elsevier BV",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310320990"
+          ],
+          "host_organization_lineage_names": [
+            "Elsevier BV"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-nd",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Artificial Intelligence in Medicine",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5012372882",
+            "display_name": "Benjamin Lambert",
+            "type": null,
+            "orcid": "https://orcid.org/0009-0008-5661-0939",
+            "observed_orcids": [
+              "https://orcid.org/0009-0008-5661-0939"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I154526488",
+              "display_name": "Inserm",
+              "ror": "https://ror.org/02vjkv261",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I154526488"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210151160",
+              "display_name": "Grenoble Institute of Neurosciences",
+              "ror": "https://ror.org/04as3rk94",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I154526488",
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I4210151160",
+                "https://openalex.org/I899635006"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I899635006",
+              "display_name": "Universit\u00e9 Grenoble Alpes",
+              "ror": "https://ror.org/02rx3b187",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I899635006"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Benjamin Lambert",
+          "raw_affiliation_strings": [
+            "Univ. Grenoble Alpes, Inserm, U1216, Grenoble Institut des Neurosciences, Grenoble, 38000, France; Pixyl Research and Development Laboratory, Grenoble, 38000, France",
+            "Pixyl Research and Development Laboratory, Grenoble, 38000, France",
+            "Univ. Grenoble Alpes, Inserm, U1216, Grenoble Institut des Neurosciences, Grenoble, 38000, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Univ. Grenoble Alpes, Inserm, U1216, Grenoble Institut des Neurosciences, Grenoble, 38000, France; Pixyl Research and Development Laboratory, Grenoble, 38000, France",
+              "institution_ids": [
+                "https://openalex.org/I154526488",
+                "https://openalex.org/I4210151160"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Pixyl Research and Development Laboratory, Grenoble, 38000, France",
+              "institution_ids": []
+            },
+            {
+              "raw_affiliation_string": "Univ. Grenoble Alpes, Inserm, U1216, Grenoble Institut des Neurosciences, Grenoble, 38000, France",
+              "institution_ids": [
+                "https://openalex.org/I154526488",
+                "https://openalex.org/I4210151160",
+                "https://openalex.org/I899635006"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5088691547",
+            "display_name": "Florence Forbes",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3639-0226",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3639-0226"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I106785703",
+              "display_name": "Institut polytechnique de Grenoble",
+              "ror": "https://ror.org/05sbt2524",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I106785703",
+                "https://openalex.org/I899635006"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I1294671590",
+              "display_name": "Centre National de la Recherche Scientifique",
+              "ror": "https://ror.org/02feahw73",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1294671590"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I1326498283",
+              "display_name": "Institut national de recherche en sciences et technologies du num\u00e9rique",
+              "ror": "https://ror.org/02kvxyf05",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I1326498283"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210149092",
+              "display_name": "Laboratoire Jean Kuntzmann",
+              "ror": "https://ror.org/04ett5b41",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I106785703",
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I1326498283",
+                "https://openalex.org/I4210149092",
+                "https://openalex.org/I899635006"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Florence Forbes",
+          "raw_affiliation_strings": [
+            "Univ. Grenoble Alpes, Inria, CNRS, Grenoble INP, LJK, Grenoble, 38000, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Univ. Grenoble Alpes, Inria, CNRS, Grenoble INP, LJK, Grenoble, 38000, France",
+              "institution_ids": [
+                "https://openalex.org/I106785703",
+                "https://openalex.org/I1294671590",
+                "https://openalex.org/I1326498283",
+                "https://openalex.org/I4210149092"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5003557370",
+            "display_name": "Senan Doyle",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-2729-6265",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-2729-6265"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Senan Doyle",
+          "raw_affiliation_strings": [
+            "Pixyl Research and Development Laboratory, Grenoble, 38000, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Pixyl Research and Development Laboratory, Grenoble, 38000, France",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5021568211",
+            "display_name": "Harmonie Dehaene",
+            "type": null,
+            "orcid": null,
+            "observed_orcids": []
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [],
+          "countries": [],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Harmonie Dehaene",
+          "raw_affiliation_strings": [
+            "Pixyl Research and Development Laboratory, Grenoble, 38000, France"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Pixyl Research and Development Laboratory, Grenoble, 38000, France",
+              "institution_ids": []
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5030109986",
+            "display_name": "Michel Dojat",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-2747-6845",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-2747-6845"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I154526488",
+              "display_name": "Inserm",
+              "ror": "https://ror.org/02vjkv261",
+              "country_code": "FR",
+              "type": "government",
+              "lineage": [
+                "https://openalex.org/I154526488"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I4210151160",
+              "display_name": "Grenoble Institute of Neurosciences",
+              "ror": "https://ror.org/04as3rk94",
+              "country_code": "FR",
+              "type": "facility",
+              "lineage": [
+                "https://openalex.org/I154526488",
+                "https://openalex.org/I2738703131",
+                "https://openalex.org/I4210151160",
+                "https://openalex.org/I899635006"
+              ]
+            },
+            {
+              "id": "https://openalex.org/I899635006",
+              "display_name": "Universit\u00e9 Grenoble Alpes",
+              "ror": "https://ror.org/02rx3b187",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I899635006"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Michel Dojat",
+          "raw_affiliation_strings": [
+            "Univ. Grenoble Alpes, Inserm, U1216, Grenoble Institut des Neurosciences, Grenoble, 38000, France. Electronic address: Michel.Dojat@inserm.fr",
+            "Univ. Grenoble Alpes, Inserm, U1216, Grenoble Institut des Neurosciences, Grenoble, 38000, France"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0003-2747-6845",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Univ. Grenoble Alpes, Inserm, U1216, Grenoble Institut des Neurosciences, Grenoble, 38000, France. Electronic address: Michel.Dojat@inserm.fr",
+              "institution_ids": [
+                "https://openalex.org/I154526488",
+                "https://openalex.org/I4210151160"
+              ]
+            },
+            {
+              "raw_affiliation_string": "Univ. Grenoble Alpes, Inserm, U1216, Grenoble Institut des Neurosciences, Grenoble, 38000, France",
+              "institution_ids": [
+                "https://openalex.org/I154526488",
+                "https://openalex.org/I4210151160",
+                "https://openalex.org/I899635006"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "group_by": []
+}

@@ -1,0 +1,353 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 40,
+    "page": 1,
+    "per_page": 3,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works with (Volume Under the Surface: A New Accuracy Evaluation Measure for Time-Series Anomaly Detection) in the title, most cited first",
+      "x_new_oql": "get works with (Volume Under the Surface: A New Accuracy Evaluation Measure for Time-Series Anomaly Detection) in the title, most cited first",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "display_name.search",
+            "value": "Volume Under the Surface: A New Accuracy Evaluation Measure for Time-Series Anomaly Detection",
+            "operator": "has"
+          }
+        ],
+        "sort_by": [
+          {
+            "column_id": "cited_by_count",
+            "direction": "desc"
+          }
+        ]
+      },
+      "url": "/works?filter=display_name.search:Volume Under the Surface: A New Accuracy Evaluation Measure for Time-Series Anomaly Detection&sort=cited_by_count:desc&per_page=3&page=1",
+      "order": "most cited first",
+      "order_default": false
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W4312750676",
+      "doi": "https://doi.org/10.14778/3551793.3551830",
+      "display_name": "Volume under the surface: a new accuracy evaluation measure for time-series anomaly detection",
+      "publication_year": 2022,
+      "cited_by_count": 337,
+      "primary_location": {
+        "id": "doi:10.14778/3551793.3551830",
+        "doi": "https://doi.org/10.14778/3551793.3551830",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.14778/3551793.3551830",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4210226185",
+          "display_name": "Proceedings of the VLDB Endowment",
+          "issn_l": "2150-8097",
+          "issn": [
+            "2150-8097"
+          ],
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": true,
+          "is_suspected_hijacked": false,
+          "listed_in": [
+            "cwts-core",
+            "dongbi-b",
+            "norway-2",
+            "poland-20",
+            "russia-white-list-1",
+            "vabb-shw"
+          ],
+          "host_organization": "https://openalex.org/P4310319798",
+          "host_organization_name": "Association for Computing Machinery",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310319798"
+          ],
+          "host_organization_lineage_names": [
+            "Association for Computing Machinery"
+          ],
+          "type": "conference"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Proceedings of the VLDB Endowment",
+        "raw_type": "journal-article"
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5091139670",
+            "display_name": "John Paparrizos",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-7592-748X",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-7592-748X"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I52357470",
+              "display_name": "The Ohio State University",
+              "ror": "https://ror.org/00rs6vg23",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I52357470"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "John Paparrizos",
+          "raw_affiliation_strings": [
+            "The Ohio State University"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "The Ohio State University",
+              "institution_ids": [
+                "https://openalex.org/I52357470"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5021057598",
+            "display_name": "Paul Boniol",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-8516-0123",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-8516-0123"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204730241",
+              "display_name": "Universit\u00e9 Paris Cit\u00e9",
+              "ror": "https://ror.org/05f82e368",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204730241"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Paul Boniol",
+          "raw_affiliation_strings": [
+            "Universit\u00e9 Paris Cit\u00e9"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universit\u00e9 Paris Cit\u00e9",
+              "institution_ids": [
+                "https://openalex.org/I204730241"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5053726723",
+            "display_name": "Themis Palpanas",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-8031-0265",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-8031-0265"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I204730241",
+              "display_name": "Universit\u00e9 Paris Cit\u00e9",
+              "ror": "https://ror.org/05f82e368",
+              "country_code": "FR",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I204730241"
+              ]
+            }
+          ],
+          "countries": [
+            "FR"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Themis Palpanas",
+          "raw_affiliation_strings": [
+            "Universit\u00e9 Paris Cit\u00e9"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Universit\u00e9 Paris Cit\u00e9",
+              "institution_ids": [
+                "https://openalex.org/I204730241"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5033579806",
+            "display_name": "Ruey S. Tsay",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4949-4035",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4949-4035"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ruey S. Tsay",
+          "raw_affiliation_strings": [
+            "University of Chicago"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Chicago",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5041264166",
+            "display_name": "Aaron J. Elmore",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-4062-8826",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-4062-8826"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Aaron Elmore",
+          "raw_affiliation_strings": [
+            "University of Chicago"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Chicago",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5102019638",
+            "display_name": "Michael J. M. Franklin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0003-3332-8574",
+            "observed_orcids": [
+              "https://orcid.org/0000-0003-3332-8574"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I40347166",
+              "display_name": "University of Chicago",
+              "ror": "https://ror.org/024mw5h28",
+              "country_code": "US",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ],
+          "countries": [
+            "US"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Michael J. Franklin",
+          "raw_affiliation_strings": [
+            "University of Chicago"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "University of Chicago",
+              "institution_ids": [
+                "https://openalex.org/I40347166"
+              ]
+            }
+          ]
+        }
+      ],
+      "biblio": {
+        "volume": "15",
+        "issue": "11",
+        "first_page": "2774",
+        "last_page": "2787"
+      }
+    }
+  ],
+  "group_by": []
+}

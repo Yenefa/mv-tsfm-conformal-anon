@@ -1,0 +1,68 @@
+### PART A: right-endpoint singularity at p=1.0 (CCT) ###
+  m_flat= 0 (raw p=1): CCT T= -4.4360e-02  p_CCT=0.514111  HMP=0.1738  pF=4.047e-01
+  m_flat= 1 (raw p=1): CCT T= -4.2977e+14  p_CCT=1.000000  HMP=0.1846  pF=7.531e-01
+  m_flat=10 (raw p=1): CCT T= -4.7275e+15  p_CCT=1.000000  HMP=0.1419  pF=7.720e-01
+  -> tan(pi(0.5-1.0)) = -inf (float -1.633e+16); a SINGLE flat channel drives T -> -inf, p_CCT -> 1
+
+### PART B: clipped flat channels (p capped at N/(N+1)), m_flat=10 of 38 ###
+CCT reject iff T > 6.3138;  HMP reject iff D/sum(1/p) <= 0.05;  Fisher reject iff pF<0.05
+   N  rho |  CCT_FAR  CCT_pow |  HMP_FAR  HMP_pow |  Fis_FAR  Fis_pow
+  50  0.0 |   0.0000   0.0000 |   0.0000   0.0000 |   0.0000   0.0000
+  50  0.5 |   0.0005   0.0000 |   0.0072   0.0047 |   0.1112   0.1307
+  50  0.9 |   0.0065   0.0073 |   0.0253   0.0313 |   0.1585   0.1813
+ 100  0.0 |   0.0000   0.0000 |   0.0000   0.0000 |   0.0000   0.0013
+ 100  0.5 |   0.0005   0.0000 |   0.0192   0.0287 |   0.1248   0.1487
+ 100  0.9 |   0.0097   0.0120 |   0.0313   0.0293 |   0.1595   0.1760
+ 200  0.0 |   0.0000   0.0000 |   0.0000   0.0000 |   0.0000   0.0007
+ 200  0.5 |   0.0012   0.0000 |   0.0310   0.0513 |   0.1222   0.1573
+ 200  0.9 |   0.0065   0.0087 |   0.0375   0.0507 |   0.1700   0.1953
+ 400  0.0 |   0.0000   0.0000 |   0.0043   0.0907 |   0.0000   0.0033
+ 400  0.5 |   0.0008   0.0013 |   0.0430   0.1000 |   0.1338   0.1660
+ 400  0.9 |   0.0040   0.0047 |   0.0372   0.0907 |   0.1723   0.2053
+ 800  0.0 |   0.0000   0.0000 |   0.0355   1.0000 |   0.0002   0.0027
+ 800  0.5 |   0.0000   0.0000 |   0.0455   1.0000 |   0.1227   0.1760
+ 800  0.9 |   0.0020   0.0020 |   0.0377   1.0000 |   0.1688   0.2080
+
+### PART C: no flat channels (m=0), clipped == raw; dependence effect on size ###
+   N  rho |  CCT_FAR  CCT_pow |  HMP_FAR  HMP_pow |  Fis_FAR  Fis_pow
+ 100  0.0 |   0.0000   0.0000 |   0.0000   0.0000 |   0.0245   0.0773
+ 100  0.5 |   0.0315   0.0460 |   0.0333   0.0473 |   0.2517   0.2967
+ 100  0.9 |   0.0437   0.0520 |   0.0442   0.0520 |   0.2770   0.3113
+ 400  0.0 |   0.0040   0.0393 |   0.0103   0.1313 |   0.0400   0.1293
+ 400  0.5 |   0.0627   0.1300 |   0.0645   0.1407 |   0.2742   0.3153
+ 400  0.9 |   0.0505   0.1027 |   0.0507   0.1047 |   0.2807   0.3127
+
+### PART D: HMP closed-form detectability barrier (m_flat=10) ###
+  HMP can fire at all only if sum(1/p) >= D/alpha = 760.
+  best case (1 anomalous at 1/(N+1), flats at 1/p=1, nulls at E[1/p]=H_{N+1}):
+  N=  50: sum_max~  183.01  IMPOSSIBLE
+  N= 100: sum_max~  251.33  IMPOSSIBLE
+  N= 200: sum_max~  369.84  IMPOSSIBLE
+  N= 400: sum_max~  588.46  IMPOSSIBLE
+  N= 600: sum_max~  799.37  FEASIBLE
+  N= 700: sum_max~  903.52  FEASIBLE
+  N= 800: sum_max~ 1007.12  FEASIBLE
+  N=1000: sum_max~ 1213.13  FEASIBLE
+  -> HMP hard barrier at N >= 563 (vs 759 for Bonferroni, vs 741 for max-rank ceiling)
+
+### PART E: CCT structural rule with m flat channels (clipped) ###
+  anomaly contributes +cot(pi/(N+1)) ~ (N+1)/pi ; each clipped flat channel contributes -cot(pi/(N+1))
+  => CCT fires only if (n_anom - m_flat)*cot(pi/(N+1)) > (D-?)*CCT_THR ... test empirically:
+  N=100: cot(pi/(N+1))=  32.139, need sum of tan>   239.92; net per (anom-flat) pair =   32.139 -> n_anom - m_flat must be >= 8
+      n_anom=10: T=   0.000 -> miss
+      n_anom=11: T=   0.846 -> miss
+      n_anom=12: T=   1.692 -> miss
+      n_anom=15: T=   4.229 -> miss
+      n_anom=20: T=   8.458 -> FIRE
+  N=200: cot(pi/(N+1))=  63.975, need sum of tan>   239.92; net per (anom-flat) pair =   63.975 -> n_anom - m_flat must be >= 4
+      n_anom=10: T=   0.000 -> miss
+      n_anom=11: T=   1.684 -> miss
+      n_anom=12: T=   3.367 -> miss
+      n_anom=15: T=   8.418 -> FIRE
+      n_anom=20: T=  16.836 -> FIRE
+  N=400: cot(pi/(N+1))= 127.640, need sum of tan>   239.92; net per (anom-flat) pair =  127.640 -> n_anom - m_flat must be >= 2
+      n_anom=10: T=  -0.000 -> miss
+      n_anom=11: T=   3.359 -> miss
+      n_anom=12: T=   6.718 -> FIRE
+      n_anom=15: T=  16.795 -> FIRE
+      n_anom=20: T=  33.589 -> FIRE

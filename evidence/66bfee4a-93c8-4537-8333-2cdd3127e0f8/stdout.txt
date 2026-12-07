@@ -1,0 +1,42 @@
+=== A. REAL conformal p-values vs grid-Gaussian-copula proxy (N=100, D=38) ===
+  rho=0.0 real : ceiling-hit=0.2740 (indep exact 0.3148) CCT_alarm=0.0000 HMP_alarm=0.0000   [R=500]
+  rho=0.0 proxy: ceiling-hit=0.2340 (indep exact 0.3148) CCT_alarm=0.0000 HMP_alarm=0.0000   [R=500]
+  rho=0.5 real : ceiling-hit=0.1180 (indep exact 0.3148) CCT_alarm=0.0000 HMP_alarm=0.0060   [R=500]
+  rho=0.5 proxy: ceiling-hit=0.1360 (indep exact 0.3148) CCT_alarm=0.0000 HMP_alarm=0.0280   [R=500]
+  -> the two generators agree on ceiling-hit and on combiner alarm rates
+
+=== A2. dependence lifts the ceiling rate (barrier is rho-dependent) ===
+  N= 100 rho=0.0: P_0(ceiling)=0.2470  (indep formula 0.2432, D_live=28)
+  N= 100 rho=0.3: P_0(ceiling)=0.1663  (indep formula 0.2432, D_live=28)
+  N= 100 rho=0.6: P_0(ceiling)=0.1015  (indep formula 0.2432, D_live=28)
+  N= 100 rho=0.9: P_0(ceiling)=0.0393  (indep formula 0.2432, D_live=28)
+  N= 200 rho=0.0: P_0(ceiling)=0.1305  (indep formula 0.1303, D_live=28)
+  N= 200 rho=0.3: P_0(ceiling)=0.0943  (indep formula 0.1303, D_live=28)
+  N= 200 rho=0.6: P_0(ceiling)=0.0595  (indep formula 0.1303, D_live=28)
+  N= 200 rho=0.9: P_0(ceiling)=0.0253  (indep formula 0.1303, D_live=28)
+  N= 740 rho=0.0: P_0(ceiling)=0.0387  (indep formula 0.0371, D_live=28)
+  N= 740 rho=0.3: P_0(ceiling)=0.0320  (indep formula 0.0371, D_live=28)
+  N= 740 rho=0.6: P_0(ceiling)=0.0230  (indep formula 0.0371, D_live=28)
+  N= 740 rho=0.9: P_0(ceiling)=0.0057  (indep formula 0.0371, D_live=28)
+  NOTE: with 10/38 constant channels only D_live=28 channels can hit the ceiling,
+        so flat channels LOWER the Prop-2 barrier (28/|ln(1-a)|-1 = 545 vs 740 for 38)
+
+=== B. high-precision null FAR, m_flat=0, R=40000 (se~0.0011) ===
+   N  rho  CCT_FAR  HMP_FAR Fisher_FAR
+ 100  0.0   0.0000   0.0000     0.0252
+ 100  0.5   0.0357   0.0375     0.2590
+ 100  0.9   0.0477   0.0479     0.2716
+ 400  0.0   0.0027   0.0097     0.0400
+ 400  0.5   0.0600   0.0626     0.2671
+ 400  0.9   0.0529   0.0532     0.2744
+ 800  0.0   0.0290   0.0525     0.0446
+ 800  0.5   0.0682   0.0708     0.2700
+ 800  0.9   0.0522   0.0523     0.2774
+
+=== C. HMP(no flats) hard barrier: sum(1/p) >= D/alpha = 760 ===
+  N= 200: best-case sum = (N+1)+37*H_(N+1) =   418.67  IMPOSSIBLE
+  N= 400: best-case sum = (N+1)+37*H_(N+1) =   644.18  IMPOSSIBLE
+  N= 463: best-case sum = (N+1)+37*H_(N+1) =   712.57  IMPOSSIBLE
+  N= 500: best-case sum = (N+1)+37*H_(N+1) =   752.41  IMPOSSIBLE
+  N= 600: best-case sum = (N+1)+37*H_(N+1) =   859.14  FEASIBLE
+  -> HMP barrier at N>=508 (no flats); with 10 flats N>=563; Bonferroni 759; max-rank 741

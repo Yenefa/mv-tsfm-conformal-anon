@@ -1,0 +1,63 @@
+### EXP1: baseline, SMD-like world (D=38, 10 zero-IQR, rho=0.7, t3 block)
+### OC two-stage calibration, Nch=64, Nsys=256, alpha=0.05, T=4000
+
+--- SPARSE k=1, 4 sigma  nanom= 260 nnull= 3380
+method              far      rec
+bonf_det         0.0000   0.0000
+bonf_rand        0.0447   0.0462
+fisher_chi       0.0249   0.0462
+fisher           0.0450   0.0577
+cct              0.0467   0.0615
+maxraw           0.0337   0.2923
+l2raw            0.0373   0.1846
+maxz             0.0311   0.2500
+maxrank          0.0000   0.0000
+topk3            0.0234   0.0231
+rex_lit          0.0364   0.1769
+rex_pool         0.0361   0.1692
+rex_long         0.0379   0.1769
+rex_pool_cap     0.0361   0.1692
+rex_long_cap     0.0379   0.1769
+rex_log          0.0408   0.1385
+  final thresholds: {'fisher': 87.617, 'cct': -83763.888, 'maxraw': 10.852, 'l2raw': 15.223, 'maxz': 3.35, 'maxrank': 4.174, 'topk3': 3.943, 'rex_lit': 6.495, 'rex_pool': 6.237, 'rex_long': 6.025, 'rex_pool_cap': 6.237, 'rex_long_cap': 6.025, 'rex_log': 4.708}
+
+--- SPARSE k=1, 8 sigma  nanom= 260 nnull= 3380
+method              far      rec
+bonf_det         0.0000   0.0000
+bonf_rand        0.0447   0.0500
+fisher_chi       0.0249   0.0462
+fisher           0.0453   0.0577
+cct              0.0467   0.0615
+maxraw           0.0281   0.4192
+l2raw            0.0269   0.4154
+maxz             0.0101   0.6115
+maxrank          0.0000   0.0000
+topk3            0.0228   0.0231
+rex_lit          0.0243   0.3538
+rex_pool         0.0237   0.3462
+rex_long         0.0237   0.3500
+rex_pool_cap     0.0237   0.3462
+rex_long_cap     0.0237   0.3500
+rex_log          0.0385   0.1654
+  final thresholds: {'fisher': 87.617, 'cct': -83763.888, 'maxraw': 22.288, 'l2raw': 23.565, 'maxz': 5.603, 'maxrank': 4.174, 'topk3': 3.943, 'rex_lit': 7.011, 'rex_pool': 6.69, 'rex_long': 6.467, 'rex_pool_cap': 6.69, 'rex_long_cap': 6.467, 'rex_log': 4.708}
+
+--- DENSE  k=5, 4 sigma  nanom= 260 nnull= 3380
+method              far      rec
+bonf_det         0.0000   0.0000
+bonf_rand        0.0441   0.1077
+fisher_chi       0.0213   0.0731
+fisher           0.0414   0.1192
+cct              0.0402   0.1346
+maxraw           0.0101   0.7115
+l2raw            0.0142   0.5769
+maxz             0.0207   0.4385
+maxrank          0.0000   0.0000
+topk3            0.0136   0.0577
+rex_lit          0.0281   0.3077
+rex_pool         0.0296   0.2846
+rex_long         0.0299   0.3000
+rex_pool_cap     0.0296   0.2846
+rex_long_cap     0.0299   0.3000
+rex_log          0.0358   0.2154
+  final thresholds: {'fisher': 87.477, 'cct': -83764.048, 'maxraw': 8.142, 'l2raw': 14.217, 'maxz': 3.501, 'maxrank': 4.174, 'topk3': 3.943, 'rex_lit': 6.77, 'rex_pool': 6.425, 'rex_long': 6.275, 'rex_pool_cap': 6.425, 'rex_long_cap': 6.275, 'rex_log': 4.763}
+

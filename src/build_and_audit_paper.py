@@ -32,7 +32,7 @@ def audit_tex(tex_path: Path, bib_path: Path) -> list[str]:
 
     # Gate 1: No leftover placeholders or internal local paths
     import getpass
-    forbidden = ("TODO", "TBD", "FIXME", getpass.getuser())
+    forbidden = ("TODO", "TBD", "FIXME", "C:\\dev", "C:/dev", "AppData", getpass.getuser())
     for bad in forbidden:
         if bad in full_tex:
             errors.append(f"Forbidden token found in manuscript: {bad!r}")
@@ -124,6 +124,11 @@ def main() -> int:
     if not pdf_path.exists() or pdf_path.stat().st_size < 10000 or undef_cites or undef_refs or rerun_warns or bbl_qmarks:
         print("BUILD AUDIT FAILED!")
         print(log_text[-2500:])
+        return 1
+    print("--- supplementary gate ---")
+    si_rc = subprocess.call([sys.executable, str(ROOT / "src" / "verify_supplementary.py")])
+    if si_rc != 0:
+        print("BUILD AUDIT FAILED (supplementary gate)!")
         return 1
     print("BUILD + AUDIT PASSED CLEANLY!")
     return 0
